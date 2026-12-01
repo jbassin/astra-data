@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-1",
+  "show": "through-a-song-darkly",
+  "summary": {
+    "title": "The Accord and the Inner Sphere",
+    "synopsis": "The party arrives at a walled settlement in the Far Realms searching for drinks and a place to lay low. Inside, they discover the Accord — a civilization of catfolk stranded outside the firmament for 700 years whose leader, the Sever, reveals that the Voidsong lies not voidward but deeper within Færrin's inner sphere. After a trial-by-combat against guardian spirits alongside the Sever's two sons, the party earns her trust and an alliance for a new crusade.",
+    "key_beats": [
+      "The party drives their car toward a walled settlement covered in massive colorful sails, where six robed, masked figures level strange glass-tube weapons at them.",
+      "After being searched and disarmed at the gate, the party enters the settlement — a Fane — where everyone wears patchwork raiments mixing all six outer gods' colors, which is unheard of in Calaria.",
+      "The party is brought before the Sever, a catfolk leader seated on a stone throne, who demands to know why they stole the War Machine (the Strider) and whether they are spies.",
+      "The Sever reveals a stunning cosmological truth: voidward leads deeper INTO Færrin, not outward — the firmament is a shell, and the Voidsong lies in an inner sphere beyond it.",
+      "The Sever explains the Accord's history: her ancestors received a vision ~700 years ago to follow their War Machine (the Strider) out to the Far Realms, became stranded, and never found it — until the party arrived on it.",
+      "The party and the Sever discuss a method to locate the bodies of the Ashen Pact gods using a piece of a god and a piece of its follower; they have a broken clairvoyance orb from a god they killed two days prior and plan to find Herald's agents.",
+      "The Sever summons guardian spirits — spectral bears and deer — and has the party fight alongside her sons Marcellus (a necromancer who conjures thralls) and Cassian (a heavily armored tank) as a trial of worthiness.",
+      "The party decisively wins the combat, with Johnny's Synaptic Pulse stunning entire enemy waves, Benny landing massive crits, and Marcellus's thralls and necromantic spells contributing heavily.",
+      "Impressed, the Sever dismisses the spirits and accepts the party as allies, declaring the gods are trying to tell them something and that a new crusade is beginning — whether the party intended it or not."
+    ],
+    "characters_present": [
+      "Johnny",
+      "Argyle",
+      "Benny",
+      "Anzu",
+      "The Sever (catfolk leader of the Accord)",
+      "Marcellus (Sever's son, necromancer)",
+      "Cassian (Sever's son, armored warrior)"
+    ],
+    "locations": [
+      "The Accord's walled settlement (Far Realms)",
+      "The audience chamber / throne room within the central tower"
+    ],
+    "factions": [
+      "The Accord (catfolk settlement stranded in the Far Realms)",
+      "The Ashen Pact (referenced — Herald and the other evil gods)",
+      "Iconoclasm / The Heroes (the party)"
+    ],
+    "items": [
+      "Broken object of clairvoyance from a dead god",
+      "Staff of Healing (Argyle's)",
+      "Bastion Guardian spirit summons (bears and deer)",
+      "Marcellus's metal ash box (thrall conjuration focus)"
+    ],
+    "cliffhanger": "The Sever declares a new crusade is beginning and accepts the party as allies; the Accord may send some of their people — including the Sever's sons Marcellus and Cassian — to ride with the party on the Strider. Plans are set to continue next session."
+  }
+}
