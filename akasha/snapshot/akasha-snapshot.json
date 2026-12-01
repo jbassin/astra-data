@@ -862,6 +862,20 @@
       "target": "Bestiary/Spark of Humanity"
     },
     {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "Bestiary/Spirits",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
+      "alias": "the Sever",
+      "heading": null,
+      "resolved": "People/Sever",
+      "source": "Bestiary/Spirits",
+      "target": "People/Sever"
+    },
+    {
       "alias": null,
       "heading": null,
       "resolved": "Geography/Urth/Cagley",
@@ -7575,6 +7589,69 @@
       "target": "The Compelled"
     },
     {
+      "alias": "the Accord",
+      "heading": null,
+      "resolved": "Org/The Accord",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Org/The Accord"
+    },
+    {
+      "alias": "Far Realms",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/index",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/index"
+    },
+    {
+      "alias": "Færrin",
+      "heading": null,
+      "resolved": "Geography/Færrin/index",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Geography/Færrin/index"
+    },
+    {
+      "alias": "firmament",
+      "heading": null,
+      "resolved": "Phenomena/Firmament",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Phenomena/Firmament"
+    },
+    {
+      "alias": "raiment",
+      "heading": null,
+      "resolved": "Divinity/Divine Raiment",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Divinity/Divine Raiment"
+    },
+    {
+      "alias": "Sever",
+      "heading": null,
+      "resolved": "People/Sever",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "People/Sever"
+    },
+    {
+      "alias": "godblood",
+      "heading": null,
+      "resolved": "Phenomena/Godblood",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Phenomena/Godblood"
+    },
+    {
+      "alias": "Herald",
+      "heading": null,
+      "resolved": "Divinity/Ashen Pact/Herald",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "Divinity/Ashen Pact/Herald"
+    },
+    {
+      "alias": "Sever",
+      "heading": null,
+      "resolved": "People/Sever",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "target": "People/Sever"
+    },
+    {
       "alias": "Joker world",
       "heading": null,
       "resolved": "Phenomena/Joker World",
@@ -7769,6 +7846,13 @@
       "resolved": "Org/The Accord",
       "source": "Geography/Færrin/Infinite Horizon/Far Realms/index",
       "target": "Org/The Accord"
+    },
+    {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "Geography/Færrin/Infinite Horizon/Far Realms/index",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
     },
     {
       "alias": "Teller's Run",
@@ -14960,6 +15044,20 @@
       "target": "Phenomena/Firmament"
     },
     {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "Org/The Accord",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
+      "alias": "the Sever",
+      "heading": null,
+      "resolved": "People/Sever",
+      "source": "Org/The Accord",
+      "target": "People/Sever"
+    },
+    {
       "alias": "Astra",
       "heading": null,
       "resolved": "Geography/index",
@@ -15574,6 +15672,13 @@
       "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/Hesperid 3",
       "source": "Org/The Harlequins/Providence/index",
       "target": "Geography/Færrin/Infinite Horizon/Far Realms/Hesperid 3"
+    },
+    {
+      "alias": "Herald",
+      "heading": null,
+      "resolved": "Divinity/Ashen Pact/Herald",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Divinity/Ashen Pact/Herald"
     },
     {
       "alias": "Voidsong",
@@ -19881,6 +19986,20 @@
       "target": "People/Sir Arctos"
     },
     {
+      "alias": "the Sever",
+      "heading": null,
+      "resolved": "People/Sever",
+      "source": "People/Cassian",
+      "target": "People/Sever"
+    },
+    {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "People/Cassian",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
       "alias": "Hildebrandt Corporation",
       "heading": null,
       "resolved": "Org/Hildebrandt Corporation/index",
@@ -20987,6 +21106,27 @@
       "target": "People/Johnny"
     },
     {
+      "alias": "the Sever",
+      "heading": null,
+      "resolved": "People/Sever",
+      "source": "People/Marcellus",
+      "target": "People/Sever"
+    },
+    {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "People/Marcellus",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
+      "alias": "Cassian",
+      "heading": null,
+      "resolved": "People/Cassian",
+      "source": "People/Marcellus",
+      "target": "People/Cassian"
+    },
+    {
       "alias": "Hildebrandt Corporation",
       "heading": null,
       "resolved": "Org/Hildebrandt Corporation/index",
@@ -21412,6 +21552,55 @@
       "resolved": "People/Bob",
       "source": "People/Scrazzy",
       "target": "People/Bob"
+    },
+    {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "People/Sever",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
+      "alias": "the Accord",
+      "heading": null,
+      "resolved": "Org/The Accord",
+      "source": "People/Sever",
+      "target": "Org/The Accord"
+    },
+    {
+      "alias": "Far Realms",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/index",
+      "source": "People/Sever",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/index"
+    },
+    {
+      "alias": "Providence",
+      "heading": null,
+      "resolved": "Org/The Harlequins/Providence/index",
+      "source": "People/Sever",
+      "target": "Org/The Harlequins/Providence/index"
+    },
+    {
+      "alias": "Færrin",
+      "heading": null,
+      "resolved": "Geography/Færrin/index",
+      "source": "People/Sever",
+      "target": "Geography/Færrin/index"
+    },
+    {
+      "alias": "Cassian",
+      "heading": null,
+      "resolved": "People/Cassian",
+      "source": "People/Sever",
+      "target": "People/Cassian"
+    },
+    {
+      "alias": "Marcellus",
+      "heading": null,
+      "resolved": "People/Marcellus",
+      "source": "People/Sever",
+      "target": "People/Marcellus"
     },
     {
       "alias": "Deosil",
@@ -26060,6 +26249,34 @@
         "title": null
       },
       "path": "Bestiary/Spark of Humanity"
+    },
+    {
+      "crossrefs": [
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+        },
+        {
+          "alias": "the Sever",
+          "heading": null,
+          "target": "People/Sever"
+        }
+      ],
+      "date": "2026-12-01T00:00:00-04:00",
+      "frontmatter": {
+        "aliases": [],
+        "campaigns": [
+          "through-a-song-darkly"
+        ],
+        "extra": {
+          "date": "2026-12-01T00:00:00-04:00"
+        },
+        "img": null,
+        "tags": [],
+        "title": null
+      },
+      "path": "Bestiary/Spirits"
     },
     {
       "crossrefs": [
@@ -34418,6 +34635,69 @@
     {
       "crossrefs": [
         {
+          "alias": "the Accord",
+          "heading": null,
+          "target": "Org/The Accord"
+        },
+        {
+          "alias": "Far Realms",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/index"
+        },
+        {
+          "alias": "Færrin",
+          "heading": null,
+          "target": "Geography/Færrin/index"
+        },
+        {
+          "alias": "firmament",
+          "heading": null,
+          "target": "Phenomena/Firmament"
+        },
+        {
+          "alias": "raiment",
+          "heading": null,
+          "target": "Divinity/Divine Raiment"
+        },
+        {
+          "alias": "Sever",
+          "heading": null,
+          "target": "People/Sever"
+        },
+        {
+          "alias": "godblood",
+          "heading": null,
+          "target": "Phenomena/Godblood"
+        },
+        {
+          "alias": "Herald",
+          "heading": null,
+          "target": "Divinity/Ashen Pact/Herald"
+        },
+        {
+          "alias": "Sever",
+          "heading": null,
+          "target": "People/Sever"
+        }
+      ],
+      "date": "2026-12-01T00:00:00-04:00",
+      "frontmatter": {
+        "aliases": [],
+        "campaigns": [
+          "through-a-song-darkly"
+        ],
+        "extra": {
+          "date": "2026-12-01T00:00:00-04:00"
+        },
+        "img": null,
+        "tags": [],
+        "title": null
+      },
+      "path": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
+      "crossrefs": [
+        {
           "alias": "Joker world",
           "heading": null,
           "target": "Phenomena/Joker World"
@@ -34594,16 +34874,21 @@
           "alias": "The Accord",
           "heading": null,
           "target": "Org/The Accord"
+        },
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
         }
       ],
-      "date": "2026-10-30T00:00:00-04:00",
+      "date": "2026-12-01T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-10-30T00:00:00-04:00"
+          "date": "2026-12-01T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -43584,16 +43869,26 @@
           "alias": "firmament",
           "heading": null,
           "target": "Phenomena/Firmament"
+        },
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+        },
+        {
+          "alias": "the Sever",
+          "heading": null,
+          "target": "People/Sever"
         }
       ],
-      "date": "2026-11-01T00:00:00-04:00",
+      "date": "2026-12-01T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-11-01T00:00:00-04:00"
+          "date": "2026-12-01T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -44276,6 +44571,11 @@
           "target": "Geography/Færrin/Infinite Horizon/Far Realms/Hesperid 3"
         },
         {
+          "alias": "Herald",
+          "heading": null,
+          "target": "Divinity/Ashen Pact/Herald"
+        },
+        {
           "alias": "Voidsong",
           "heading": null,
           "target": "Phenomena/Harmony/Voidsong"
@@ -44411,14 +44711,14 @@
           "target": "Bestiary/Mongrel Folk"
         }
       ],
-      "date": "2026-11-24T00:00:00-04:00",
+      "date": "2026-12-01T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-11-24T00:00:00-04:00"
+          "date": "2026-12-01T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -49450,6 +49750,34 @@
     {
       "crossrefs": [
         {
+          "alias": "the Sever",
+          "heading": null,
+          "target": "People/Sever"
+        },
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+        }
+      ],
+      "date": "2026-12-01T00:00:00-04:00",
+      "frontmatter": {
+        "aliases": [],
+        "campaigns": [
+          "through-a-song-darkly"
+        ],
+        "extra": {
+          "date": "2026-12-01T00:00:00-04:00"
+        },
+        "img": null,
+        "tags": [],
+        "title": null
+      },
+      "path": "People/Cassian"
+    },
+    {
+      "crossrefs": [
+        {
           "alias": "Hildebrandt Corporation",
           "heading": null,
           "target": "Org/Hildebrandt Corporation/index"
@@ -50864,6 +51192,39 @@
     {
       "crossrefs": [
         {
+          "alias": "the Sever",
+          "heading": null,
+          "target": "People/Sever"
+        },
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+        },
+        {
+          "alias": "Cassian",
+          "heading": null,
+          "target": "People/Cassian"
+        }
+      ],
+      "date": "2026-12-01T00:00:00-04:00",
+      "frontmatter": {
+        "aliases": [],
+        "campaigns": [
+          "through-a-song-darkly"
+        ],
+        "extra": {
+          "date": "2026-12-01T00:00:00-04:00"
+        },
+        "img": null,
+        "tags": [],
+        "title": null
+      },
+      "path": "People/Marcellus"
+    },
+    {
+      "crossrefs": [
+        {
           "alias": "Hildebrandt Corporation",
           "heading": null,
           "target": "Org/Hildebrandt Corporation/index"
@@ -51466,6 +51827,61 @@
         "title": null
       },
       "path": "People/Scrazzy"
+    },
+    {
+      "crossrefs": [
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+        },
+        {
+          "alias": "the Accord",
+          "heading": null,
+          "target": "Org/The Accord"
+        },
+        {
+          "alias": "Far Realms",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/index"
+        },
+        {
+          "alias": "Providence",
+          "heading": null,
+          "target": "Org/The Harlequins/Providence/index"
+        },
+        {
+          "alias": "Færrin",
+          "heading": null,
+          "target": "Geography/Færrin/index"
+        },
+        {
+          "alias": "Cassian",
+          "heading": null,
+          "target": "People/Cassian"
+        },
+        {
+          "alias": "Marcellus",
+          "heading": null,
+          "target": "People/Marcellus"
+        }
+      ],
+      "date": "2026-12-01T00:00:00-04:00",
+      "frontmatter": {
+        "aliases": [
+          "Sever"
+        ],
+        "campaigns": [
+          "through-a-song-darkly"
+        ],
+        "extra": {
+          "date": "2026-12-01T00:00:00-04:00"
+        },
+        "img": null,
+        "tags": [],
+        "title": null
+      },
+      "path": "People/Sever"
     },
     {
       "crossrefs": [

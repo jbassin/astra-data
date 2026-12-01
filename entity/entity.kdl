@@ -858,6 +858,9 @@ entity "Firmament" kind="phenomenon" page="Phenomena/Firmament" {
     source "akasha"
     source "defs"
 }
+entity "First Bastion" kind="place" page="Geography/Færrin/Infinite Horizon/Far Realms/First Bastion" {
+    source "akasha"
+}
 entity "Flintlock" {
     alias "Locke"
     alias "Footlock"
@@ -2402,6 +2405,9 @@ entity "Spark of Humanity" kind="creature" page="Bestiary/Spark of Humanity" {
     alias "Kithkin"
     alias "Umbryl"
     alias "Human"
+    source "akasha"
+}
+entity "Spirits" kind="creature" page="Bestiary/Spirits" {
     source "akasha"
 }
 entity "Stalfort" kind="place" page="Geography/Althane/Brejvasing/Stalfort" {
