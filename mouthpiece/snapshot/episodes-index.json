@@ -45027,20 +45027,20 @@
       "isMain": true,
       "date": "2026-12-1",
       "dateSortKey": 20261201,
-      "title": "Six Colors, No Faces",
-      "episodeTitle": "Six Colors, No Faces",
+      "title": "The Concept of a Bar",
+      "episodeTitle": "The Concept of a Bar",
       "hosts": {
         "A": {
           "name": "Bram",
-          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in long, rolling run-on sentences that pile clause on clause; makes big sweeping claims he then has to walk back; reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve); now and then runs clean out of sentence and lands on a shrug like \"you... you had to be there.\" Drives the recap forward and overshoots"
+          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in loose, rolling sentences that pile clause on clause, makes big sweeping claims he then has to walk back, and reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve). Leads with how a scene felt and drives the story forward, sometimes overshooting or losing his thread mid-sentence"
         },
         "B": {
           "name": "Maeve",
-          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. Lands the exact word, name, or date Bram fumbles for and hands it to him in a few plain words — she's the crispest talker of the three, short and exact, though she still says \"yeah\" and \"mm\" and restarts a sentence when the thought gets ahead of her — then gets right back into the story with him. She's not the fact-checker; she's the friend who remembers. She's as invested in the characters as he is: she wonders aloud WHY someone did what they did, floats her own theory about what a faction is really up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the table's heroics, never at him. Grounds events in how the world actually works; usually right, so let her be plainly wrong exactly once so she isn't an oracle"
+          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. The crispest talker of the three — speaks in short, plain sentences and fragments, hands over the exact word, name, or date Bram fumbles for in passing, and gets right back into the story with him. Not a fact-checker or lecturer; the friend who remembers. Just as invested in the characters as he is: wonders aloud why someone did what they did, floats her own theory about what a faction is up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the party's heroics, never at him. Grounds events in how the world works, and isn't infallible — she can misread a motive or get a detail wrong on occasion"
         },
         "C": {
           "name": "Nell",
-          "persona": "bright, eager, quick on the uptake; the new friend at the table who has played a LOT of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, a place, or a name comes up cold she ASKS what it is, plainly and without guessing, then repeats the answer back to make sure she has it. She never misremembers and never bluffs; her texture is enthusiasm — she over-asks, wants every side-thread pulled at once, is delighted by details the regulars take for granted, and now and then has to be told \"we'll get there.\" Talks fast and slightly too eagerly, often ending on a question, sometimes stacking two questions or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
+          "persona": "bright, eager, quick on the uptake; the new friend who has played a lot of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, place, or name comes up cold she asks plainly without guessing, and checks her grasp of an answer by testing its consequence or implication rather than reciting it back. Never misremembers and never bluffs; her texture is eagerness — wants every side-thread pulled at once, delights in details the regulars take for granted, and now and then has to be told they'll get there. Talks fast and leans forward with questions, sometimes stacking two or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
         }
       },
       "synopsis": "All the crew wants is a stiff drink and a few days of laying low — and in the frozen wastes of the Far Realms, there's exactly one place to find either. Too bad the only civilization for miles greets them with masked faces, uncanny glass-and-thread guns, and a firm invitation to leave their weapons at the door. Beyond the walls waits a warm city of sails, ruled by a leader whose people have been stranded far from home for generations — and who has just received a vision of a new crusade, led by an old war machine that happens to be the crew's own walking city. Out here, hospitality has to be earned, and before anyone gets that drink, they'll have to prove they're worth toasting.",
@@ -45052,2877 +45052,1537 @@
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Okay, the thing I keep coming back to is that this entire holy reckoning starts because they need somewhere to hide until the barrel scam stops smelling funny."
+          "text": "The fact that they rolled up to a fortified wasteland citadel with rifles pointed at their windshield purely because they wanted a bar to hide out in for two weeks is still killing me."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "I heard the barrel bit last week, but what exactly did they do to Grayson? They filled the empties with god's blood and called it phlogiston?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Basically. They promised more than they had, dressed up the shipment they handed over, and discovered that everybody gets much more interested in production schedules once a tithe is involved."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "They have invented fuel synthesis and immediately used it the way a raccoon uses a dog door, and now the only sensible move is to leave town before anybody asks them to do it again."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So the whole automated-our-job-with-Excel joke is just… they have to look busy?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yeah. Very hard workers, provided nobody inspects the work."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And their chosen hiding place is the only warm-looking civilization within reach, because of course it is. Not the haunted city, not the upside-down pyramid. Somewhere with a bar."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Honestly? Sound adventuring priorities."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Mm. Terrible operational security."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "They drive south and pick up right where last week left them, with humanoids on the walls pointing long rifles into the car, and Johnny's entire diplomatic position is that they would like a drink."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Which has the advantage of being completely true."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "It is almost offensively true. That's what saves them."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Not immediately, though. First they get a good look at the place."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Right, the walls are all gray stone and scrap, nothing matches, and then above it there's this enormous canopy of sails, orange and green and red, shifting on rigging like the whole city is breathing very slowly."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Are they sails for travel? Can the settlement move?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Doesn't look like it. They're more like awnings. Huge ones, adjustable, keeping the weather off."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Half a mile of festival bunting over a fortress. It's gorgeous."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "And alive. That's the part that matters out there. The wrecks don't adjust their curtains with the time of day."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, and the rifles? You said glass?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Glass tube, handle underneath, and a bunch of—"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Thread. Twisted through the inside of the tube."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Thread. Which your brain keeps trying to turn into a normal gun barrel, and it just won't."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does it even have a muzzle?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Not one they could make out. No obvious place for a shot to come out, either. Still very clearly being aimed as a weapon."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And Jorge clocks it out of character immediately. They've seen that kind of construction before, way back with the old looms, and again on the Sundom with those crawling things."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait, what looms? That's before anything I've listened to."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Old campaign technology. Same unsettling family of objects: glass cylinders, thread or cord doing work that shouldn't be possible. Josh confirms the resemblance for the players."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The characters don't get to know that, obviously. They just get to feel threatened by weaving equipment."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So the table recognizes a pattern the party can't. That's mean. I love it."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "It's a good kind of mean."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Then the people themselves come into focus. Seven of them up there, all robes and ponchos and—"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Six, initially."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Six. Thank you. Every one covered head to toe, every mask different, no eyeholes, no mouth, nothing to tell you where a face would even be."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Metal masks?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yeah. One hooked like a bird, one nearly flat and split down the middle, one shaped in waves. No explanation for the differences yet."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And autumn colors against all that frozen gray. They look like a procession that has decided to become a border checkpoint."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That's a horrible thing to have aiming at you."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Mm-hm."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "One of them calls down in common, sort of. The accent is old and bent around the edges, and Argyle works out that it's Adanian after centuries of drifting away from everybody else who speaks it."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "They can still understand each other, though?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Easily enough. No spell needed. It's the suffixes and prefixes that have wandered off, not the whole language."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So that's the first clue these people have been isolated for a really long time."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Before anyone can enjoy the linguistics, the guard tells them all to get out, lie down, and put their hands where absolutely nobody could misinterpret them."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And they do it?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "They do. There's some grumbling, but yes."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Argyle waves something white out of the car first, Johnny starts being humble at maximum volume, and the guard hops straight off the wall like gravity is a local custom he doesn't observe."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That is such a power move."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The disarmament is the real one. They search the car, open the trunk, pat everybody down, take weapons and spellcasting gear. Very practiced."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Not thieves, either. Everybody watches closely enough to be sure of that. This is security, not a mugging."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Still a huge amount of leverage to hand over before they've even heard a name."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Exactly. No weapons go into town. The car stays outside."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The guard also assures them nobody is going to steal it, because look around, where would a thief go? Into the infinite murder tundra?"
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Fair."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Argyle gets to keep the healing staff after checking that it genuinely can't hurt anybody. Sword, gun, shield stay behind."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Including the gun he never uses. A great loss to the arsenal."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait, go back to the search. You said Johnny does the humble-travelers routine, face down, which shouldn't work, except Anzu's sitting there with—"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "A librarian in his sleeve."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Sorry, what?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Osyluth. The late curator of the library at Harlequin Town, aboard the Providence."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Late, but talking?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Very much so. Enormous bone creature, a little dragon, a little armadillo. His head was struck off at the Strider's ring apparatus, and the head kept speaking."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "As heads will, when a campaign has decided it likes someone."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And Anzu just carries him around?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "In the storage sleeves, alongside Othello, his raven."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, so a bird and a severed head in the magical coat. Normal coat."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The problem is the sleeves only allow your familiar as a creature passenger, and Tanner suddenly remembers that Osyluth does not qualify merely by being bookish."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Josh grandfathers him in as a pseudo-familiar. With the very reasonable limit that this is the last talking head the sleeves accept."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That's the entire ruling? One head, as a treat?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "One preexisting head. No head collection."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "But do the guards find him?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "No. Johnny makes such a good diversion that they never circle back to the sleeves."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Face down on the ground, apologizing, declaring peace, being the least threatening armed bard in recorded history. It's magnificent."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So Osyluth enters town on a technicality and a bard being annoying."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The oldest smuggling technique known to Pathfinder."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Then Johnny explains the actual purpose of the visit, and the guard just cannot process it. Of all the reasons an unknown vehicle might approach the First Bastion, cocktails did not make his list."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does he believe them?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Enough to let them stand up. Enough to take them to his leader, too, which is not quite the same thing."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "There's this lovely exchange where Anzu says they bear no ill will, and the guard essentially says that lots of dangerous people don't. He didn't ask what they meant to do. He asked what they could do."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Oh, that's good."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "It's also exactly the right suspicion for a settlement that has survived out there."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And Benny assures them they're not clumsy, which really gets to the heart of the issue."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "A child android helping, as always."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Mm."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "They cross the wall and everybody gets that familiar fane-tingle, and suddenly it's warm. Not magically comfortable in a vague way, either. Proper respite from air that had been pulling the life out of them."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Had the cold not been hurting them before?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "It would have, but they'd mostly been inside vehicles and buildings. This is the first long enough exposure for it to matter."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "So the secret to civilization is a magical roof and several thousand armed people."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Several thousand?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That's what the Sever later says. At this point they just see a busy, dense settlement."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Every citizen masked, every citizen robed, every citizen armed. The visitors had to leave their sword in the car and the woman selling lunch has a glass rifle on her back."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait, everybody? Not just the watch?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Everybody they notice. Older swords and maces, too, not only the thread weapons."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Argyle objects on principle. The guards are extremely untroubled by his discovery that citizenship has privileges."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, that's funny."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "And then there are the raiments."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Oh, yeah. That description lands and the whole shape of the place changes."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "I know they've talked about raiments on the last couple episodes, but remind me what's visible here?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Divine blessing spilling out into light around a person. Normally the colors tell you something about their gods. Pearlescent for the Host, gold for the Judge, that kind of thing."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "These people have all of it. Six gods' colors patched through one another, different amounts on every person, like tie-dye made out of miracles."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Every person has that?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yeah. And strong raiments. Some are beginning to wrap around their bodies, which tells the party these aren't fragile villagers."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Is six colors impossible?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "No, and that's important. It's socially unheard of back home, not mechanically impossible. The churches are siloed. Belvedere might mix the Watcher and the Pulse, but all six suggests a completely different religious life."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Meanwhile the party walks in with one color apiece and bare faces, looking like the weirdos."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So the locals' weird religion also makes them physically powerful?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "It tells you divine connection is everywhere here. That's enough to make any fight at the gate a terrible idea."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Argyle, naturally, chooses this moment to slink around in his enormous gold raiment with his gold staff, trying not to be conspicuous."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "How is that helping?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "It isn't. It's very good, though."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Their escort asks why the Strider came here, not why they personally want wine, and Johnny gives him the abbreviated speed-bump explanation."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The guard's answer is bleak. There's no easy way back. Coming outward is difficult; returning is worse. His ancestors came knowing they wouldn't go home."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does he say what they were looking for?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Something they never found. That's all the party gets, because they're still possible spies and he's not going to recite the national tragedy at them."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Reasonable."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "He takes them toward the central tower, the thing holding the sail rigging. Ten minutes through crowded streets, into an old makeshift structure that's been added to until it became a court."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And the court is a tent and a throne and a stone floor and battle mosaics, with the same colors everywhere, and then they see who's sitting above it."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "The Sever?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The Sever, yes. That's the only name or title they get. Leader of the settlement, no convenient biography attached."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, who is she, and why does her mask glow like god's blood?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The second question is doing a lot of work because nobody answers it."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Her mask is more ornate than the others, with pale blue light inlaid in the metal. Same hue, same quality as the god's blood they've handled."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Not a little similar. Similar enough that dismissing it as a coincidence would be a choice."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "But is it actually god's blood in the mask?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "They don't establish that. No visible vial or liquid. Just light in the metal."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Which could mean it's powered by the stuff, or made to commemorate it, or the same blue keeps recurring because something underneath both things is—well, pick your nightmare."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does the same blue show up anywhere else?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yes. A blue cylinder in the oldest-looking part of the mosaic, with something shapeless suspended inside it."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "See, that is why I want the mask to be more than jewelry."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "I'd like that too. Wanting isn't evidence."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "All right, before the mosaic swallows the whole episode: what is the Strider, exactly? I know they've been riding it, but why would this settlement call it their war machine?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The Strider is the Providence. A walking city, built at Ragged Roost to carry pilgrims toward the Voidward Wall. Enormous metal body, three-hundred-foot legs, extra spinning rings for the long crossing."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "It's the party's ride, their housing crisis, their machine-god basement, and now apparently somebody else's missing religious implement."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So the mosaic actually shows that city?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "A huge platform on legs, surrounded by people. Six points of light stand out from the crowd, one in each god's color."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And above it, three spirit things. A metal upper torso with giant arms, one almost a cannon; a golden orb with veins running through it; and that blue cylinder."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Is the torso their Machine God?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "It certainly invites the comparison. The party has that old Heart deep in the Providence's lower hull, the broken upper half of a mechanical man with light in his chest."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "But nobody hands them a labeled museum plaque for the other two."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Good, because I was about to ask whether they'd just found three more gods."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "They found three figures. Anything beyond that is us guessing."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "I'm comfortable guessing irresponsibly."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "You guessing responsibly would worry me."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The mosaics then move through battles. Their robed side against monsters, armies, things nobody recognizes."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Until Argyle looks at one early panel and realizes his eyes have been sliding over the enemy."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Sliding how?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "At first it's just two ordinary armies. Look harder and the other side has mandibles, antennae, secondary eyes. Insect features hidden inside something almost human."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And Argyle gives it this little nod and whispers, \"Look again. It's the Herald.\""
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Oh no."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Anzu immediately performs total normality at the tapestry. Johnny starts sorting bug people into increasingly unhelpful categories. It's a joke wrapped around a genuinely awful recognition."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Anzu even decides this means they're among allies, which is a wonderfully wrong direction to sprint for about half a second."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Who is Herald? I've heard the name in the recent episodes, but why does everybody go quiet here?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "An Ashen Pact deity. Mundane and godly at once, able to look like an amalgam of everybody you've ever seen. Under that glamor: the mandibles, extra eyes, antennae, a circular horn from the chest."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And it spent centuries worming into the Strider's first inhabitants. Its followers came aboard the Providence as the true kin. So this isn't just an enemy whose picture happens to be on a wall."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "It's an enemy with a claim on the same city."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Exactly."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And now there's a room full of masked people who may have been killing Herald's soldiers before the party's homeland knew how to spell its own name."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait, does the Sever know the name Herald?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Not yet, and Argyle's attempt to be endearing about it is… well, he points at the holy mural and basically says they've fought that one."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "She's still deciding whether they're compromised. Being familiar with the thing in the mural is not automatically reassuring."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Right. Could be enemy knowledge, could be enemy membership."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "But before that whole diplomatic collapse, there is wine."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "There is wine because Johnny has just promised, under a very good diplomacy check, that they truly came to drink and lie low."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Is she hospitable immediately?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Guardedly. Servants bring a decanter and cups. She offers wine, gestures for them to sit on the floor. No chairs yet."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Benny asks for milk and learns that this settlement has no mammals available for dairy, which is somehow one of the saddest logistical details of the night."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "No milk in the frozen apocalypse? Shocking."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "He takes it well."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The wine turns out to be closer to grape beer, weak enough to drink through the day, except it also fills you with the profound conviction that you should be punching something."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Oh, that's not wine."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Technically it's a poison effect. Everybody else handles the first rush; Johnny does not."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Johnny takes a sip, becomes Benny, announces how Benny he feels, and punches Anzu."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "He actually hits him?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Just clips him. Then he turns toward Benny, which goes about as well as punching an armed android child should."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Argyle burns through resources to cleanse it before this turns into an actual brawl, and Johnny bounces off Benny and hurts his own hand."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And the Sever's response?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Oh, she forgot to mention the first drink can be a rush. It keeps people in fighting spirits."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Forgot! The woman has prophecies and hidden guards and a throne, but beverage warnings slip her mind."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Benny likes it, doesn't he?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Benny thinks it feels great."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Of course he does."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That's a funny scene, but it's also a little threat demonstration, right? Their everyday drink makes outsiders lose control."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yeah. She controls the room even while feeding them."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Then she asks how they stole her war machine, and the tone drops straight back through the floor."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "What do they say?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The truth, mostly. They weren't the original thieves. Somebody else stole it, they got tickets aboard, the other people made a magical mess and died, and the city snapped out here with them on it."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Anzu says they got a ticket, which is technically accurate and sounds like the worst alibi ever constructed."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does she think they're still working with the original crew?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That's her suspicion. If they aren't the original people and aren't compromised, then maybe they can be friends. That's a lot of if."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Johnny tries explaining the Ashen Pact. Six evil gods, Herald among them, one recently dead at their hands. She has never heard the organization's name."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So their big credential doesn't translate."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Not at all. Argyle mentions Esoterica and gets that beautifully dry response about having killed unfamiliar things too."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Congratulations on your irrelevant murder."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "To be fair, killing a god two days ago should count for something."
-        },
-        {
           "speaker": "B",
           "name": "Maeve",
-          "text": "It will. Just not yet."
+          "text": "Not even a specific bar. Just the concept of a bar."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "She finally stops circling and tells them why she's hostile. A month ago she had a vision that looked exactly like a trap, and now events are matching it."
+          "text": "Right, they're out here in the frozen end of nowhere going, well, we're definitely not drinking at the floating upside-down pyramid, so let's try the only town on the horizon."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Do her people get visions often?"
+          "text": "Okay, I caught the last couple episodes, so I remember them driving toward the walls, but what was that whole tithe con Benny was joking about at the start? Why are they laying low in the first place?"
         },
         {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The last one was close to seven hundred years ago. That one helped strand them out here."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "So the new vision says a crusade is coming, led by an old war machine, and then the old war machine parks nearby and these four damp idiots wander in asking for a bar."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "I'd suspect a trap too."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Absolutely. Either the vision was real, or the party is working with whoever manufactured it."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And Johnny, in the middle of this, quietly summons mythic power."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait, can he do that without anybody noticing?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "There's no glow, no gesture required. Josh describes it as plucking at the plot for an edge."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Except he still knows, with absolute horrible certainty, that the woman on the throne has just done the same thing."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Oh, I don't like that."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "No visible tell. Just two people in a diplomatic meeting silently reaching for the same impossible lever."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "She desperately wants the vision to be true. That's the sad part. She's not intoxicated by destiny; she's offended that these random people don't seem to know anything about it."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Because if they're nobody, the promise might still be false."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Right. And Anzu gives her the only answer he has: lately they keep stumbling into things that look far too important to be coincidence."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Fate and destiny are ordained by gods looking in from outside, she says. Very reassuring to people whose recent lives have been one long ordained pileup."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does anybody actually promise to lead the crusade?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "No. They promise where they stand. Færrin against the things trying to break in, burn it, crush it, subjugate it."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Josh has already seen them pass the social tests, and then there's one last terrible little chance roll, and it comes up about as kindly as it possibly could."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Meaning that room was much closer to violence than the wine made it look."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "There were hidden attackers around the chamber. When she chooses to believe they're allies, those people visibly relax."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Nothing makes you feel welcome like discovering the wallpaper was aiming at you."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Mm. No kidding."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Then chairs arrive, tables arrive, food arrives, and the Sever comes down off the throne to eat lunch with them."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "And takes off her mask."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "What's underneath?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "A tuxedo catfolk, which somehow makes the audience more serious."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Seal-point ragdoll, eventually. The table takes an entire detour through cats and birds to get there."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Right, I had her coloring wrong. White fringes, black face, and Josh eventually settles on the cat breed. The important thing is that she unmasks to eat with them."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Is everybody there catfolk?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The whole city is secretly cats, and that's when—no, sorry, they establish the Sever and later one of her sons. Everybody else could be anything under those robes."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Exactly. Don't turn two cats into a census."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Still, she takes the mask off. That has to be a trust gesture."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "A huge one. And she starts asking ordinary, painful questions about home."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "She remembers Raelion. Johnny tells her he was from there and that the country is gone."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "She apologizes for his loss and remembers Harrier as a good fighter, which is such a strange little bridge across centuries. One person at that table knows the old world only as memory."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Poor Johnny."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yeah. He gets a lot of comedy tonight, but that one's quiet and nasty."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "She also tells them they aren't a crusade. They didn't know they were embarking on one, and she doesn't think they understand the enemy."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Harsh, but not baseless."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Johnny objects to the second part. Anzu tries to explain the scale of what they've been up against and the politics still splitting the Strider."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Argyle hears crusade and is basically already packing. The rest of them are doing nuance; he's checking whether his shield is crusade-ready."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And that's when the geography lesson happens?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yeah. They explain the Voidsong, the pilgrimage voidward, the race to reach it before the enemy does."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And the Sever listens to their route like somebody listening to a very confident person give directions to the sea by walking inland."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, what are the two firmaments? Why is voidward not the edge of the world?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "The firmament they usually talk about is a shell around Færrin. The Accord crossed it to get out here. But there's another, inner sphere deeper in."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "They thought going voidward meant going out. The Sever says no. From outside, you come in toward the home they call Prime Færrin, and if you keep going voidward, you go deeper."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So Prime Færrin is inside one shell, and past the Voidward Wall there's a second, inner region?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That's the model she gives them. She's not even willing to bless real true Færrin as the name for it. Just an inner sphere."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And the Far Realms are outside the outer shell?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Yes, way out in purgatory, which is why you can't simply stroll sideways around the wall from the car."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That was her practical objection. If voidward only meant outside, and they were already outside, they could just walk around to it. Clearly that's not the journey."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait. So their whole mental map was a line when it's really… nested shells?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Nesting bowls with a haunted pilgrimage route through the middle."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That's not a bad way to hold it."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And the Voidsong seems to be beyond the inner wall, not merely beyond the shell they already crossed?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Right. That's why their destination doesn't stop being relevant just because the Providence ended up out here."
-        },
-        {
           "speaker": "A",
           "name": "Bram",
-          "text": "Everything they know is wrong. Well—geography. Everything they know about geography is wrong. Their opinions about beer remain rigorous."
+          "text": "Oh, that was their— their masterpiece last week. They basically cheated the folks back on the Strider by taking a bunch of empty barrels, filling them with God's Blood disguised as phlogiston, and handing them off to Grayson like they'd busted their backs scouring the wastes for them."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does she know what the inner sphere looks like?"
-        },
-        {
           "speaker": "B",
           "name": "Maeve",
-          "text": "No descriptions. Her people thought in terms of toward the gods and away from the gods, not the party's more formal directions."
+          "text": "Eight barrels in forty-five minutes. Grayson immediately realized it was too easy and threatened to take over the whole operation if they didn't go out and find more."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And she says this used to be common knowledge among the Six and their attendants."
+          "text": "So Benny's recapping it like they painted a turkey blue and told everyone it was a snipe, and now they're pretending to look busy."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Then why has nobody told the party?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That's the question. Could be centuries of lost teaching. Could be churches each guarding a fragment. Could be something uglier."
+          "text": "Like when you finish your work early and have to wiggle your mouse so nobody gives you another assignment."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "My money is on somebody deciding the public didn't need the second half of the map."
+          "text": "Exactly. He literally called it automating their job with Excel and ducking out to Mexico for two weeks."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Mine's less deliberate. The Accord left before the modern religious organizations hardened. Of course their common knowledge isn't ours."
+          "text": "Except Mexico turned out to be a salvage fortress with six masked guards aiming glass rifles at their truck."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Both are horrible in different ways."
+          "text": "Oh, those rifles were so creepy. The second the GM described the barrels not even having an open end—just a glass tube with thread twisted through the inside—I would have thrown that car in reverse."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Good, I was worried we'd run out."
+          "text": "Yeah, that was a huge moment for the table, too, because Jorge clocked it right away. Those look just like the looms from their first campaign, and those, uh, those weird crawling things they ran into on the—"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Then she gives them her people's side of the mural. They are the Accord."
+          "text": "The Sundom."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, who are the Accord, and why have they been stranded out here for seven hundred years?"
-        },
-        {
           "speaker": "A",
           "name": "Bram",
-          "text": "Champions from the Eddic Crusade, eyes and arms of all six heroes at once, not sworn to just one patron, which explains the patchwork raiments."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "They fought beside the Six against the dark powers that had taken over Adan. Useful during the war. Much less welcome afterward."
+          "text": "The Sundom, yeah. So the characters have no clue what they're staring at, they just know it's shaped like a gun and pointed at their heads, while the players are sitting there going, oh no, we know that tech."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Because of the six colors?"
-        },
-        {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That unity became evidence of impurity to the churches that formed afterward. They were driven out of the world entirely."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Their founder got the vision that the Strider, the machine they'd ridden through the crusade, had been taken. They went after it to return it to its rightful owner."
+          "text": "And the whole town looks wrong in the best way. Scrap-metal walls cobbled together out of salvage, and then these half-mile-wide sails stretched overhead in bright reds and oranges and greens, slowly shifting on rigging like the place is breathing."
         },
         {
           "speaker": "C",
-          "name": "Nell",
-          "text": "And followed it through the firmament?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "All the way out here. Under an agreement that allowed no return. Then they never found it."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Seven hundred years stranded, chasing their own holy tank—"
+          "name": "Nell",
+          "text": "Wait—not even moving the city, just tilting like awnings?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Centuries stranded. Seven hundred years since the last vision. Related clocks, not the same one."
+          "text": "Mm. Adjusting with the light, or something automated. Against all that dead gray waste outside, it's the only thing out here that feels alive."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Related clocks. Thank you. Either way, their descendants build the First Bastion and keep fighting things trying to pry the firmament open."
+          "text": "And the guards on top of the wall are completely wrapped head to toe. Autumnal ponchos, hoods, sleeves covering their hands, and these solid metal masks with no eyeholes, no mouths, nothing. Every single one a different shape."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "So the city the party has been eating and sleeping in is the relic their ancestors failed to recover."
+          "text": "No eyeholes is always bad news. If an NPC doesn't need eyeholes to aim a rifle at you, their stat block is higher than yours."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "And it appears a few miles from the settlement after all that time."
+          "text": "Fair read. Especially when one of them just steps off a twenty-foot wall, drops straight onto the ground without blinking, and tells them to get out and put their hands down."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The chances have to be nothing. Not cosmic nothing. Worse than nothing. Except Argyle points out the Strider apparently originated here, moved, and snapped back, so the first vision may have been right too."
+          "text": "And he's speaking this weird, drifted version of— of old Calarian, right, with all these strange prefixes tacked on—"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "She doesn't find that comforting. Her people still paid centuries for the journey."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "No, of course not. Being technically correct doesn't unstrand anybody."
+          "text": "Adanian."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "It's not much consolation, she says, and that might be the most restrained sentence anybody manages all night."
+          "text": "Adanian, yeah, like they haven't talked to anybody from home in a very, very long time. So Argyle's sticking a white shirt out the window, Johnny's yelling that they come in peace, and they actually comply. They get face-down on the dirt."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Do they tell her they have a way back?"
+          "text": "I mean, smart move tactically, except the moment the guards start popping the trunk and patting them down for weapons and spell catalysts—that's terrifying for a Pathfinder party. You're letting strangers strip your whole kit before you even see the map."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Argyle does. The party has that arrangement with entities they barely understand, and he immediately offers space."
+          "text": "They were watching like hawks to make sure nothing got stolen. At least the guards weren't looting them, just disarming them."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Argyle's foreign policy is if you like my walking city, have you considered living in it?"
+          "text": "Which led straight into my favorite guilty panic of the whole night, because the GM looks over at Anzu and goes, hey, are you hiding the nature of your sleeves?"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's generous and also a giant problem."
+          "text": "Oh, the talking head. Who is Osyluth, by the way? Because Tanner suddenly admitting he's been smuggling a severed head illegally in his coat sleeves had me losing it."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Very much both."
+          "text": "Osyluth used to be the curator of the library at Harlequin Town, aboard the Providence. A huge bone creature, sort of a cross between a dragon and an armadillo."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Before they can work out boarding, Johnny asks whether she knows any enormous terrifying gods nearby, because apparently they need to kill two more."
+          "text": "And a while back his head got chopped clean off at the Strider's ring apparatus, except he just... kept talking. So Anzu's been carting him around in his sleeves of storage right next to his raven."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Just casually expanding the itinerary."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "She's seen the fingerprints of malignant gods all over the Far Realms, but not their bodies. She doesn't have a handy address."
+          "text": "Which you're only supposed to be able to put your familiar in, right? No other creatures."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Then how can she help?"
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yep. Tanner checks the item rules mid-search and has to go, uh, sorry Josh, I've been breaking the rules of the sleeves."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "A ritual. A piece of any god, plus the remains of a follower of the particular god they're seeking. Together those can locate the body."
+          "text": "And to the GM's credit, he didn't blow up their spot over a rules oopsie. Just grandfathered Osyluth in as a pseudo-familiar and told him that's the last talking head he's allowed to keep in there."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Any divine piece for the first ingredient, but the follower has to match the target?"
+          "text": "Still, if those guards had searched Anzu's arms, they'd have found a severed bone head and a concealed gun. That's a fast way to turn a pat-down into initiative without your weapons."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, a hundred percent. Thank god for Johnny. The guy is literally lying face-down in the gravel, babbling about how soft gold is and quoting Yeats—"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That's the distinction."
+          "text": "Running one of the cleanest diversions he's ever rolled."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And the party immediately starts thinking about Herald, because there are still agents aboard the Strider."
+          "text": "—and the guards get so thrown off by this weird half-elf rambling from the dirt that they completely forget to finish checking Anzu's sleeves."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "They have the second ingredient in theory. What about the first?"
+          "text": "A bard doing bard things from prone. Respect."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "This is where they all begin staring at one another like people trying to remember whether they left a god in the car."
+          "text": "And then the guard finally asks who they are, and Johnny just hits him with the unvarnished truth. Like, listen, funny story, we made a dumb play on our Strider and we need to lay low and get a drink for a few days."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "They know where a dead god is. Esoterica, from two days ago."
+          "text": "You could hear the guard's brain short-circuit through the mask. He had fifty different spy scenarios lined up in his head and \"we wanted a pub\" was not one of them."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "I heard that fight. I did not hear anybody say, by the way, keep the accessories for ritual purposes."
+          "text": "And then Johnny tries to introduce them as Iconoclasm and immediately gets told that's blasphemous."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Neither did they."
+          "text": "Right. Good reminder of where they are. You don't walk into a deeply religious fortress and lead with \"hello, we are the iconoclasts.\""
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "There's some very optimistic talk about whether the Herald song itself could substitute, and no, a resonance in your head is not a piece of a god you can put on the altar."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Good. Keep those two mechanisms separate or my head hurts."
+          "text": "At least they let Argyle keep his staff of healing since it doesn't cast anything offensive. He tosses his sword, his shield, and the gun he never uses back in the truck, and the guard's basically like, look around, who's going to steal your car out here?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "The song question opens a different door."
+          "text": "Argyle calling it a high-trust society right after being held at glass-rifle point was very Argyle."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "A much worse door."
+          "text": "Then they actually cross the wall, and the whole vibe flips. They get that familiar Fane tingle, and all of a sudden it's warm. Because out in the Far Realms it's freezing and quietly draining the life out of you, and inside the walls it's temperate and packed with people."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "The Strider steering?"
+          "text": "Packed with armed people. I loved Argyle immediately going, hey, wait a second, why does everybody in here have weapons?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yeah. Argyle realizes that if the city runs on song, maybe Herald's harmony could be used. The Sever confirms the principle."
+          "text": "Because they live there. And the crew doesn't."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Enough people carrying one song, and the machine at the center can be directed. Enough people carrying Herald's song, and the Providence could walk straight toward Herald."
+          "text": "Not just armed, though—everybody on the street is rocking a massive divine raiment. Like, random citizens walking around midday with raiments big enough to start wrapping around them like armor."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "So the true kin wouldn't just need to corrupt the crew. They'd need enough voices."
+          "text": "Hang on, that's a huge mechanical tell. If the average townsperson walking to the market is built like a high-level veteran, then disarming the party at the gate wasn't even because the guards were scared—it was just policy."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Exactly."
+          "text": "Pretty much. If this crew had tried to shoot their way past the wall, it would have gone very badly."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And Johnny asks whether that was the original plan: take the walking city back to the thing singing through its passengers."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That would explain a lot about why Herald's people kept embedding themselves instead of just destroying the place."
+          "text": "And it wasn't just the size of the raiments, it was the colors. Pearlescent for the Host, gold for the Judge, silver for the Compelled, red fire for the— wait, what's the red one?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "It would. It's still a theory, but it's a theory with a working mechanism now."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The awful mirror is that the party can do the same math. If they can weaponize the harmony, the Strider becomes a compass you can ride."
+          "text": "The Heir. And white light for the Pulse, plus the Watcher. All six Outer Gods mashed together on every single person like tie-dye."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "A compass the size of a city, pointed at a god."
+          "text": "Wait—sorry, I'm still piecing the religion together. Why is having all six colors weird? Can't people just worship a pantheon?"
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "In theory, sure. Mechanically nothing stops it. Back on Færrin, though, the churches for the six Outer Gods are completely siloed off from each other."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Yes! Terrible! Great plan!"
+          "text": "Yeah, in Belvedere you might see two mixed together—like Watcher and Pulse—but all six on one person? Nobody on Adan does that."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Assuming they can control who it's attuned to, and assuming walking toward Herald is healthier than walking away."
+          "text": "Which also means the party sticks out like four sore thumbs. Single-color raiments, uncovered faces, rolled up in a truck."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Right, that's the cost. They're not talking about casting Locate God. They're talking about steering their home into its mouth."
+          "text": "So to these people, the party looks weirdly narrow—and to the party, this whole town looks like a walking theological anomaly."
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. And the guard escorting them isn't letting them anywhere near a tavern. He's grilling Johnny on why their Strider is out here, and when Johnny says they hit a speed bump and got snapped over, the guy just goes, well, there's no way out."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "See, Nell gets it."
+          "text": "Coldest line in the first hour. Basically tells them his ancestors came out here knowing they could never go home, and the crew didn't even have the decency to know they were stranded."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "It also gives them a possible explanation for the city's path without proving one. Don't let the elegance close the case."
+          "text": "And when Anzu tries to smooth it over—saying they bear no ill will—the guard shuts that down flat. Doesn't matter if you mean harm, matters if you CAN cause harm."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Noted. Creepy, useful, unproven."
+          "text": "Oh, I liked that guard. No nonsense, zero small talk, straight to the boss."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "That's my favorite kind of useful."
+          "text": "Straight into the giant tower at the center where all those massive sails are hung. Inside there's this huge tent-like audience hall, stone floor, raised throne—and sitting up there is the leader, the, uh, the Sovereign."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Argyle then repeats the invitation more concretely. They're heading back toward Brine; some of the Accord could come."
+          "text": "The Sever."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, the Sever. Same robes as everyone else, except her mask is way more ornate, and it's inlaid with this pale blue glow that's the exact same hue as god's blood."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Does the Sever want to abandon the First Bastion?"
+          "text": "Okay, who is the Sever? Have we heard that title before, or is she brand new? And why is her mask glowing like god's blood?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "No. Many of her people have made this home. She doesn't know how they'd fare in the Strider's politics, which Anzu has already warned her about."
+          "text": "Brand new. No clue yet where the title comes from, or whether there's actual liquid inside the mask—the GM said there's no obvious fluid, just inlays with that unmistakable blue glow."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Some will want to go. She might want to go herself, but she may not be able to leave the people staying behind."
+          "text": "Which is wild, because they were literally just messing with god's blood last session for their fake-barrel scam, and now the leader of a lost fortress is wearing it on her face."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "How many are we talking about?"
+          "text": "That cannot be a coincidence. Either she's tapped into a dead god, or whatever Heart is powering this Fane is linked to the same stuff."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Thousands, potentially."
+          "text": "Could be both. Because right in front of her throne, inlaid into the floor and walls, is this giant run of battle mosaics—and the very first one on the left stops the whole table dead."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Argyle starts mentally stacking crusaders in the lower decks and suggests they consult their Heart about room and contracts."
+          "text": "It's the Strider. A massive metal platform on huge legs, surrounded by a sea of people, with six bright points of light standing out in the six colors of the gods, and three giant spirit figures towering behind it."
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "One of them's the upper torso of a metal humanoid with a cannon arm—which is unmistakably the Machine God from deep in the Providence's hull. Then a translucent golden orb with veins, and a glowing blue cylinder with something amorphous floating inside it."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Okay, but that's food, beds, internal factions, armed passengers, religious conflict—are they offering refuge or importing an entire new government?"
+          "text": "Hold up—okay, I know they're living on the Strider, the Providence, right? That's the giant walking city. Why does a stranded town out in the Far Realms have their ship painted on the throne room floor like a holy relic?"
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because— well, we're about to get to the full story in a minute, because they haven't even pieced it together yet, they're just staring at the mural going, hey, that's our house!"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "They haven't worked that out. No refugees board tonight. No promise gets fulfilled."
+          "text": "And then Argyle keeps looking down the wall, past a few more battles, and catches the second big mosaic. A much smaller band of these robed fighters—no Strider, no six points of light, no three spirits—fighting an army that your eyes just kind of slide right off of."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And the Providence already has Herald's people, Machine God's grievances, their own politics. Add the Accord and you may get a crusade or the world's most heavily armed co-op board meeting."
+          "text": "Until Argyle rolls through the roof on perception and forces himself to focus, and underneath the glamor it's all mandibles and antennae and extra eyes."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Would Machine God even accept their claim that it's theirs?"
+          "text": "And Argyle whispers \"Herald,\" and everybody else just stares blankly. Who is Herald? Because the whole table went dead quiet—and then immediately started doing the Westworld bit."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That's the conversation I want. Built for pilgrims, used as a war machine, occupied by the Herald's true kin, now carrying Iconoclasm. Ownership is doing a lot of unpaid labor."
+          "text": "\"Doesn't look like anything to me.\" Yeah, that was great. Herald is one of the Ashen Pact—an evil deity that's mundane and godly at the same time, looks like an amalgam of everyone you've ever seen until you look past the glamor and spot the bug parts."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Everybody has a deed written in a different century."
+          "text": "Real nightmare fuel. It wormed its way into the Strider's original inhabitants over centuries, so there's this whole faction of Herald's followers—the \"true kin\"—who were sleeping in a hospital up on the third floor of the Providence."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And nobody has asked the city."
+          "text": "Oh, so seeing Herald's bug-people on the mural means this town has fought the exact same enemy the party's been bleeding against."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Assuming the city and the Heart are even the same answer."
+          "text": "Right. And not recently—pretty early on in their wall of history, right after they lost the Strider."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Oh, that's mean. Keep that one."
+          "text": "So the guard introduces them to the Sever, Johnny doubles down on the \"we're just here to lay low and drink\" story, and because it's technically true he doesn't even have to bluff. She actually invites them to sit on the floor and have some wine."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Mm."
+          "text": "No chairs, though. Make them sit on the stone."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Anyway, the Sever finally says the quiet part. She believes their convictions. She doesn't yet believe they can carry out the job."
+          "text": "Classic power move. And Benny—nine-year-old android Benny—raises his hand and asks for milk."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Even after they killed a god?"
+          "text": "And she deadpans back that they don't have any mammals."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Especially then. Was it a fluke? Pretty competent isn't enough when the next gods are supposed to follow."
+          "text": "Which is a weirdly grim world detail dropped right inside a joke. No livestock. No mammals at all out here."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And this stops being a military audition and turns out to be a mother asking whether she can entrust her sons to them."
+          "text": "Then they sip the wine, and the GM goes, cool, everybody roll a fortitude save."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Oh."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "She may not be there for the crusade. Her children will be. She wants some reason to think these strangers won't get them killed."
+          "text": "Never drink the mystery wine in a strange throne room! That is Pathfinder Rule One."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "She was about to make them fight something just on general principle, then Anzu casually produces a broken crystal ball and the entire conversation trips over it."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That's the piece of a god?"
+          "text": "Argyle immediately rolls a natural one, panics, burns a mythic point, and rolls a natural twenty on the reroll. Just pure comedy."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "An object of clairvoyance Esoterica dropped. Broken, yes. Anzu has been trying to fix it, but nobody had worked out whether divine loot counted as divine substance."
+          "text": "Meanwhile Johnny fails. And it turns out it's not even strong alcohol—it's low-proof table wine, basically grape beer they drink all day—except it's spiked with some kind of fighting-spirit stimulant."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The Sever has to stop them and point out that they've been discussing where to find a piece of god while holding one in front of her."
+          "text": "Johnny takes one sip and loses his mind. Starts yelling that he feels like Benny and just hauls off and punches Anzu square in the face."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "So it's not just a focus she owned? It counts?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "She treats it as exactly the sort of relic the ritual needs."
+          "text": "Right in front of the queen!"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Two days ago they killed a god and looted the murder scene. Tonight the loot turns into the handle on the next quest. Extremely satisfying."
+          "text": "Right on the throne room floor! And then he goes to punch Benny next, bounces right off Benny's metal body, and hurts his own hand while Argyle's scrambling to burn a fifth-level spell slot on Cleanse Affliction just to calm him down."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And grim. They're still carrying pieces of that fight around without understanding them."
+          "text": "Spending a fifth-level slot and a mythic point on a complimentary glass of lunch wine is brutal resource attrition. The Sever didn't even have to roll initiative to drain them."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That's Esoterica's whole aftermath in one object."
+          "text": "And she barely reacts. Just goes, oh, forgot to mention, it's a bit of a rush the first time, keeps you in fighting spirits."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The Sever is almost offended by the party's failure to inventory its miracles."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Does this mean they can do the ritual immediately?"
+          "text": "I love her already. She is completely unfazed."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "No. They have one ingredient and a candidate target. They still need the matching follower's remains, and no ritual happens tonight."
+          "text": "Until she gets down to business and asks them flat out how they came to steal the war machine they're riding around in."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "They talk about Herald's agents, about Esoterica's body, about Giant possibly being findable if it hasn't moved. Options, not a completed plan."
+          "text": "Yeah, the temperature in that room drops fast. They're tripping over themselves explaining they bought tickets, somebody else stole it, everyone who stole it is dead now—and Johnny's trying to flex that a statistically significant portion of their crew are very powerful birds."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Which body would you hunt first?"
+          "text": "Anzu is literally sitting right there!"
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Argyle looked like he was about to have an aneurysm. You could feel him staring at his friends thinking, we are going to die in this tent."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Herald. Absolutely Herald. Walk the city at the enemy, find the body with the crystal ball, solve two problems with one increasingly haunted city."
+          "text": "So Argyle jumps in and tries to steer it back to business. Brings up the Voidsong, brings up Fairrin Prime, points at the bug mural and calls out Herald and the Ashen Pact."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "I'd rather locate something they aren't currently standing inside the plans of. But I see the appeal."
+          "text": "Which briefly backfires, because the Sever has no idea what the Ashen Pact is. When Argyle says they killed one of them—Esoterica—she hits him with pure sarcasm. Congratulations, did you know I killed three of the Flargen Far?"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Game-wise, the follower ingredient is easier aboard the Providence. Strategically, that's also where the party is most vulnerable."
+          "text": "Okay, that actually makes a ton of sense. If her people have been cut off for centuries, why would they share the party's names for modern enemy factions?"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "You see why this campaign is a gift."
+          "text": "Exactly. Johnny has to step in and translate—six evil gods, Herald's one of them, there were five others and now there's four—and she leans over, whispers to an attendant, and finally lays her cards on the table."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "The Sever does not waive the test just because Anzu has good pockets. She still wants proof, and if nothing else, it'll be entertainment."
+          "text": "A month ago, she got a vision. First vision any of her people have had in seven hundred years."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Can they prove worth without fighting?"
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Five hundred—wait, no, seven hundred, right?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "She gives them a narrow out: if they can kill things without fighting, fine. Otherwise, no."
+          "text": "Seven hundred. The last one was what got them stranded out here in the first place."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Johnny briefly investigates punching his way through the concept of negotiation and decides to fight."
+          "text": "And this new vision is of a crusade. A new crusade, led by an old war machine. And then a month later, an old war machine parks on her doorstep and four weirdos drive up asking for a drink."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Are they fighting her sons?"
+          "text": "Oh, no wonder she thinks it's a trap. If you're the leader of a bunker and a prophecy suddenly walks through the front door looking like four idiots in a truck, you assume someone's setting you up."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Not initially. She proposes summoning the guardian spirits that protected her people for centuries."
+          "text": "Right. And then Johnny does the slickest, dumbest thing of the scene—he tries to quietly summon mythic power just in case things go sideways."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then Argyle suggests fighting alongside the sons instead, to see whether they have chemistry, and she likes that idea far too quickly."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Better test, honestly. Anyone can look good hitting a bear next to strangers."
+          "text": "Because there's no glow, no visual tell, right? You're just quietly plucking at the plot of the world."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "And she clears lunch out of the hall. Plates, table, everything. Arena in the middle."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Argyle is still eating. His mouth is full of diplomatic stew while the floor becomes a combat map."
+          "text": "Except the second Johnny tugs on that thread, he feels the Sever sit right there on her throne and summon mythic power straight back at him."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Do they get their weapons back?"
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Yes, brought in for the test. She puts her mask back on and sends for her children."
+          "text": "Oh, that gave me chills. Mechanically, that's the GM telling you without saying a word that this NPC is playing on the exact same mythic tier as the party. Do not push this button."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then she informs everybody that if they die, the crusade wasn't meant to be and her hopes will be crushed. Good luck, I guess."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Wait, is this a sparring match or not?"
+          "text": "Yeah, Noah's reaction was just pure \"oh no.\" Like, cool, we're not fighting our way out of this room."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Not in any comforting sense. She wants the spirits genuinely trying to kill them. Bloodlust is part of the proof."
+          "text": "So Anzu steps up and plays the fate-and-destiny card. Basically says, look, we've been caught in this giant web stumbling into world-shaking stuff for weeks, maybe your vision and our bad luck are the same thread."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "No mercy rule. She says it with the warmth of a woman who has just fed them."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "That's monstrous."
+          "text": "And she boils it down to one simple question. Fairrin is under siege from outside and from within—where do you stand? They pledge themselves against the Ashen Pact, pass their diplomacy rolls, and the whole room shifts."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "It's also the only test that answers her question. She isn't hiring entertainers."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Then the boys arrive."
+          "text": "She makes a tiny gesture, and guards they didn't even know were lined up in the shadows ready to kill them visibly relax."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Who are Cassian and Marcellus? Are these established Accord characters?"
+          "text": "They had ambushers trained on them the whole time?"
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The whole time. Unarmed, sitting on the floor, one bad answer away from getting ventilated by glass-thread rifles."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "New tonight. Her sons, and also backup characters. Jorge plays Cassian alongside Argyle; Tanner plays Marcellus alongside Anzu."
+          "text": "Instead, she decides the vision is real, tells them they're going to lead a crusade whether they meant to or not, and calls out lunch. Tables, chairs, food—she even comes down off the throne and takes off her mask."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Cassian is the big one, full plate under those multicolored robes, enormous shield, raptor-like helmet, gray catfolk underneath. Marcellus has the patched gray robe and little metal box at his hip."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And Marcellus is the necromancer?"
+          "text": "And underneath she's a tuxedo catfolk! Wait—"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yeah. White ash from the box, ancestor spirits, thralls. Cassian is the shield and, alarmingly, also the field medicine."
+          "text": "Seal-point ragdoll. White fringes, dark face. The table spent a solid minute arguing cat breeds while Josh tried not to just post a picture of a normal housecat."
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, I love that underneath the intimidating god's-blood mask and seven centuries of grim zealotry, she's a fluffy ragdoll cat."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Their first exchange with Mother is basically: which conquest, are the strangers worthy, excellent, let's battle."
+          "text": "Right? And then while they're eating lunch, they drop the biggest lore bomb of the whole session. Because they start explaining the Voidsong and how they were marching voidward to cross the wall—and the Sever just stops and looks at them like they're crazy."
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Tells them they're conflating two firmaments."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Not big talkers?"
+          "text": "Okay, break this down for me, because I got turned around right alongside the players. What are the two firmaments? I thought voidward meant heading out past the edge of the world."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Not until the shouting starts."
+          "text": "That's what everyone on Fairrin Prime thinks. They picture the firmament as a shell around the world, so heading toward the Voidward Wall feels like heading outside."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "I called Cassian Drake for one second in my head and had to stop myself."
+          "text": "Except the Sever goes, wait, if you were heading outside, you're already outside out here in the Far Realms—why wouldn't you just walk around the shell?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Different Cassian. Nothing to do with the Scale overseer."
+          "text": "Because voidward doesn't go out. It goes deeper in. Past Fairrin Prime, through a second firmament into an inner sphere."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "There's another Cassian?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "We'll get there. Or, well, no, we won't, because he isn't in this session. Just don't merge them."
+          "text": "Wait a second—so the whole campaign so far, when they thought they were marching toward the outer edge of reality to find the Voidsong, they were actually marching toward the core of the planet?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Sound advice."
+          "text": "That's what she's saying. And the wild part is, she's baffled they don't know this. According to her, that was common knowledge among the Six and their followers centuries ago."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The Sever climbs back to her throne and starts the ritual. The party gets the same preparation window she does, which matters."
+          "text": "Which immediately made Argyle go, hold on, the churches back home are hiding something. Why would everybody forget there's an inner sphere?"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Because Johnny can get his auras and songs up?"
+          "text": "Either someone scrubbed it on purpose after the first crusade, or whatever's inside that inner sphere is something the Outer Gods don't want ordinary mortals poking at."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "And Benny can be hasted, Argyle and Cassian can establish their defensive setup, Marcellus can start figuring out an entirely new character in public."
+          "text": "And Anzu catches something else right away—remember the vocalist of the Voidsong? He realizes she's trapped at the core of the whole world, not out in the void."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Six-colored energy swirls, and in come the sacred protectors of the Accord: bears and deer."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Ghost bears and ghost deer?"
+          "text": "Everything flips inside out. And then Argyle asks why her people even left home in the first place, and we finally get the real story of who they are."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Animal spirits, yes. They just stand there until she lowers her hand."
+          "text": "The Accord."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Natural allies, famously. The forest's two great military powers signing a pact."
+          "text": "Right, the Concord—sorry, the Accord. Champions raised during the Eddic Crusade to fight alongside Aurelia the First and the six original heroes."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Why do I feel like there's an old deer joke here?"
+          "text": "Wait, the six heroes from the statues you guys mentioned before? So these guys were like their elite squad?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Because there is. The Tithe, back in May. Deer became a running punch line, and now the campaign has armed them with spells."
+          "text": "More than that—they served all six patrons at once, which is why they have those chimeric six-colored raiments. They were the unity between all six faiths."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The deer have been planning this for months."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Of course they have."
+          "text": "And then the war ended, and all the separate churches sprang up, and suddenly nobody wanted a bunch of six-color champions walking around reminding everyone they used to get along."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "The opening is genuinely ugly. One bear charges Benny and mauls him, and ordinary weapon contact keeps getting softened by the spirits' bodies."
+          "text": "Called them impure. Pushed them right out. And right in the middle of all that turmoil, their leader got a vision that their war machine—the Strider, the Providence—had been taken."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Okay, how close was the arena fight? Does anybody nearly die?"
+          "text": "So they chased it. All the way past the outer firmament into the Far Realms, knowing they could never go back?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Nobody goes down, and no one sits at death's door for some prolonged scramble. But Marcellus takes a savage mental hit and a lingering headache early, Anzu gets grabbed, and Cassian and Johnny both take real damage."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "So the final result looks cleaner than the opening actually was?"
+          "text": "Mm. Seven hundred years ago. Never found it, got stuck in a freezing wasteland, built the First Bastion out of salvage, and made a life out here."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Much cleaner."
+          "text": "And then seven centuries later, the exact war machine they exiled themselves to rescue literally snaps back into existence a few miles down the road, driven by four strangers looking for a tavern."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's what I thought from the setup. Those bears get long, nasty turns, the deer can stay out of reach, and half the party's damage is being negotiated with."
+          "text": "No wonder she thinks the gods are screaming in her ear. From her perspective, the odds of that being random are zero."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yes. The defense is what keeps the opening from becoming a disaster."
+          "text": "And the timeline piece Anzu caught is eerie too. Remember, the crew was told the Strider snapped back to its origin—which means it was originally out here, somehow got taken back to Fairrin, and just now rubber-banded home."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Argyle decides Benny is his personal political constituency. Every time a bear thinks it has found the child, Argyle's shield and champion reactions arrive like a ceiling collapsing in the useful direction."
+          "text": "So their progenitor's vision seven hundred years ago wasn't even wrong. They were just seven hundred years early, or looking in the wrong spot while the Harlequins—or whoever—were messing with it."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And it isn't just damage reduction. The bear keeps making the wrong choice under Glimpse of Redemption and ending up weakened or getting nothing."
+          "text": "That's heartbreaking, honestly. Generations of people trapped in a frozen purgatory with no mammals and battle-rage grape beer, waiting for a city that finally shows up with a completely different crew driving it."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Well, Argyle tries to be a gentleman about it! Says, hey, we're heading back through the firmament, we've got room if you want a lift. And Johnny immediately pivots to, oh, by the way, do you happen to know where we can find two giant terrifying gods? We need to kill them."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Cassian adds another layer. His own shield work, his aura, spiritual punishment for enemies attacking his allies."
+          "text": "Just casual lunch chatter. Pass the bread, where are the gods?"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "By the end, Benny is untouched. Jorge specifically calls it out."
+          "text": "And she actually has an answer! She says they've never seen the physical bodies of those malignant gods, only their fingerprints across the Far Realms—but she knows a ritual to track any of them down."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's ridiculous, but it's not free. Argyle spends his reactions and positioning on it, and Cassian has to keep himself standing. They're buying that clean health bar with most of the defensive turn."
+          "text": "What's the catch? Because there's always a nasty reagent list for tracking a god."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Exactly. It looks invulnerable only if you ignore what everybody else stopped doing."
+          "text": "You need two things. A piece of any god—from their same group, or even a dead or dying god out in the wastes—and a piece of a follower of the specific god you want to locate."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Meanwhile Johnny looks at the bear attacking Benny and gives it an albatross."
+          "text": "And the whole table's eyes light up, because first off, Herald still has followers lurking around the Strider, and second, they literally killed Esoterica two days ago."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Sorry, gives it a what?"
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Though it's hilarious that nobody remembers right away what Anzu is carrying in his pocket—they're sitting there going, oh yeah, we know where a dead god's body is!"
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "We'll get to that pocket moment in a second, because right before that, Argyle hits them with a thought that actually made my stomach drop."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Albatross Curse. He recites a little Ancient Mariner and now there is a bird attending the bear."
+          "text": "The Herald song."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The bear is frightened, cursed, carrying a bird, covered in songs, and deeply regretting its ancestral service."
+          "text": "Yeah! Argyle goes, hold on, the whole Strider moves by tapping into the Voidsong, right? What if you tuned it to the Herald song instead?"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Bard support is so stupid when it's good."
+          "text": "Wait—you can steer a three-quarter-mile walking city just by changing which god's song you feed into the engine?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Dirge of Doom matters all fight. Enemies that should have shrugged something off keep getting dragged down a step."
+          "text": "That's what Josh confirmed, straight out of character and in character. If you get enough people carrying a song inside the machine at the center of the Strider, you can walk it straight toward whatever source is singing."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then Marcellus opens his little box, asks the ancestors to join him, blows ash everywhere, and conjures three extremely vague humanoid thralls."
+          "text": "So if you pack enough Herald-attuned people into the Providence, you can literally steer the whole city directly toward Herald's body."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And immediately detonates one?"
+          "text": "Oh god. Hold everything—if that's how the engine works, then what was Herald doing filling the third-floor hospital with all those sleeping \"true kin\"?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Almost immediately, yes."
+          "text": "Trying to drive the Strider straight home."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "A spirit exists for approximately the lifespan of a sneeze and then becomes a necromantic bomb."
+          "text": "Right? Johnny catches it immediately—like, wait, was that their plan the whole time? They weren't just hitching a ride or squatting on the third floor. They were trying to hijack a seven-hundred-year-old holy war machine and walk it straight into Herald's lap."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's not a summon. That's ammunition with a name."
+          "text": "Which also means if the party weaponizes that trick first, they're steering the whole city—thousands of people on board—straight at an evil god. That feels like a very thin line between a brilliant shortcut and finishing the villain's plan for them."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, you're basically grabbing the wheel of a speeding bus and saying, don't worry everyone, I'm driving us into the monster on purpose."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Josh briefly gives him bestiary thralls that look far worse than intended, and Tanner has to explain that no, these are mostly featureless ancestral shapes."
+          "text": "Although if they use the Sever's ritual instead, they don't have to drive the whole city anywhere. Just track Herald down and go knock on the door."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The map is full of little horrors and the table is learning necromancer at the speed of bear."
+          "text": "True, true, and then they still need a second god after that, because remember Johnny asked for two. Anzu brings up Giant—like, oh yeah, we sort of know where Giant is, you just go back to the world with the firmament and stare long enough until you spot it."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Does the bomb do much?"
+          "text": "Hold everything—Giant? Is that another one of the Ashen Pact, or an actual giant?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Some. The spirits brace well, and void damage keeps meeting resistance. But when one thrall hits the deer with spirit damage, that goes all the way through."
+          "text": "Another one of the six, yeah. They ran into its footprint earlier, out by the firmament wall. Not something you want to bump into by accident."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "So there's a real puzzle: bears and deer don't necessarily want the same damage type."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Right. Cassian can make full contact with his weapon. Marcellus and Anzu keep changing the question. Benny declines to participate in the puzzle."
+          "text": "So their whole shopping list right now is kill Herald, go find Giant, and somehow fit a few thousand stranded catfolk onto the walking city on the way back."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Benny's solution is arithmetic with a sword."
+          "text": "Well, Argyle sure offers! He's sitting there on the floor eating lunch, feeling generous, and he goes, hey, we're heading back to— uh, back to the coast, what did he say..."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Sometimes resistance is just a request to bring a bigger crit."
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Brine."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "His first huge flurry carves into a bear and it survives, which is how you know these things are genuinely unpleasant."
+          "text": "Brine, right, we're heading back to Brine, you guys want a ride? And the Sever pauses and says there are thousands of us. You sure you've got room?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Then later, grabbed again and thoroughly done with the entire concept, he crits and simply removes that bear from existence."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Through the resistance?"
+          "text": "And she's smart about it too. She knows her people have lived out in this frozen desert for seven hundred years. Drop them into Færrin politics and they'd probably start a war before breakfast."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Through the resistance, through the bear, through several of Josh's hopes for the round. One moment it's mauling a child, the next there's a vacant patch of arena."
+          "text": "Argyle's answer to that is basically, oh, the politics are awful, don't worry, we'll just stick you on the lower decks and ask the Machine God if that's cool. Maybe tear up some contracts."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's the overkill the table was cheering."
+          "text": "Wait—he just casually offered to evict people off the lower decks for a few thousand armed religious crusaders?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "And Cassian looks at this nine-year-old like he has just watched a demon hatch."
+          "text": "Mm. Argyle hears the word crusade and his whole brain lights up like a lantern. He's ready to sign leases."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Because he has."
+          "text": "Except then the Sever kind of catches herself. She puts down her food and goes, you know what, I jumped into this feast way too early. I believe you're on our side, I just don't know if you can— if you're not going to get yourselves splattered the second this starts."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Did Benny get free by killing the bear holding him?"
+          "text": "Fair question, honestly. They rolled up unarmed asking for a bar."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yeah. Very efficient grapple escape."
+          "text": "Right. And Johnny gives her the classic bard puff-up, we're pretty competent, we killed a god two days ago."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "No technique, just a sudden shortage of bear."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, that's my favorite solution so far."
+          "text": "Which she shoots right down. Pretty competent isn't enough, how do I know that wasn't a fluke? Prove it to me."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "It has competition."
+          "text": "And that is the moment Anzu finally reaches into his pocket."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The deer are drifting overhead, hammering people with phantom pain and spiritual weapons, and Marcellus keeps failing to be a catfolk about will saves."
+          "text": "Oh god, this broke me. This was the best comedy beat of the whole night. Because five minutes earlier they were sitting there brainstorming how to hike out into the wasteland and scavenge a dead god's corpse for her tracking ritual, and then Anzu just pulls out this cracked crystal ball from Esoterica and sets it on the table."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "His phrase, not mine."
+          "text": "What was that from? Did they loot it off Esoterica's body when they killed them?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "He takes the kind of mental hit that would make everybody check the character sheet twice, then keeps a headache ticking through the rest of the fight."
+          "text": "Yeah, right at the end of that fight two days ago. A broken clairvoyance orb, a flute Argyle pulls out, a wand Johnny's got."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Still summons more thralls, drains a spirit for temporary health, calls on his ancestors, yells for Mother. You have to admire the commitment."
+          "text": "And the Sever just stares at them! She's mid-sentence about making them fight something and stops dead—like, you just picked up a piece of a god and held it in front of my face. Why were we talking about hunting for one?"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "He's taking more damage than he's dealing at points, but he's also making flanking and targets and expendable bodies. That's not nothing."
+          "text": "Anzu didn't realize it counted as a piece of a god?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "No. And his thrall can make something frightened just by looking dangerously ancestral at it."
+          "text": "He said he thought it was just the god's accessories. Like Esoterica dropped a purse."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then Anzu gets grabbed by the third bear, Johnny tries to rearrange the universe with a distracting flutter, and the bear still connects."
+          "text": "Argyle calmly laying a flute next to it like, oh yeah, we've got the whole gift shop, we'll still fight something for you though."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Anzu's in real trouble there, right? Grabbed, force damage, bear on top of him."
+          "text": "That's incredible. So they don't even have to go corpse-hunting in the Far Realms now—they already have half the ritual sitting in Anzu's pockets."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Enough that he unleashes his psyche and starts becoming an area-of-effect problem."
+          "text": "Half the ritual, yeah. They just need a piece of a Herald follower from the Strider, and they've got a compass straight to Herald's body."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "He warns everybody he's going to explode, which is courteous by Anzu standards."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Before that, though, Johnny's first Synaptic Pulse is the hinge."
+          "text": "Still doesn't get them out of the fight, though, and this is where the whole scene stops being funny for a second. Because the Sever drops the whole ruler act and gets real quiet."
         },
         {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Oh, absolutely. I was getting there."
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She says it isn't about entertainment. She wants to know if she can trust them with her sons."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "He mythic-casts it over every enemy near him and they all fail. One bear loses essentially its whole next turn; the others lose huge pieces of theirs. That's not damage, that's deleting the opposition's ability to play."
+          "text": "Oh. That changes the temperature of the room fast."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yes. From there the fight tilts hard."
+          "text": "Mm. She might not be able to leave the First Bastion behind—somebody has to lead the people who stay. So if the crusade rides out on the Strider, her boys are going in her place."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Josh just starts looking at stunned creatures and crossing out plans."
+          "text": "And she's looking at these four total lunatics who just accidentally punched each other on grape beer ten minutes ago, trying to figure out if she's handing her kids a death sentence."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And the timing matters. The party had already survived the nasty opening without spending people. Once Johnny buys whole actions back, Benny and Anzu can be reckless."
+          "text": "Putting it like that, a test fight makes total sense. Did she want them to duel her sons?"
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's what Argyle thought! He asks, are we sparring your kids, or are we fighting alongside them? And she stops and goes, wait, I was just going to summon our guardian spirits to test you, but— yeah, fighting alongside my boys to see your chemistry? Let's do that."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Also, Dirge of Doom is still underneath it all. Johnny's little scaffolding is doing more than any one big burst."
+          "text": "She snaps her fingers, the servants haul the lunch tables out, the whole throne room turns into an arena, and she puts that glowing god-blood mask right back on."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then, for his final trick, he creates such a good diversion that Anzu becomes hidden from the bear currently holding him."
+          "text": "And then in walk the sons, and the whole table loses its mind, because Josh isn't voicing them."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Hidden while grabbed?"
+          "text": "Hang on—who's voicing them?"
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Jorge and Tanner! Argyle's and Anzu's players!"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "The table notices the same problem. Josh lets it stand because the performance is absurdly good."
+          "text": "They've been sitting on backup characters for months, and this is the reveal. Both of them are piloting two characters at once for this fight."
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, I love when a table does that. Double-piloting in Pathfinder is a workout, especially at level ten. What are the brothers like?"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The bear has him in its paws but has lost the broader concept of Anzu."
+          "text": "Well, first off, they're catfolk just like their mom, covered head to toe in these colorful patched-up Accord robes with all six god colors swirling around their raiments. And Jorge's guy is Cassian—"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "I would rule that with pure vibes too. You don't waste that roll."
+          "text": "Cassian? Isn't there already a Cassian back with the Scale?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "It was a crit."
+          "text": "Different guy. Cassian Drake is the Scale overseer back on Færrin. This Cassian is a big lynx-looking catfolk in full plate under his robes, carrying a huge shield and a helmet shaped like a—"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "A beautiful, nonsensical crit."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And then Johnny does the pulse again later?"
+          "text": "Like a hawk, right?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "He does. Another mythic cast, another field of failures, another bear left with no turn at all."
+          "text": "Raptor."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Everybody liked it the first time, he says, so they get the encore."
+          "text": "Raptor helmet, yeah, and zero main weapon, just a giant shield with a boss on the front. Total brick wall."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's a real resource spend, even with his ways of getting mythic points back. They won the action economy by spending the flashy stuff, not by discovering a free infinite loop."
+          "text": "A shield-boss champion? Because Jorge already plays Argyle as a champion."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Right. It was a demonstration, but not a casual one."
+          "text": "Two champions, yeah. And Tanner's son is Marcellus, wearing dull gray robes patched up with bright colors, a flat mask with little eye-socket dents, and a metal box at his hip full of white ash."
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—metal box full of ash? Don't tell me he's a necromancer."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Meanwhile Cassian and Argyle have accidentally built their own tank-and-pocket-healer duo inside a party that already contains both of their main characters."
+          "text": "Full-on playtest necromancer! He pops the latch, blows ash out of his hand, and summons spirit thralls out of nowhere."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Cassian heals himself, Argyle heals Cassian, everybody blocks for everybody else?"
+          "text": "Oh no, that's amazing. You've got a mother running a holy crusade with one son who's a walking fortress and another son who's blowing ancestor dust into people's faces."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "More or less. Cassian takes a risky bit of battle medicine, hurts himself in the process, then patches it back up. Very professional."
+          "text": "And before initiative even starts, Tanner—well, Anzu—asks the Sever if these guardian spirits are going to hold back, like is there a mercy rule?"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "At one point the interface briefly heals a bear, but we do not speak of that."
+          "text": "And she just goes, what's the point if they aren't trying to kill you? There needs to be bloodlust. If you all die, then the crusade wasn't meant to be and you'll have crushed my hopes and dreams. Good luck."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "I heard nothing."
+          "text": "She just told her own sons, if you die, you die?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Good."
+          "text": "Seven hundred years of waiting makes a mom practical, I guess."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Marcellus keeps feeding thralls into the machinery, Cassian smashes ghosts with a shield boss, Argyle catches whole clusters in divine blasts, and the spirits start running out of interesting options."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And Anzu gets the deer?"
+          "text": "Then she climbs back up to her throne, does a ritual in all six colors of the Outer Gods, and out pop the guardian spirits of the First Bastion—a pack of glowing spectral bears and deer."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "One psychic eruption catches nearly the whole field. A deer simply ceases to exist; others take varying amounts depending on how well they hold together."
+          "text": "Bears and deer. Johnny calls them natural allies."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "The deer threat is answered with the ancient rite of enormous mental damage."
+          "text": "Oh, and we can't let the deer slide without mentioning the party's history with deer, because ever since the Tithe session this table cannot be normal around a deer."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Somewhere, the party from The Tithe is feeling a disturbance."
+          "text": "Are they cursed with deer or something?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Presumably."
+          "text": "Just a running joke that got way out of hand back in the spring. Any time a deer shows up on a battle map now, somebody is going to make a point of deleting it."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then Anzu follows up with a huge telekinetic hit that leaves another spirit barely standing. He's grabbed, half the room is resistant, and he still turns into an artillery position."
+          "text": "And these aren't pushover spirits either, right? Right out of the gate, the first guardian bear charges straight at Benny—always go for the nine-year-old, classic monster tactic—and we find out these bears have four actions a turn."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "But nobody's pretending every attack worked. The bears keep shaving damage off, Marcellus whiffs some thrall attacks, Benny has those ugly misses he has to mythic his way out of."
+          "text": "Four actions? On a level ten-ish party? That's brutal action economy, especially if they're grabbing and mauling."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That's why it doesn't feel like a parade until late. They have a lot of tools and not every tool fits."
+          "text": "Three bears and three flying ghost deer, too. Six enemies total."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Benny misses so badly he gets paid in mythic points, then misses again, then turns the whole thing into a critical hit anyway because he personally objects to narrative consequence."
+          "text": "Yeah, six against six once you count the two brothers, and on top of that, they're incorporeal spirits, so Benny's big sword just kind of slides through them with reduced damage. It looked scary for about thirty seconds."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "A very healthy relationship with failure."
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "Mm-hm."
+          "text": "Okay, thirty seconds—why did it stop looking scary? Because four-action bears with physical resistance sounds like a nightmare on paper."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Eventually it's late, more than half the spirits are gone, and the survivors are spending their turns being stunned or ineffectually waving antlers. Josh asks whether anybody would feel cheated if the Sever just calls it."
+          "text": "Because Jorge built a monster. Cassian stands right next to Benny with his champion aura up, and every time a bear swings at Benny, Cassian triggers Shield of Reckoning—so he's blocking with his sturdy shield and hitting the bear with Glimpse of Redemption at the same time."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And the table's fine with stopping?"
+          "text": "Wait, you can stack shield block and champion's reaction on the same hit, and with a second reaction he can do it twice a round?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yeah. The direction is clear, the point has been made, and there's no secret second phase waiting."
+          "text": "Twice a round. Josh even tried to argue it was once per round until Jorge read the special line underneath the feat."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "She waves a hand and dismisses what's left. She's seen enough."
+          "text": "You could hear Josh's soul leave his body a little bit. Because the first time, the bear refuses to repent, and between Cassian's shield hardness and the damage resistance, Benny takes zero damage and the bear gets enfeebled for its trouble."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Not defeated, not formally awarded the crusade, just seen enough?"
+          "text": "So the second bear just has to repent and deal no damage at all. Cassian basically turned Benny into an untouchable blender."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Exactly. Don't promote the ending past what happened."
+          "text": "Better than that. Cassian puts up Shield of the Spirits too, so every time a bear even swings at an ally, it takes spirit damage—even when it misses."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Then Cassian starts slamming his shield into the ground and roaring."
+          "text": "And then Argyle is sitting in the back healing Cassian! Josh calls him out on it—like, you made your own tank and pocket-healer combo, that's illegal."
         },
         {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "At the spirits?"
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Although Jorge did briefly heal one of the bears by mistake because he clicked the wrong token."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "At existence, maybe. Marcellus joins him, and suddenly these two terse, deeply odd men are shouting, \"Glory to the Six!\""
-        },
-        {
-          "speaker": "B",
-          "name": "Maeve",
-          "text": "That is when the table realizes what it has created."
+          "text": "Hey, running two sheets on a map is hard! We've all healed the boss once."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "So the shield-slamming isn't a victory ritual anybody explained? They're just like that?"
+          "text": "What about Marcellus? How was Tanner handling the necromancer on the first try?"
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Marcellus was a riot. First turn, he blows his ancestor dust, pops three spirit thralls onto the map, and immediately detonates the first one with Necromantic Bomb."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "They're just like that."
+          "text": "Benny had the line of the night for that—this isn't a thrall, this is a bomb made in a bomb factory."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Johnny is standing there like a man whose dog has brought home a bobcat, trying to work out whether he can still put it back outside."
+          "text": "They're all bombs! Every single thrall exists for about four seconds before Tanner blows it up or uses it to flank for Benny."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Are they reliable allies or an incoming disaster?"
+          "text": "Did it chew through the ghosts?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "In a fight? The chemistry is real. Cassian protects people, Marcellus supplies bodies and pressure, and neither hesitates."
+          "text": "Barely, at first. Void damage bounced off the bears, spirit damage worked on the deer, and Marcellus kept eating Phantom Pain from the flying ghost deer—failing his will save, getting stuck with a massive persistent headache."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "At a diplomatic lunch? I would seat them near the exit."
+          "text": "Because catfolk have a wisdom penalty! Both Tanner and Jorge kept yelling, will saves are my weakness! And Tanner's doing this dramatic pompous voice for Marcellus, yelling Mother every time a ghost deer gives him a migraine."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "But Marcellus apparently does have some diplomacy, doesn't he? That makes the whole B-team-has-no-social-skills joke less literally true and much funnier."
+          "text": "Wait—he's taking persistent mental damage every single round while trying to learn a brand-new playtest class?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Yes. He can talk. The problem is what he might choose to talk about."
+          "text": "Mm. Even with Vampiric Feast giving him temporary HP, the headache chewed straight through it. He literally said at one point he was taking more damage than he was dealing."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Glory, mostly."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "And who exactly is the B-team? Just these two?"
+          "text": "Though Josh did peek at Marcellus's spell list and accidentally spoil a spell called Calcium Rain."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "The table means the whole growing bench of backup characters. They point out that the main cast can be outrageous without making you fear for your life in a normal room."
+          "text": "Which sounds deeply upsetting for whatever future fight sees it."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Every alt, on the other hand, is unhinged in a fresh and personalized way. Even Arctos gets pulled back into the indictment."
+          "text": "Oh, I need to see Calcium Rain. Don't care if it's bones or milk, I need it."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "The awakened polar bear?"
+          "text": "Okay, so Cassian's locking down the bears, Marcellus is fighting for his life against a migraine, what about Johnny and Anzu? Because if there are three four-action bears and three flying casters, somebody has to break the enemy's action economy."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Enter Johnny."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Also not a defense of normality."
+          "text": "Two rounds in a row, Johnny burns mythic power to crank his spell DC through the roof and drops Synaptic Pulse on the entire room."
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh. Oh, no. Synaptic Pulse on six enemies with a mythic DC?"
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "So Josh starts imagining the future where the party splits and the backups get their own adventures, and Johnny realizes they'd be completely unable to interview a witness without forming a militia."
+          "text": "Everybody fails. Every single bear and deer within thirty feet. One bear critically fails and gets stunned four—loses its entire four-action turn! Everyone else is stunned two."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Biconoclasm."
+          "text": "That's game over right there. You cut a four-action bruiser in half, and then you do it a second round in a row?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "With the red B, yes."
+          "text": "And he got his mythic point back off his Demigod's Calling, so he just reloaded and fired it again the next round. Josh looked so tired."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Not the diplomats. The crusaders."
+          "text": "My favorite Johnny moment wasn't even the spell, though. A bear has Anzu in a full bear hug, squeezing the feathers off him, and Johnny spends his last action doing a distracting performance so absurdly good that the bear—while still physically holding Anzu in its paws—loses sight of him."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "I would absolutely listen to that side quest."
+          "text": "He crit-diverted a bear into forgetting the bird it was currently hugging?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "You say that now."
+          "text": "Pathfinder rules working as intended."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And the important part under the laughter is that these aren't disposable joke bodies anymore. The Sever's sons are people she might actually hand to the main party."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Right. If they join the crusade, every unhinged backup suddenly has a mother on the throne."
+          "text": "Meanwhile Anzu has had enough of being grabbed, unleashes his psyche, and just starts glowing like a microwave about to pop. Next turn he finishes the cast and drops a forty-foot mental explosion on the whole arena."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "A mother who just watched Benny delete a guardian spirit and may have mixed feelings she hasn't voiced."
+          "text": "Deletes one of the ghost deer on the spot. Just gone."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Or she's delighted. That's the thing. I cannot read her, and not because of the mask anymore."
+          "text": "Poof, goodbye deer, another one for the board. And then Benny's turn rolls around, and this is the moment the whole table stood up and cheered."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Do you think she wanted them to beat the spirits or to protect her sons?"
+          "text": "Tell me the nine-year-old android did something irresponsible."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Josh sums it up perfectly while it's happening. Cassian brought a ghost-touch astral rune to hit spirits, Marcellus and Anzu are carefully testing damage types to get around resistances, and Benny's strategy is just— hit it so hard the resistance doesn't matter."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Protect her sons while winning. Beating the room alone would have answered the wrong question."
+          "text": "He's hasted, he's got bless from Johnny, the bear is frightened from Dirge of Doom and off-guard from one of Marcellus's thralls. Benny double-slices, crits, and puts over a hundred damage into this guardian bear in one swing."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "That's why the untouched Benny bit matters more than the giant hit. Any god-killer can break something. She needs to see who notices when somebody smaller is being mauled."
+          "text": "Just erases it! Through the resistance! One second the bear has Benny in a headlock, the next second the bear ceases to exist."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's a really good read."
+          "text": "Wait, a hundred-plus damage in a single Double Slice at level ten, through incorporeal resistance?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "And Argyle does it instinctively. Cassian does it too. Whatever else those two are, they understand the assignment."
+          "text": "Mm. Cassian looks over at this nine-year-old boy and calls him a demon child."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Marcellus understands the assignment while asking his ancestors to become ordnance, but yes."
+          "text": "And Benny's player just deadpans, if only Benny had an easy way to escape a grapple, he wouldn't have had to murder that bear."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Okay, I'm much less worried about them in combat and much more worried about them meeting the Strider's factions."
+          "text": "That's the purest fighter logic I've ever heard. Don't roll Athletics to escape, just delete the grappler. Did anyone on the party side even come close to dropping?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That seems like the correct distribution of worry."
+          "text": "Nobody even got close. Marcellus had his persistent headache, Cassian took a couple of scrapes when he walked over to help Anzu, and Benny finished the whole fight without taking a single point of damage."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Imagine thousands of Accord citizens arriving aboard the Providence, all six-colored raiments, all armed, all carrying seven centuries of grievance, and Machine God down below counting enemies."
+          "text": "Untouched! Not a scratch on the kid. By the time Anzu blasts another deer down to death's door, Josh checks the clock, looks at the board—over half the spirits dead, the rest stunned and frightened—and says, look, you're clearly winning, she's going to wave her hand and call it off."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And the Sever possibly staying behind while her sons go."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "And Herald's song possibly able to steer the whole city."
+          "text": "Honestly, great call by the GM. Once the party turns a lethal four-action spirit ambush into a showcase like that, dragging out two more mop-up rounds just kills the momentum."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "And the blue light in her mask still unexplained."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Stop stacking things for one second. Which of those do you actually think is connected?"
+          "text": "And it set up the real twist of the night, anyway. Because the Sever waves her hand, dismisses the spirits, says she's seen enough—and her sons lose their minds."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "All of them, good night."
+          "text": "Oh man, this flipped the entire tone of the table in two seconds flat! Because up until now we thought Cassian and Marcellus were just these stoic, masked paladin types, right? Noble crusaders of the Six."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "No, I think the song and the Strider's disappearance are a plausible pair. The mask may be separate. The blue cylinder is the only reason I'd keep it on the same board."
+          "text": "Not even a little bit."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Fine. Two boards, with a little yarn between them."
+          "text": "The second the spirits vanish, Marcellus shrieks, Mother, you tease us! And Cassian starts slamming his giant shield into the stone floor roaring, this is an outrage! Glory to the Six!"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "And no proof Herald steered the city here?"
+          "text": "Wait—they're mad she stopped the fight?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "None. Just proof that a song can steer it and Herald's song could point it toward Herald."
+          "text": "Full-blown bloodthirsty zealots. Literally roaring in the corner and high-fiving each other while the rest of the party stares at them in horror."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Which is already enough to make me suspicious of every humming extra on the Providence."
+          "text": "Benny says Johnny looks like those dog owners who accidentally brought home a bobcat. And Argyle's over there whispering, uh, can I talk to you guys in the corner? Because we're supposed to put these guys on the Strider?"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Could they use a different song to steer away?"
+          "text": "Hold on—so the Sever spent this whole scene worrying that the party would get her poor boys killed, and meanwhile her boys are rabid crusaders screaming for more blood?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "In principle, if enough people share it. But Voidsong isn't a recording you can put on repeat. It lives in listeners, and the machinery has its own missing pieces and conditions."
+          "text": "It explains why she didn't blink at the bloodlust rule earlier. She raised them."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "So their recruitment problem may also be a navigation problem."
+          "text": "And then Josh drops this bomb out of character that had everyone howling—he goes, you know, your main party does crazy stuff, sure, but they're basically normal people you could sit in a room with. Every single one of your backup characters is completely batshit."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "That's awful. A crusade is literally a steering wheel."
+          "text": "Wait, who else is on the B-team? I know Arctos is Jorge's polar bear, right?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Now you've got the title energy."
+          "text": "Awakened polar bear blessed by the Iridescent Host, yeah. Also unhinged. Plus Egan from earlier. And now Cassian and Marcellus, plus Mike says he's got a charismatic backup waiting in the wings too."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And after all this, after the god-blood mask and the nested world and the parental murder exam, Noah gets the last word."
+          "text": "They immediately christen them Biconoclasm—with the little red B emoji—and Argyle goes, the B-team aren't the diplomats, they're the crusaders."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "I hunger?"
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "Johnny just sits in the aftermath and says, \"I hunger!\" Twice."
+          "text": "Wait, can you imagine sending that squad off on a side quest while Iconoclasm handles the Strider politics? Who even talks to NPCs on a team with an awakened polar bear and two screaming catfolk?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Once would be a joke. Twice is a concern."
-        },
-        {
-          "speaker": "C",
-          "name": "Nell",
-          "text": "Okay, but it isn't still the wine, right? Argyle cleared that. So is it mythic power, something from the Watcher, or is Johnny literally hungry because they took lunch away?"
+          "text": "Weirdly enough, Marcellus. Tanner revealed he actually has pretty solid diplomacy, even if he sounds like a haunted Victorian ghost."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Yes."
+          "text": "While Cassian has zero charisma—Jorge checked his Glimpse of Redemption persistent damage and realized it scales off charisma, so it does zero. Built him as pure brick and rage."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "Very helpful."
+          "text": "Which honestly fits the Accord, doesn't it? Seven hundred years trapped in a frozen wasteland fighting off bug-god infiltrators, drinking battle-rage wine for lunch. Nobody coming out of the First Bastion is going to have normal table manners."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No, and think about what happens next session when the party tries to march thousands of these guys—or even just a vanguard led by Cassian and Marcellus—right back onto the Providence."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "I'm putting lunch above cosmic hunger and I hate that it's a serious option."
+          "text": "Oh, right, because the Strider already has factions on board, doesn't it? The Scale, the Protectorate, whoever they just conned with the fake phlogiston barrels—"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "They did take his plate."
+          "text": "Not to mention the churches back on Fairrin literally drove the Accord out of the world for wearing six-colored raiments. Calling them impure."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "My first instinct is power. Johnny spends the fight reaching for mythic casting, twisting the field, feeling the plot bend, and then something in him goes oh, more of that."
+          "text": "Oh! I didn't even connect that until right now! The Scale is on the Strider!"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "My read is less possession, more Noah finding the one sentence guaranteed to make everybody sit up after the fight."
+          "text": "Mm. Single-god orthodox order of the Judge of Ages, sitting right there on deck, and here comes Iconoclasm rolling back from their two-week vacation with a bunch of ancient heretic super-soldiers in tie-dye raiments shouting glory to all six."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "But Johnny did come back from death under the Watcher's blessing. You don't think that's connected?"
+          "text": "And they're still hiding the fact that they painted a turkey blue and handed over fake barrels to buy themselves vacation time."
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Worst lay-low trip in history. They went out for a beer and came back with a holy war and two feral crusader brothers."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "I don't have evidence for it. I also don't have evidence that he had a proper sandwich."
+          "text": "Speaking of things coming back with them—we still haven't talked about Johnny's last line."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "A bard can contain multitudes and still need lunch."
+          "text": "Oh, god, yes. Right at the very end, everybody's laughing about Benny being untouched and Cassian's ridiculous shield math, and Johnny just cuts in out of nowhere with— I hunger! I hunger!"
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "What if he means bloodlust? The Sever demanded it, the spirits had it, the wine caused it, and now he's saying the quiet version after winning?"
+          "text": "Wait, was that a joke, or is something going on with Johnny? Because earlier he drank that weird grape wine, got cleansed, cast two mythic spells, got his mythic point back..."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "That's the cleanest thematic link. Not necessarily a new curse. Just the session's appetite leaking out of the wrong character."
+          "text": "Could just be Noah closing on a weird bit. Or it could be the Watcher stuff—remember Johnny was brought back from death by the Watcher, and he's been tapping mythic power harder than anyone else at the table tonight."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "Or he has realized that deleting sacred deer does not count as dinner."
+          "text": "Or maybe that grape beer left a little aftertaste Argyle didn't quite scrub out! No, probably not, Argyle counteracted it clean. Still, ending a session where you just proved you're worthy to lead a god-killing crusade by yelling I hunger..."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Stop making the deer sound sympathetic."
+          "text": "Especially right after they learned they have everything they need to track down Herald's actual body. You've got a broken piece of Esoterica in Anzu's pocket, Herald's agents still sitting in the Strider's third-floor hospital, and a whole city of ancient crusaders ready to march."
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "They flew and cast spells. They had a good run."
+          "text": "One little snag, though. If they pull a piece off one of Herald's followers to run the Sever's ritual, they still have to decide whether they're hunting Herald on foot—or steering the Providence right into its teeth."
         },
         {
           "speaker": "A",
           "name": "Bram",
-          "text": "And then Johnny looks into the middle distance and develops a motif."
+          "text": "And whether the Machine God even lets the Accord back on board its war machine after seven centuries."
         },
         {
           "speaker": "C",
           "name": "Nell",
-          "text": "Wait, so next time opens with refugee logistics, a god-location ritual, or Johnny eating somebody—"
+          "text": "Wait—does the Machine God even know the Accord is still alive out here?"
         },
         {
           "speaker": "B",
           "name": "Maeve",
-          "text": "We'll get there."
-        },
-        {
-          "speaker": "A",
-          "name": "Bram",
-          "text": "The truly upsetting thing is that the Sever probably has an answer for all three, and it's going to begin with another mask, and I… you had to be there."
+          "text": "Probably not. And last session it decorated its whole room like a shrine to the original Six... so either it's going to be thrilled to see their old champions, or it's going to have a lot of very awkward questions."
         }
       ]
     }
