@@ -7,23 +7,23 @@
       "seasons": [
         {
           "number": 1,
-          "title": "The Hallia Jobs",
-          "arc_summary": "The party takes odd jobs across Hallia — a briefcase delivery, a stakeout at Gryphonline, and a diner sabotage — while uncovering a conspiracy of Ugathul infiltrators, illegal augury, and Pyrelight radar dishes. The arc ends in disaster with a near-total party kill at the Crowded Flea while pursuing the bounty on Tywelwyn Leatherhide.",
+          "title": "Delivery Boys",
+          "arc_summary": "The party forms as rookie couriers in Hallia, uncovers a Ugathul impostor conspiracy, becomes magical-crimes consultants for Detective Brooks, and discovers Master Grayson's necromantic manor hidden deep beneath the city.",
           "episode_dates": [
             "2025-8-28",
             "2025-10-20",
             "2025-10-27",
             "2025-11-4",
             "2025-11-11",
-            "2025-11-18",
-            "2025-12-2"
+            "2025-11-18"
           ]
         },
         {
           "number": 2,
-          "title": "Black and White",
-          "arc_summary": "Johnny and Benny resurrect through the Black and White void and the entity Aut, while Argyle is permanently lost. The rebuilt party kills Hlarf, hunts and slays Tywelwyn in his fiery Fane, uncovers six Thessian gods attempting to crack the firmament, and rescues Anaïs — who reveals the cosmic family called the Narrative and Aut's history of manipulating catastrophes across Færrin.",
+          "title": "The Black and White",
+          "arc_summary": "A catastrophic TPK at the Crowded Flea sends Johnny and Benny through the void where they meet the entity Aut; they return to life, kill Hlarf and Tywelwyn, and uncover the cosmic Narrative of five siblings and six gods attempting to crack the firmament.",
           "episode_dates": [
+            "2025-12-2",
             "2025-12-9",
             "2025-12-16",
             "2025-12-23",
@@ -35,7 +35,7 @@
         {
           "number": 3,
           "title": "The Pilgrimage",
-          "arc_summary": "The party attends a mysterious Pilgrimage at Ragged Roost, entering a gladiatorial trial and a keystone scavenger hunt. They pursue Keystone 14 through art research, a demon assassination, and a trade with the Heart Rapid Connection, ultimately securing the keystone and earning six months of downtime before the Strider departs.",
+          "arc_summary": "The party attends the Pilgrimage gathering at Ragged Roost, competes in a deadly keystone scavenger hunt across multiple challenges, secures a keystone through art trading with the Heart Rapid Connection, and Argyle mysteriously returns from the dead.",
           "episode_dates": [
             "2026-1-20",
             "2026-1-27",
@@ -47,8 +47,8 @@
         },
         {
           "number": 4,
-          "title": "The Firmament Fracture",
-          "arc_summary": "Argyle returns in halved, suspicious form as the party enters downtime. Research into the Voidsong leads them through the sewers beneath Teller's Run, where they discover a hairline fracture in the firmament, a parallel world with an imprisoned god, and a conspiracy funded by Grayson to shatter reality — which the party bombs before fleeing through collapsing tunnels.",
+          "title": "Cracks in the Firmament",
+          "arc_summary": "Argyle's suspicious return triggers a six-month downtime of investigation and preparation, culminating in the discovery of a hairline crack in reality beneath Teller's Run and the party bombing the research facility attempting to shatter the firmament.",
           "episode_dates": [
             "2026-3-9",
             "2026-3-16",
@@ -60,7 +60,7 @@
         {
           "number": 5,
           "title": "Aboard the Strider",
-          "arc_summary": "The party joins the Pilgrimage aboard a colossal arachnid Strider, forges their heart Eerie, and spends months building a coalition of factions. They explore the Undercroft, ally with the ancient Machine God, clear the sleeping clan's hospital stronghold, and navigate the tithe cycle's escalating violence while Anzu works toward countering the Herald's Song.",
+          "arc_summary": "The party embarks aboard the colossal Strider pilgrimage, creates their heart Eerie, navigates lethal faction politics and the weekly tithe system, forges a coalition of smaller factions, and discovers an ancient Machine God in the Undercroft.",
           "episode_dates": [
             "2026-5-7",
             "2026-5-11",
@@ -77,13 +77,20 @@
         },
         {
           "number": 6,
-          "title": "The Stranding",
-          "arc_summary": "The party's impulsive killing of the Menhir — a member of the Narrative — strands the Strider on a dead, scoured world far starward. They recruit Egan from the Herald's thrall via a mindscape dive, assault the corrupted spire, and pursue Anzu's sister Galzu through the Fane of Tali's surreal vignettes, bringing her to death's door.",
+          "title": "The Undercroft and the Menhir",
+          "arc_summary": "The party descends into the Strider's Undercroft to assault the sleeping clan, survives an escalating tithe cycle, and their impulsive attempt to recruit the Menhir catastrophically kills a member of the Narrative, stranding the Strider far starward on a dead world.",
           "episode_dates": [
             "2026-7-20",
             "2026-7-27",
             "2026-8-3",
-            "2026-8-17",
+            "2026-8-17"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Stranded",
+          "arc_summary": "Stranded on a scoured world far off the map, the party negotiates a fragile faction ceasefire, recruits a gunslinger from the Herald's thrall through a dangerous mind-meld, battles corrupted Harlequins in the spire, and captures Anzu's sister Galzu through a surreal journey into Tally's Fane.",
+          "episode_dates": [
             "2026-8-24",
             "2026-9-7",
             "2026-9-17",
@@ -92,9 +99,9 @@
           ]
         },
         {
-          "number": 7,
-          "title": "The Hesperid Expedition",
-          "arc_summary": "Stranded far from home, the party explores the wrecked alien ship Hesperid across folded timelines, rescues Sedecium survivors, and uses the god-killing gun to slay the Thessian Esoterica. Insuperlex offers passage home in exchange for two more Ashen Pact kills, and the party discovers the Accord — a 700-year-stranded civilization that reveals the Voidsong lies not voidward but deeper within Færrin's inner sphere.",
+          "number": 8,
+          "title": "The Far Realms",
+          "arc_summary": "The party explores abandoned Hesperid mining outposts across the Far Realms, makes first contact with Sedecium survivors from beyond the firmament, kills the Thessian Gremory/Esoterica with the god-killing gun, and discovers the Accord—a civilization stranded outside the firmament for 700 years.",
           "episode_dates": [
             "2026-10-12",
             "2026-10-19",
@@ -102,7 +109,8 @@
             "2026-11-3",
             "2026-11-17",
             "2026-11-24",
-            "2026-12-1"
+            "2026-12-1",
+            "2026-12-8"
           ]
         }
       ]
@@ -129,13 +137,20 @@
       "seasons": [
         {
           "number": 1,
-          "title": "The Heist and the Forge",
-          "arc_summary": "The party kidnaps Yudan from the Leviathan's biological control system, forges an uneasy alliance, and traverses an underground lava ruin to discover a divine forge where they plead their case before the Narrative and obtain a godpiercer needle.",
+          "title": "The Godpiercer",
+          "arc_summary": "The party kidnaps Yudan, the Kaith secretly controlling Brvasing's Leviathan, and learns the plan to defeat the Feep via ascension. They then discover a divine forge beneath an Oreskian lava ruin and plead their case before the enigmatic Narrative to earn a godpiercer needle forged from Holy Gold — a weapon that can strip divinity from gods.",
           "episode_dates": [
             "2024-10-28",
             "2024-11-4",
             "2024-11-11",
-            "2024-12-2",
+            "2024-12-2"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "The Longest Night in Oresk",
+          "arc_summary": "After a hostile broadcast exposes their identities to every enemy across Althane, the party flees through Oresk's frozen tundra to Sarengrad, infiltrates the First House research facility RC3 floor by floor, kills the adamantine-skeletoned Rampart, steals Karkov's god-killing gun from the vault, and finally slays Karkov himself — before being whisked to Elysium and the cyberpunk sphere of Syrin as newly minted partners of the Broker.",
+          "episode_dates": [
             "2024-12-9",
             "2024-12-16",
             "2024-12-23",
@@ -143,14 +158,35 @@
             "2025-1-13",
             "2025-1-22",
             "2025-1-27",
-            "2025-2-3",
+            "2025-2-3"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Chrome and Divinity",
+          "arc_summary": "On the cybernetic sphere of Syrin, the party traces the Feep's origins through MediaCon and a comic-book lead to Omnivox's orbital Gilded Spire, undergoes full cybernetic augmentation, and slays the god-wannabe Immix in a climactic multi-phase battle — leveling up to near-demigod status.",
+          "episode_dates": [
             "2025-2-10",
             "2025-2-18",
             "2025-2-24",
-            "2025-3-10",
+            "2025-3-10"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "The Fall of Vesper Feep",
+          "arc_summary": "Absorbing Immix's divine energy, the party frees the Broker from his lighthouse prison, strikes a bargain with the Watchers to learn the Feep's true name and origin as a Syrin street orphan turned media mogul, and kills Vesper Feep — at the cost of the Broker being erased from everyone's memory by the Echo Fragment — before traveling to the 13th Realm to confront Admiral Udon about ending the cycles.",
+          "episode_dates": [
             "2025-3-24",
             "2025-3-31",
-            "2025-4-7",
+            "2025-4-7"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "The City in Yellow",
+          "arc_summary": "The party shapes the Deep's alien City in Yellow through six spire trials, battles and destroys the Deep as the 13th Realm crashes into Althane, and — now literal demigods — consolidates power across the world in a heartfelt epilogue, founding institutions, curing plagues, and broadcasting their victory to all of Althane.",
+          "episode_dates": [
             "2025-4-17",
             "2025-4-21",
             "2025-5-5",
@@ -196,17 +232,10 @@
       "seasons": [
         {
           "number": 1,
-          "title": "From Shadow to Shattered Worlds",
-          "arc_summary": "The Cagley Middle one-shot concludes as four 8th-grade heroes slay the Terror of Cagley, then a new Scale strike team is dispatched to a shattered Joker World where they descend into a chasm and first encounter demonic swarms. This episode bridges a completed schoolyard arc into the opening of the Scale investigation.",
-          "episode_dates": [
-            "2025-6-9"
-          ]
-        },
-        {
-          "number": 2,
           "title": "The Quorum and the Voice of Many",
-          "arc_summary": "The Scale operatives breach the mysterious black-metal Quorum, solve its fiendish puzzles, battle through Sigzilheight's forces, descend through a bloodfall portal, and fight a desperate ten-round defense to free a trapped divine heart called Voice of Many before escaping back to headquarters.",
+          "arc_summary": "Four high-ranking Scale operatives are dispatched to a shattered Joker World to investigate a mysterious slip-shielded structure, fighting through the demon-infested Quorum tower, solving its puzzles, and ultimately rescuing a trapped divine heart — Voice of Many — from its fiendish captors. The first episode also wraps up the prior Cagley Middle one-shot, with the 8th-grade heroes slaying the shadow demon Terror of Cagley.",
           "episode_dates": [
+            "2025-6-9",
             "2025-6-16",
             "2025-6-23"
           ]
@@ -235,8 +264,8 @@
       "seasons": [
         {
           "number": 1,
-          "title": "The Everdawn Drift",
-          "arc_summary": "A three-agent Sedecium fire team — Old Man Scrazzy, Lieutenant Foral, and Ozzie — investigates a derelict slip-sunken observatory, uncovers the Thessian Esoterica's tampering, and is then pulled from retirement for one last job: raiding the divine essence of a freshly-killed god before the God Eater Harrow devours it whole.",
+          "title": "Sedecium's Long Reach",
+          "arc_summary": "A three-agent Sedecium fire team — Old Man Scrazzy, Lieutenant Foral, and Ozzie — undertakes dangerous missions across the slip: first investigating a derelict orbital observatory where the Thessian Esoterica tortured a ship AI to uncover records of a massive magical spike, then raiding the divine essence of a freshly-killed god before the God Eater Harrow can finish devouring it.",
           "episode_dates": [
             "2026-4-6",
             "2026-4-27"
@@ -275,5 +304,5 @@
       ]
     }
   ],
-  "inputs_hash": "83e18cb6f82c6beb55c5dee7c8cddb8b6eed51dbddc4af02d42d6d5125eb0df0"
+  "inputs_hash": "bb3aa4c7f5f986da50a8a74e6291ee77ece510ad1dda10d724aacedb8ed89229"
 }
