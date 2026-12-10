@@ -56764,111 +56764,120 @@
       "audioVersion": "28c8edc-6b1795ec",
       "chapters": [
         {
-          "title": "The Sever Names Them Fit to Lead the Crusade",
-          "startMs": 24507
+          "title": "Three thousand swords ready to march",
+          "startMs": 0
         },
         {
-          "title": "The Firmament Is Two Spheres",
-          "startMs": 211336
+          "title": "The Sever sanctions the crusade",
+          "startMs": 111150
         },
         {
-          "title": "The Locator Demands a Follower's Body",
-          "startMs": 316236
+          "title": "The Thessian locator needs a corpse",
+          "startMs": 328048
         },
         {
-          "title": "Cassian's Purge Plan Splits the Party",
-          "startMs": 450502
+          "title": "Cassian proposes purging the Strider",
+          "startMs": 447434
         },
         {
-          "title": "Something Drinks Benny's Mind at the Wheel",
+          "title": "Benny's mind nearly eaten at the wheel",
           "startMs": 940237
         },
         {
-          "title": "An Ancestor's One-Word Warnings",
-          "startMs": 1109048
+          "title": "The inverted pyramid revealed",
+          "startMs": 1003199
         },
         {
-          "title": "Nefket's Chest Opens Into a Golden Beam",
-          "startMs": 2078432
+          "title": "The ancestor's one-word warnings",
+          "startMs": 1137127
         },
         {
-          "title": "The Scarab Swarm Kills the Feathered Bear",
-          "startMs": 2218096
+          "title": "The wordless command to kneel",
+          "startMs": 1302383
         },
         {
-          "title": "Marcellus Risks Himself to Heal and Burn",
-          "startMs": 2328559
+          "title": "Cassian's ancestor revenge on the Vizier",
+          "startMs": 2102174
         },
         {
-          "title": "The Canopic War Sentinel Claws Out of the Vizier",
-          "startMs": 2403818
+          "title": "The feathered bear was the mystery aura",
+          "startMs": 2243488
+        },
+        {
+          "title": "The chest bursts and the Sentinel emerges",
+          "startMs": 2418916
         }
       ],
       "wikiLinks": [
         {
           "name": "The Accord",
           "page": "Org/The Accord",
-          "note": "A circle of champions raised during the Eddic Crusade to be the eyes and arms of the six heroes, serving all six patrons at once. Driven out of Færrin after the war, they fight on centuries later from a refuge in the Far Realms."
-        },
-        {
-          "name": "The Sever",
-          "page": "People/Sever",
-          "note": "The catfolk leader of the First Bastion, black about the face with white at the fringes, seated on the throne in a mask inlaid with a pale-blue glow like godblood. She holds the Accord's account of the Eddic Crusade and first offered the god-piece/follower-piece locator; her sons are Cassian and Marcellus."
+          "note": "A circle of champions raised during the Eddic Crusade to be the eyes and arms of the six heroes who led it, serving all six patrons at once and putting Edan above any one of them. The histories of Færrin do not mention them; driven out of the world after the war, they fight on centuries later from a refuge in the Far Realms."
         },
         {
           "name": "First Bastion",
           "page": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
-          "note": "The walled refuge of the Accord in the gray waste of the Far Realms, hung with great sheets of cloth and warmer within than the waste outside. Everyone goes covered head to foot in layered robes, a metal mask, and a chimeric raiment of the six Outer Gods' colours."
+          "note": "The walled refuge of the Accord in the gray waste of the Far Realms, held by people who crossed the firmament on a deal that allowed no return. Its warriors cross the waste to strike at anything that would pry the firmament open."
         },
         {
-          "name": "The Firmament",
-          "page": "Phenomena/Firmament",
-          "note": "The wiki describes the firmament as the shell around Færrin. Tonight the Sever tells the party it is not a single shell at all — voidward leads deeper inward, through a second firmament, toward an inner sphere."
-        },
-        {
-          "name": "Thessians",
-          "page": "Divinity/Thessians",
-          "note": "A cadre of beings from beyond the firmament, the apex of life within the Astra and antithetical to mortal life. They draw energy out of the stars and planets of a crystal sphere, killing those who live there, and seek to reverse entropy — which would end all life."
-        },
-        {
-          "name": "Phlogiston",
-          "page": "Phenomena/Phlogiston",
-          "note": "A fuel taken from the ground, mined downward and refined rather than drawn straight from the earth. It comes up as a red sand that will not sit long in the open, packed into sealed metal-lined barrels; a single barrel brings a locomotive's lights and dash to life."
-        },
-        {
-          "name": "The Compelled",
-          "page": "Divinity/Outer Gods/The Compelled",
-          "note": "The patron deity of the Raelion Empire, now worshipped by a few Raelish refugees; his teachings center on predestination and meritocratic hierarchies. He is the god Egan follows."
-        },
-        {
-          "name": "Iridescent Host",
-          "page": "Divinity/Outer Gods/Iridescent Host",
-          "note": "The Outer God who is patron of the Iridescent Church and, by extension, the Thearchy of Calaria. She favors the prosperity of her people above all, commanding great works and lasting monuments; her raiment is pearlescent and her celestial presence an aurora."
-        },
-        {
-          "name": "Herald",
-          "page": "Divinity/Ashen Pact/Herald",
-          "note": "An Ashen Pact deity who is mundane and godly at once — an amalgam of everyone you've ever seen, exuding a dignity that nearly compels worship. Past their glamor, mandibles, secondary eyes and antennae show; their 'true kin' followers were the faction haunting the Strider."
-        },
-        {
-          "name": "The Machine God",
-          "page": "Org/The Harlequins/Providence/Machine God",
-          "note": "A Heart living in a fane deep in the lower hull of the Providence, its body the broken upper half of a mechanical man with a glowing orb in its chest. It counts the followers of Herald still in the strider as its enemies and would have them killed."
-        },
-        {
-          "name": "Divine Raiment",
-          "page": "Divinity/Divine Raiment",
-          "note": "Divine blessing overflows the mortal vessel into visible light; the colour and sheen reveal the deity. Followers of the Host tend to pearlescent, shimmering raiments, while followers of the Judge are golden and radiant."
+          "name": "The Sever",
+          "page": "People/Sever",
+          "note": "Leader of the First Bastion, a catfolk woman whose mask is inlaid with a pale blue glow like godblood. She had a vision a month before the Providence arrived — a new crusade led by an old War Machine — and named the strangers its answer; she can find the body of any god from a piece of the god and a piece of its follower."
         },
         {
           "name": "Cassian",
           "page": "People/Cassian",
-          "note": "One of the two grown sons of the Sever and a fighter of the Bastion, tall, robed and masked, who fights behind a shield with a weapon runed to meet a spirit as readily as a body."
+          "note": "One of the Sever's two grown sons and a fighter of the Accord, a tall catfolk who goes robed and masked, wearing full plate and carrying a hulking shield runed to strike spirits as readily as bodies. He thinks of himself as a soldier first and a healer second, and leans most to the Iridescent Host and the Compelled."
         },
         {
           "name": "Marcellus",
           "page": "People/Marcellus",
-          "note": "One of the two grown sons of the Sever and a fighter of the Bastion, tall, robed and masked like his brother; a necromancer who calls up the slain to fight at his side."
+          "note": "The Sever's other grown son and a fighter of the Accord, a masked necromancer who calls up the slain to fight beside him and lays curses and bursts of void on his enemies. He carries the memory of ancestors who came to the inverted pyramid two centuries ago and never returned."
+        },
+        {
+          "name": "Inverted Pyramid",
+          "page": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid",
+          "note": "A black-stone structure in the Far Realms split down the middle, one half upright and the other floating inverted five hundred feet up, with golden dust rising from one and black dust falling from the other. Two hundred years ago an Accord party entered through its arch and was killed inside by a creature they could see; the Sever counts the interior dangerous."
+        },
+        {
+          "name": "Far Realms",
+          "page": "Geography/Færrin/Infinite Horizon/Far Realms/index",
+          "note": "A Joker World on the Infinite Horizon outside the firmament, where one sun circles and never quite sets. Almost nothing living there came from Færrin; the beings of the waste were drawn in from far beyond and found it much harder to leave than to come."
+        },
+        {
+          "name": "Firmament",
+          "page": "Phenomena/Firmament",
+          "note": "The shell around Færrin; before it cracked the world had no magic and no worlds in the night sky. A crack opened before 0ag and magic flooded through, and the Iridescent Host later spoke through the same crack, which shows in the day sky as a second sun."
+        },
+        {
+          "name": "Thessians",
+          "page": "Divinity/Thessians",
+          "note": "A cadre of beings from beyond the firmament, the apex of life in the Astra, who live by drawing energy out of stars and planets and seek to reverse entropy. They ascend in tiers — four generations of ten, forty, and so on — each narrowing to a single subject that becomes its whole nature."
+        },
+        {
+          "name": "Esoterica",
+          "page": "Divinity/Ashen Pact/Esoterica",
+          "note": "A fourth-generation Thessian whom Sedecium knew as Gremory, whose one subject was magic and who worked the rite over Everdawn's core. Argyle shot him in the face with a spike of holy gold from The End, and the Party broke his six implements."
+        },
+        {
+          "name": "Judge of Ages",
+          "page": "Divinity/Outer Gods/Judge of Ages",
+          "note": "An Outer God who styles himself the empowered intermediary between the other Outer Gods, patron of the Scale, teaching followers to act as impartial adjudicators and keep the world in balance. He favors golden, radiant raiments."
+        },
+        {
+          "name": "Pale Lantern Society",
+          "page": "Org/Pale Lantern Society/index",
+          "note": "Perhaps the oldest active organization on Færrin, once a cabal of warlords and aristocrats dabbling in necromancy and memetics, now the Pulse's presence in the world. It runs hospitals and graveyards, and its Columbariums preserve patrons' corpses as arranged art."
+        },
+        {
+          "name": "Phlogiston",
+          "page": "Phenomena/Phlogiston",
+          "note": "Refined phlogiston is red and far too volatile to leave sitting open to the air; it is the fuel the pilgrimage runs on, and enough of it spares a Heart from the tithe."
+        },
+        {
+          "name": "Voidsong",
+          "page": "Phenomena/Harmony/Voidsong",
+          "note": "The song the party investigates; the Sever's account places it not voidward but deeper within Færrin's inner sphere, beyond a second firmament."
         }
       ],
       "transcript": [
