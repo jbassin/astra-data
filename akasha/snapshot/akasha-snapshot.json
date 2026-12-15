@@ -18677,6 +18677,34 @@
       "target": "Geography/Færrin/Calaria/Eilebrin Observatory"
     },
     {
+      "alias": "Inverted Pyramid",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid",
+      "source": "People/Benny",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid"
+    },
+    {
+      "alias": "Færrin",
+      "heading": null,
+      "resolved": "Geography/Færrin/index",
+      "source": "People/Benny",
+      "target": "Geography/Færrin/index"
+    },
+    {
+      "alias": "Ashen Pact",
+      "heading": null,
+      "resolved": "Divinity/Ashen Pact/index",
+      "source": "People/Benny",
+      "target": "Divinity/Ashen Pact/index"
+    },
+    {
+      "alias": "Sedecium",
+      "heading": null,
+      "resolved": "Org/Sedecium",
+      "source": "People/Benny",
+      "target": "Org/Sedecium"
+    },
+    {
       "alias": "Omnivox",
       "heading": null,
       "resolved": "Org/Omnivox/index",
@@ -33132,14 +33160,14 @@
           "target": "People/Sever"
         }
       ],
-      "date": "2026-12-08T00:00:00-04:00",
+      "date": "2026-12-15T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-08T00:00:00-04:00"
+          "date": "2026-12-15T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -36795,7 +36823,7 @@
           "target": "Mr. Whiskers"
         }
       ],
-      "date": "2026-06-05T16:40:21-04:00",
+      "date": "2026-12-15T00:00:00-04:00",
       "frontmatter": {
         "aliases": [
           "Grayson"
@@ -36804,7 +36832,7 @@
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-06-05T16:40:21-04:00"
+          "date": "2026-12-15T00:00:00-04:00"
         },
         "img": "https://i.imgur.com/0pSaelb.png",
         "tags": [
@@ -47402,16 +47430,36 @@
           "alias": "Eilebrin Observatory",
           "heading": null,
           "target": "Geography/Færrin/Calaria/Eilebrin Observatory"
+        },
+        {
+          "alias": "Inverted Pyramid",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid"
+        },
+        {
+          "alias": "Færrin",
+          "heading": null,
+          "target": "Geography/Færrin/index"
+        },
+        {
+          "alias": "Ashen Pact",
+          "heading": null,
+          "target": "Divinity/Ashen Pact/index"
+        },
+        {
+          "alias": "Sedecium",
+          "heading": null,
+          "target": "Org/Sedecium"
         }
       ],
-      "date": "2026-08-17T00:00:00-04:00",
+      "date": "2026-12-15T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-08-17T00:00:00-04:00"
+          "date": "2026-12-15T00:00:00-04:00"
         },
         "img": null,
         "tags": [
