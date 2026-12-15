@@ -58766,6 +58766,2602 @@
           "startMs": 2534338
         }
       ]
+    },
+    {
+      "id": "000.through-a-song-darkly.2026-12-15",
+      "kind": "session",
+      "arcNo": 0,
+      "arcSlug": "through-a-song-darkly",
+      "arcTitle": "Through a Song, Darkly",
+      "episodeNo": 30,
+      "isMain": true,
+      "date": "2026-12-15",
+      "dateSortKey": 20261215,
+      "title": "The Pyramid Noticed",
+      "episodeTitle": "The Pyramid Noticed",
+      "hosts": {
+        "A": {
+          "name": "Bram",
+          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in loose, rolling sentences that pile clause on clause, makes big sweeping claims he then has to walk back, and reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve). Leads with how a scene felt and drives the story forward, sometimes overshooting or losing his thread mid-sentence"
+        },
+        "B": {
+          "name": "Maeve",
+          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. The crispest talker of the three — speaks in short, plain sentences and fragments, hands over the exact word, name, or date Bram fumbles for in passing, and gets right back into the story with him. Not a fact-checker or lecturer; the friend who remembers. Just as invested in the characters as he is: wonders aloud why someone did what they did, floats her own theory about what a faction is up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the party's heroics, never at him. Grounds events in how the world works, and isn't infallible — she can misread a motive or get a detail wrong on occasion"
+        },
+        "C": {
+          "name": "Nell",
+          "persona": "bright, eager, quick on the uptake; the new friend who has played a lot of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, place, or name comes up cold she asks plainly without guessing, and checks her grasp of an answer by testing its consequence or implication rather than reciting it back. Never misremembers and never bluffs; her texture is eagerness — wants every side-thread pulled at once, delights in details the regulars take for granted, and now and then has to be told they'll get there. Talks fast and leans forward with questions, sometimes stacking two or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
+        }
+      },
+      "synopsis": "The pyramid's golden guardians put our heroes in the dirt last time; this week, the rematch — blade, shield, song, and a necromancer who's decided the pyramid's dead are his dead. But the desert doesn't hand out clean victories: something claws free of a guardian's chest, an eye watches from the pyramid's crown, and one of the party goes home with more than dust in his lungs. Whatever he saw out there — incoming ships, forces that make the Ashen Pact look small — it's enough to rewrite everyone's plans. And somewhere between the curse-breaking and the scheming, a crusade is born, aimed straight at the Voidsong.",
+      "durationMs": 1818536,
+      "audioBytes": 30408704,
+      "hasAudio": true,
+      "hasTranscript": false,
+      "audioVersion": "1d00000-6b20cce3",
+      "chapters": [
+        {
+          "title": "The rematch opens on the mummies that wrecked them",
+          "startMs": 0
+        },
+        {
+          "title": "Cassian's Glimpse of Redemption saves Marcellus twice",
+          "startMs": 351547
+        },
+        {
+          "title": "Benny's 48-point crit on the Sentinel",
+          "startMs": 412185
+        },
+        {
+          "title": "The eye in the pyramid's crown",
+          "startMs": 634068
+        },
+        {
+          "title": "Johnny is set on fire and goes down",
+          "startMs": 867149
+        },
+        {
+          "title": "Marcellus's Final Spite whiffs — immune to poison",
+          "startMs": 1370720
+        },
+        {
+          "title": "Johnny kills the Sentinel — it never gets its death move",
+          "startMs": 1653464
+        },
+        {
+          "title": "Freeing the scarab and fleeing with a J-turn",
+          "startMs": 1818536
+        }
+      ],
+      "wikiLinks": [
+        {
+          "name": "The Inverted Pyramid",
+          "page": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid",
+          "note": "A smooth black-stone monument in the gray waste of the Far Realms, split horizontally so its upper half floats upside down ~500 feet above the base, gold dust streaming up and black dust falling. It fell ~200 years ago, and an Accord party that entered was killed inside; the Sever considers it dangerous and suspects a dormant power source."
+        },
+        {
+          "name": "The Sever",
+          "page": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+          "note": "Leader of the Accord who rules the First Bastion in the Far Realms; she considers the pyramid dangerous and charged the party with leading her sons Cassian and Marcellus on a crusade."
+        },
+        {
+          "name": "The Accord",
+          "page": "Org/The Accord",
+          "note": "An order of champions raised during the Eddic Crusade to serve all six Outer Gods at once, placing the good of Edan above any single church. Erased from Færrin's histories and exiled after the war, they still fight from a stronghold in the Far Realms."
+        },
+        {
+          "name": "Voidsong",
+          "page": "Phenomena/Harmony/Voidsong",
+          "note": "A haunting song that carves itself into the soul, heard in radio broadcasts and whispered conversations; the world is divided over whether it is revelation or a trap, and it 'wants something.'"
+        },
+        {
+          "name": "Ashen Pact",
+          "page": "Divinity/Ashen Pact/index",
+          "note": "A group of six gods — Pyre, Herald, Giant, War, Esoterica, and Regent — who come from a Godhome and intend to bring eternal fire and a clean slate to Færrin. Five remain after Esoterica was killed with holy gold at the heart of the Hesperid."
+        },
+        {
+          "name": "Herald",
+          "page": "Divinity/Ashen Pact/Herald",
+          "note": "One of the six Ashen Pact gods; the false god who corrupted the creatures aboard the strider, and whose sleeping kin carry the words 'ashen pact' beneath their harmony."
+        },
+        {
+          "name": "Pyre",
+          "page": "Divinity/Ashen Pact/Pyre",
+          "note": "One of the Ashen Pact gods; Pyre taught Tywelwyn how to make a Heart, and the Embercall was built for Pyre."
+        },
+        {
+          "name": "Sedecium",
+          "page": "Org/Sedecium",
+          "note": "A coalition and military service based beyond the firmament, dedicated to destroying the Thessians; centered on Ushas, it grew into a hegemony of fourteen or fifteen member systems."
+        },
+        {
+          "name": "Thessians",
+          "page": "Divinity/Thessians",
+          "note": "The beings working to end all life in the universe, whom Sedecium is dedicated to destroying; the party fears a god they reach out to may turn out to be one."
+        },
+        {
+          "name": "Watcher With 1,000 Eyes",
+          "page": "Divinity/Outer Gods/Watcher With 1,000 Eyes",
+          "note": "An Outer God; Johnny was blessed by the Watcher to return from death and serve as his eyes across the continent. Tonight the party wonders whether the Watcher himself might be a Thessian."
+        },
+        {
+          "name": "Judge of Ages",
+          "page": "Divinity/Outer Gods/Judge of Ages",
+          "note": "The patron of the Scale, who styles himself the empowered intermediary between the other Outer Gods and teaches impartial adjudication of conflicts."
+        },
+        {
+          "name": "The Compelled",
+          "page": "Divinity/Outer Gods/The Compelled",
+          "note": "Once the patron deity of the Raelion Empire, now worshipped by Raelish refugees; his teachings center on reaching one's ideal life and demand respect for those above you in the hierarchy."
+        },
+        {
+          "name": "Machine God",
+          "page": "Org/The Harlequins/Providence/Machine God",
+          "note": "An ancient Heart housed in the lower hull of the Providence (the strider); its body is the broken upper half of a mechanical man with a glowing orb in its chest. It hates Herald's followers and wants them wiped out."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—which is honestly the only way you can start a rematch after getting shoved in the dirt for two hours, you just come in swinging and hope the dice stop hating you.",
+          "startMs": 0
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Last week was rough.",
+          "startMs": 10413
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Last week was a crime scene. Even Johnny's recap had that whole, you know, Prince of Egypt energy, playing with the big boys now and immediately regretting it.",
+          "startMs": 11715
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And they're still split up, right? Argyle and Anzu stayed back at the bastion.",
+          "startMs": 20827
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Back with the Accord.",
+          "startMs": 25382
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Johnny joked they had to stay home and tie their shoes, so it's just Benny and Johnny babysitting the Sever's boys out in the gray waste.",
+          "startMs": 27009
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on—I caught the Sever's name last episode, and I know Cassian and Marcellus are her sons, but who actually is she? Because the way Johnny recapped it, she's got ten thousand soldiers ready to march and she just dumped them on the party.",
+          "startMs": 35796
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She runs the First Bastion. Leader of the Accord.",
+          "startMs": 50114
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And the Accord are the old— the crusade guys?",
+          "startMs": 53043
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, they're way cooler than just crusade guys, they're like this ancient order of champions from, uh, what, seven hundred years ago, raised to serve all six Outer Gods at the same time instead of picking one church, and then after the War Faerrin basically—",
+          "startMs": 55971
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Erased them.",
+          "startMs": 70615
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Erased them, yeah, scrubbed them out of the history books and chucked them into the Far Realms. So they've been sitting out there in the gray waste ever since, holding the line, waiting for somebody to kick off the next crusade.",
+          "startMs": 71266
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So they've been stranded out there for centuries, and the second the party shows up, the Sever's like, great, take my two terrifying cat-masked sons and go lead a holy War.",
+          "startMs": 84608
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pretty much. Although they haven't actually agreed to the crusade yet. They stalled.",
+          "startMs": 94696
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Classic party move. Ten thousand zealots waiting for orders and they go, cool energy, hold that thought, what's that big weird pyramid over there.",
+          "startMs": 99226
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, and what is the deal with the pyramid? Because I know the top half is floating upside down, which is already deeply upsetting, did anybody ever say who built it?",
+          "startMs": 107612
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nobody knows. It fell out of nowhere about two hundred years ago.",
+          "startMs": 118445
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, and it's split right down the middle, so the top half hangs something like two hundred feet up—",
+          "startMs": 122638
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Five hundred feet up. Fell two hundred years ago.",
+          "startMs": 129278
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Five hundred, yeah, I always flip those two. Huge smooth black stone, gold dust drifting up into the floating half, black dust raining down, and the Accord sent scouts in once who never came back.",
+          "startMs": 132422
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which is why the Sever warned them off it. She thinks there's some dormant power source humming inside.",
+          "startMs": 144653
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Marcellus tried to talk to those dead scouts last week, right? I loved the GM dropping that little reminder at the start of the fight—that they still don't know if Marcellus critically succeeded or critically failed that ritual.",
+          "startMs": 150943
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god, yeah. Either the ancestor spirit was genuinely helpful or it was a malicious ghost feeding them total garbage to get them killed.",
+          "startMs": 164571
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Marcellus asked such boring questions it wouldn't even have mattered.",
+          "startMs": 172957
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I was crying laughing at that. Just imagining some evil spirit getting unsummoned back to the afterlife complaining to its friends, like, they asked me if the building had a front door, what am I supposed to do with that.",
+          "startMs": 176801
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Terrible target for a sabotage.",
+          "startMs": 190778
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": 192526
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anyway, they didn't even get through the front door because the three welcoming committee guys showed up—nine, ten feet tall, black stone armor with gold filigree, sealed visors—and spent five whole rounds while the big priest one was doing some kind of ritual.",
+          "startMs": 193175
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mister Chemtep. The vizier.",
+          "startMs": 208772
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, Chemtep, thank you. And right where we left off last week, he barely survives long enough to finish casting, his chest splits open into this blinding golden portal, and this whole other monster crawls out of his ribs.",
+          "startMs": 210223
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "A second-phase boss literally climbing out of the first boss's chest.",
+          "startMs": 224369
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Canopic War Sentinel. Bigger than the others, four limbs, carrying two heavy spears, just radiating gold light.",
+          "startMs": 228359
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the best part is the players immediately went full Pathfinder rules lawyer on it. Like, wait, crawling out of a corpse's chest, is that a movement action, is that manipulate, can we hit it.",
+          "startMs": 234526
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Always check for the manipulate tag. Always.",
+          "startMs": 247221
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the GM gave it to them. So Benny catches it with a reactive strike before it even finishes pulling itself free.",
+          "startMs": 249760
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Huge. Even if it resisted part of the hit, getting free damage before a boss's first turn is massive. Especially when they're down two party members—how bad was their position going into this round?",
+          "startMs": 257740
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pretty bad. Benny was already on fire from Nefket's scarabs.",
+          "startMs": 270072
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Anubek, the sword one, is still up, Nefket's still up in the back, and now this brand new golden juggernaut gets to act right away.",
+          "startMs": 273700
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And because it just crawled into existence, the GM actually rolled randomly to see who it swung at first.",
+          "startMs": 283131
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Poor Marcellus.",
+          "startMs": 290022
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, the necromancer? That's the squishiest target in front of it.",
+          "startMs": 290748
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It rolled a crit on him too. Solar Claw Pincer, right out of the gate.",
+          "startMs": 294738
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no.",
+          "startMs": 300179
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That would have flattened him, straight up, except Johnny scrambles in with his distraction reaction—forces a reroll with misfortune, turns the crit into a regular hit.",
+          "startMs": 301204
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Smart. Even getting it down from a crit saves half his health bar.",
+          "startMs": 310828
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, better than half—because then Cassian steps in with Glimpse of Redemption.",
+          "startMs": 315641
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Sentinel had to choose between taking enfeebled or dealing no damage.",
+          "startMs": 320083
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And it's a brand new boss, it does not want to start the fight enfeebled, so it just— it takes back the whole hit. Zero damage.",
+          "startMs": 324525
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I love champions in second edition. That reaction is disgusting.",
+          "startMs": 334149
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, it gets better. Because the Sentinel's still got actions left, so it grabs Marcellus, hoists him up, and slams him into the stone. Prone, big chunk of damage, whole deal.",
+          "startMs": 337851
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Except Cassian had a second reaction.",
+          "startMs": 349326
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, he makes his whole little courtroom speech to the GM about why he couldn't have spent it last turn, GM shrugs and says fine, and Cassian drops Glimpse of Redemption a second time in the same turn.",
+          "startMs": 351547
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "No way. Twice in six seconds?",
+          "startMs": 365614
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Twice. The Sentinel refuses enfeebled again, so it basically sets Marcellus gently on his back.",
+          "startMs": 367835
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He lands like a cat, doesn't take a scratch, and just goes, thank you, brother, and hisses from the floor.",
+          "startMs": 373387
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That brother dynamic really came through tonight. Cassian hovering over him like a shield wall while Marcellus stays on the ground sulking.",
+          "startMs": 380791
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Tactically, turning a boss's entire opening turn into zero damage and one prone condition—that's basically stealing a whole round of combat. You couldn't ask for a better reset after last week.",
+          "startMs": 388934
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And that's when Benny finally breaks his curse. Because at the start of the night the GM was literally begging him to roll above a two.",
+          "startMs": 400410
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He'd been cold for sessions.",
+          "startMs": 410034
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ice cold. Couldn't hit the broad side of a pyramid. So he pops his mythic point, goes in for a Slam Down on this golden monster, and just obliterates it with a massive crit.",
+          "startMs": 412185
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, nice.",
+          "startMs": 424308
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The whole table lost their minds. Just, finally, a real swing. And because of his Grievous rune, the Sentinel's stuck off-guard all the way through the end of Benny's next turn.",
+          "startMs": 425021
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's so nasty with a fighter and a champion both in melee. Off-guard for a full round of turns is basically handing out crits to everybody else.",
+          "startMs": 436074
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Even with the Sentinel resisting part of it, you could feel the whole mood at the table flip right there.",
+          "startMs": 445701
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Well, until Benny tried the follow-up trip and immediately rolled terrible again.",
+          "startMs": 452832
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Back to form.",
+          "startMs": 457111
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, couldn't stay hot for two clicks in a row. And then Cassian takes his turn—raises his shield, puts up that Unbreaking Castle aura, crits the Sentinel too even though his damage dice rolled like wet paper—",
+          "startMs": 458180
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, Unbreaking Castle, that's the mythic champion aura, right? Giving allies resistance and AC around his shield?",
+          "startMs": 471373
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Lasts the whole fight once he spends the mythic point.",
+          "startMs": 477434
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That explains how they're surviving three heavy hitters without a dedicated healer. Well, besides Cassian's Battle Medicine.",
+          "startMs": 481356
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh yeah, he uses Risky Surgery on Benny right in the middle of the brawl—stabs the nine-year-old android first just to guarantee the bigger heal.",
+          "startMs": 487418
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Very tender bedside manner.",
+          "startMs": 496331
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, standard PF2e medicine. Stab your friend a little so you can stitch them up better.",
+          "startMs": 497758
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Anubek—that's the, uh, the khopesh one, right?",
+          "startMs": 503462
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Curved sword.",
+          "startMs": 506671
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anubek decides he's sick of Cassian being annoying and marches over to try to get in the middle of all three of them for a big sweep. Except he forgot Benny's carrying an odachi with ten-foot reach.",
+          "startMs": 508041
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god, he walked straight into a fighter's reach?",
+          "startMs": 521387
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Straight into it. Benny crits him on the reactive strike—which halts his movement dead in his tracks, leaves him off-guard, completely ruins his positioning so he can't hit the group.",
+          "startMs": 524633
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "So he's forced to swing at Cassian instead.",
+          "startMs": 535454
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which was an even worse idea. Because Cassian shield blocks the khopesh, which triggers his counter-strike at mythic proficiency—",
+          "startMs": 538340
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Anubek is off-guard from Benny's crit!",
+          "startMs": 545193
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Crits him! Huge hit. And then because he shield blocked a melee strike, he gets Disarming Block as a free action—crits the disarm too, and knocks the khopesh clean out of Anubek's hand.",
+          "startMs": 547718
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Stop. Are you kidding me?",
+          "startMs": 559621
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "All on Anubek's turn.",
+          "startMs": 561424
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "He walked ten feet, swung once, got crit twice, and lost his sword?",
+          "startMs": 562867
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, it's not even done. Because now Anubek has to spend an action bending down to pick his sword back up—",
+          "startMs": 567556
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Manipulate!",
+          "startMs": 575131
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Manipulate! Benny swings again, hits him, bloodies him right there on the spot.",
+          "startMs": 575492
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The table called it a baseball game. Just passing him back and forth between reactions.",
+          "startMs": 580181
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "They bullied this ten-foot stone mummy so hard the GM was practically begging to take his own turn.",
+          "startMs": 585591
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That is peak second-edition teamwork right there. One fighter crit setting up a champion crit setting up a disarm setting up a manipulate trigger. That probably shaved two whole rounds off Anubek's lifespan.",
+          "startMs": 592084
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And it had to. Because Nefket was sitting way back out of reach watching all of it.",
+          "startMs": 603987
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Nefket. The scarab guy. I hate this guy already.",
+          "startMs": 610119
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Artillerist. Smart enough not to walk into the blender.",
+          "startMs": 613726
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So he just opens up with a scarab drone barrage from downtown, drops it right on Johnny, Benny, and Cassian.",
+          "startMs": 617272
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Benny and Cassian both critically succeed their saves. Nothing.",
+          "startMs": 624575
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And poor Johnny just eats the whole thing.",
+          "startMs": 627861
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah, bards and reflex saves don't always get along.",
+          "startMs": 630782
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He had the best line of the fight too—just looking at his teammates decked out in heavy armor and ancient relics and going, guys, I'm just a guy in denim on top of a pyramid.",
+          "startMs": 634068
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Accurate.",
+          "startMs": 646847
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And a Giant burning scarab latches onto him, sets him on persistent fire, and as long as it's chewing on him he's off-guard too.",
+          "startMs": 647212
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—persistent fire plus off-guard on a bard who's already squishy? That's genuinely scary. Because every turn he fails that flat check, he's bleeding HP and easier to crit.",
+          "startMs": 655975
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And he never rolls well on flat checks.",
+          "startMs": 666199
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Spoiler, he stays on fire for basically the rest of his natural life.",
+          "startMs": 669120
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no.",
+          "startMs": 673866
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Good thing Marcellus finally gets to go, though. Because Marcellus had been plotting all week.",
+          "startMs": 674597
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He really had. First thing he does is recall knowledge on Nefket and crits it.",
+          "startMs": 680074
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Learns it's immune to nothing, resists fire and electricity, and its worst save is Fortitude.",
+          "startMs": 685550
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, a necromancer hearing that an enemy's lowest save is Fortitude is like Christmas morning.",
+          "startMs": 691027
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You could hear him grinning through the mic.",
+          "startMs": 696504
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He summons two thralls, sends one over to smack Anubek with bludgeoning—which Anubek doesn't resist, by the way, so that actually hurts—and then he points at Nefket and sacrifices the other thrall for Life Tap.",
+          "startMs": 699425
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nefket rolls terribly on the save. Drained three.",
+          "startMs": 712205
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Drained three? On a high-level enemy? Wait, that's a huge chunk of max HP just gone—and doesn't Life Tap heal an ally for double what they lose?",
+          "startMs": 715126
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Double. Black and gold energy gets ripped straight out of Nefket and shoved right into Johnny.",
+          "startMs": 724984
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just tops Johnny right back up out of nowhere. Like, one second he's a crispy bartender in denim, next second he's practically fresh.",
+          "startMs": 731126
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's a massive swing. Especially since drained also tanks Nefket's Fortitude save even further for the rest of the fight.",
+          "startMs": 739576
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Marcellus basically picked his favorite chew toy for the night and never let go.",
+          "startMs": 746924
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Johnny decides it's his turn to break the encounter. Tells everyone to strap in, burns through his mythic points—starts with Bon Mot on the Sentinel.",
+          "startMs": 752067
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Asking if they already pulled its brains out through its nose.",
+          "startMs": 761987
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which lands, drops its Will save, and then he mythic-casts Roaring Applause.",
+          "startMs": 766028
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, Roaring Applause on a boss—if it fails that, it loses reactions and has to clap. Wait, did it fail or crit-fail?",
+          "startMs": 770437
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Critical failure.",
+          "startMs": 778519
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh my god.",
+          "startMs": 779254
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Slowed, no reactions, fascinated by Johnny, and clapping has the manipulate trait.",
+          "startMs": 780356
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So at the start of every single turn, it has to spend an action applauding Johnny—which hands Benny a free reactive strike—and it only gets two actions left?",
+          "startMs": 784765
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Johnny can keep it going just by sustaining.",
+          "startMs": 795051
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which the GM did not notice at first. That realization a turn later was priceless.",
+          "startMs": 798358
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, Bon Mot into mythic Roaring Applause is textbook bard play. Turning a Giant golden murder-construct into a clapping studio audience while your fighter stands next to it with a ten-foot sword.",
+          "startMs": 803869
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "There was a catch, though.",
+          "startMs": 815625
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Fascinated?",
+          "startMs": 817462
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fascinated. It had to go after Johnny.",
+          "startMs": 817830
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Johnny jogs away to get Dirge of Doom up on everybody, takes another tick of scarab fire, and then the Sentinel claps—Benny whiffs his reaction—and marches right over to choke Johnny out.",
+          "startMs": 820401
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Grabs him by the throat.",
+          "startMs": 832525
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Would have been a nasty piercing hit too, except Cassian had been sitting on a reaction all round—he was literally brooding about how he could have killed Anubek earlier—and thank god he saved it, because he Glimpse of Redemptions the big hit away.",
+          "startMs": 834662
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Cassian is carrying this entire party on his back right now.",
+          "startMs": 849683
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Even then, the Sentinel swings again while Johnny's still off-guard from the burning bug, tags him hard, and just leaves him dangling there by the neck.",
+          "startMs": 853525
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's when the GM finds out Roaring Applause doesn't end after one round.",
+          "startMs": 862608
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just this quiet, oh, that's bad, as he realizes his golden boss is going to be clapping like a seal until Johnny drops it.",
+          "startMs": 867149
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which also means the Sentinel has every reason to keep trying to knock Johnny unconscious. Break the sustain, get its turn back.",
+          "startMs": 875532
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. And Nefket helps it out a round later by casting Haste on it, just to cancel out the slow.",
+          "startMs": 883217
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Before Nefket gets to do that, though, Benny finally puts Anubek in the dirt.",
+          "startMs": 890204
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "After doing this weirdly stubborn Tumble Through move.",
+          "startMs": 895094
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, right! Everyone at the table is baffled, like, Benny, you can just walk through your friends' squares, why are you doing acrobatics through a Giant stone mummy?",
+          "startMs": 897889
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, was he fishing for something? A feat trigger?",
+          "startMs": 907670
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mythic point. If he crits a tumble through, he gets one back.",
+          "startMs": 910814
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that's actually hilarious. High-risk gymnastics in the middle of a boss fight just to farm a mythic point.",
+          "startMs": 915005
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anubek swings at him for it and misses, Benny lands behind him, hits him with a Slam Down—crits because of heroism, frightened, and off-guard all stacked together—and just flattens him.",
+          "startMs": 921642
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "One guardian down.",
+          "startMs": 932122
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Benny's still on fire, of course, fails his recovery check again, Cassian lands another crit on the Sentinel, and then Nefket—prone, frightened, drained three, just miserable in the back—casts Haste on the Sentinel and snipes Johnny with a solar lance beam while the Sentinel's still holding him by the throat.",
+          "startMs": 933470
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Johnny is getting focus-fired so hard.",
+          "startMs": 952012
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just hanging there in flaming denim, cursing at both of them.",
+          "startMs": 954237
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Meanwhile Marcellus finally gets off the floor.",
+          "startMs": 958317
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "After asking the GM how crawling works and realizing you only move five feet.",
+          "startMs": 960912
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fair question.",
+          "startMs": 966104
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Stands up, walks over, hits Nefket with a one-action Harm on his busted Fortitude save—bloodies him.",
+          "startMs": 966846
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, how's he doing a two-action Harm in one action? Some necromancer feat?",
+          "startMs": 972779
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, burning something to compress it so he can still get range. Didn't roll great on the damage, though.",
+          "startMs": 977600
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Still enough to push Nefket to half, and then Johnny—finally—sustains his applause and casts Translocate to pop right out of the Sentinel's fist and behind the tanks.",
+          "startMs": 984646
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Thank goodness. Standing in melee with a hasted boss while you're off-guard and burning is a death sentence.",
+          "startMs": 994659
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Still failed his fire recovery check, though.",
+          "startMs": 1001334
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, he's cooked. Literally failing flat check after flat check while Cassian and Benny keep trading blows with this thing.",
+          "startMs": 1003930
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And once Johnny teleports out of reach, the Sentinel has to pivot to Cassian.",
+          "startMs": 1011347
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Claps again—Benny misses again—grabs Cassian with the pincer. Cassian blocks it, counter-strikes, disarms it...",
+          "startMs": 1016839
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "He disarmed the Sentinel too?",
+          "startMs": 1021880
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yep. And then the Sentinel gets so sick of being locked down that the GM burns one of the Sentinel's mythic points on a Spinning Toss—just picks Cassian up and hurls him across the sand.",
+          "startMs": 1023681
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Benny crit-saved out of the splash, at least.",
+          "startMs": 1036284
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Benny tries Tumble Through again, fails it again—",
+          "startMs": 1039165
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Respect the commitment.",
+          "startMs": 1042765
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—gives up on gymnastics, hits the Sentinel with a Slam Down, trips it flat on its back, and finally, finally puts out his own fire. The scarab drops off him.",
+          "startMs": 1043846
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "One less burning party member.",
+          "startMs": 1054648
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Cassian gets up—uses Doctor's Visitation to heal and slide right into a flank with Benny, smacks the Sentinel with his shield boss—",
+          "startMs": 1056449
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which bloodies it.",
+          "startMs": 1065091
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And that's when the fight goes completely sideways.",
+          "startMs": 1066171
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no. Second-phase boss has a bloodied trigger?",
+          "startMs": 1069052
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Worse. Searing gold light explodes out of it, its armor starts groaning, and it grows massive. Literally shoves Benny back just to make room for its new size.",
+          "startMs": 1071933
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Huge. Johnny's like, great, it's almost as big as Egan now. And right on top of that—it comes around to Anubek's spot in the initiative order.",
+          "startMs": 1082015
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, Anubek's dead. Why are we checking his turn?",
+          "startMs": 1091378
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because his body dissolves.",
+          "startMs": 1094619
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just turns into this swirl of yellow and black powder—sand and ash—and gets sucked straight back into the pyramid.",
+          "startMs": 1096059
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh... oh, I hate that.",
+          "startMs": 1102901
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": 1104701
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That means they didn't actually destroy him, right? Whatever's inside the pyramid just reclaims them and spits them back out later?",
+          "startMs": 1105061
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Seems like it. Marcellus immediately went, great, he went home to his mommy and we're going to have to fight him again.",
+          "startMs": 1112623
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which actually fits the pyramid's whole deal, right? All that gold dust streaming up and black dust falling down—maybe the guardians are just made out of the same stuff.",
+          "startMs": 1120845
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Could be. Or the pyramid's power source is recycling their souls, or whatever passes for a soul inside them.",
+          "startMs": 1130961
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, if the pyramid recycles them, then even if they win this fight, they haven't cleared the front door—they just bought themselves a little time.",
+          "startMs": 1137589
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "If they even win this fight. Because right after Anubek gets vacuumed up, Nefket—who doesn't have his scarabs back yet—decides to be the worst person in the desert and drops a Wall of Fire right across the battlefield.",
+          "startMs": 1146309
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right on top of them?",
+          "startMs": 1159565
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right on Johnny and Benny.",
+          "startMs": 1161309
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Then tries to shoot Marcellus and misses because of Cassian's shield aura, which Marcellus immediately rubs in his face—power of brotherhood and all that—and then Marcellus just keeps torturing poor Nefket.",
+          "startMs": 1163053
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Reach Spell into Vampiric Feast.",
+          "startMs": 1173867
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just draining the life out of this prone, miserable artillerist lying in the dirt. Benny was laughing his head off, like, Tanner finally got to build his evil caster with all the brutal spells and nobody's killing his target so he just keeps farming him for temporary HP.",
+          "startMs": 1175611
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Cassian compared him to a cat playing with a mouse.",
+          "startMs": 1192355
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He even spawns two more thralls around Nefket just to keep piling on—misses the attack, whatever—and then the turn rolls over to Johnny.",
+          "startMs": 1196143
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait. Johnny who is already on persistent fire from the scarab?",
+          "startMs": 1203910
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Still on fire.",
+          "startMs": 1207625
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And now he's starting his turn inside a Wall of Fire?",
+          "startMs": 1208638
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Standing smack in the middle of it. Just takes a huge blast of fire damage the second his turn begins, no save, nothing—",
+          "startMs": 1212353
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god. How is he even upright right now?",
+          "startMs": 1220120
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Barely. He's hanging on by a thread, his clothes are just completely engulfed, and the man still refuses to stop doing bard stuff—he bolts out of the wall of fire, keeps the Sentinel clapping, and pulls a burning sheet of paper out of his pocket to recite the Rime of the Ancient Mariner at it.",
+          "startMs": 1223160
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, he didn't use his actions to try to put the fire out?",
+          "startMs": 1241734
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No, he didn't have the actions—sustaining Roaring Applause eats one, moving out of the fire eats another, and you need two whole actions to drop and roll or whatever to help clear persistent damage.",
+          "startMs": 1246124
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, right, and he's taking persistent fire every single round on top of the wall. That's brutal. If he fails the flat check again—",
+          "startMs": 1257606
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He fails it again.",
+          "startMs": 1265711
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no.",
+          "startMs": 1267062
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And then the Sentinel's turn comes up. It's still fascinated with Johnny from the applause, so even though it knows Cassian is standing right there with all his reactions, it swings at Johnny anyway.",
+          "startMs": 1267737
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Crits him on the first swing. Just would have flattened the guy into the sand.",
+          "startMs": 1279219
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's it, right? That's—",
+          "startMs": 1284285
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Nope, Cassian burns a mythic point to force a reroll and it whiffs completely. Tells the Giant golden death machine to stay away from his weirdly shaped denim friend.",
+          "startMs": 1285636
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Huge. Because if that crit lands while Johnny's already burning, he's not just down, he's starting at dying two with persistent fire ticking every turn.",
+          "startMs": 1295429
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, and the GM isn't letting go. Second swing misses because of Cassian's shield aura, so Josh spends one of the Sentinel's own mythic points to reroll it.",
+          "startMs": 1304172
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hits. Johnny tries to pull his own mythic trick to cancel it, doesn't qualify because it wasn't a crit, and even with Cassian burning his last reaction to soften the blow—the Sentinel just takes the penalty and shoves the damage through anyway.",
+          "startMs": 1314031
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Johnny drops.",
+          "startMs": 1328820
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Out cold.",
+          "startMs": 1329876
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Flat on his back in the desert, still on fire, still with a Giant scarab glued to his jacket.",
+          "startMs": 1330580
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, seriously, how close did he come to just dying right there? Because in Pathfinder, going down while you're taking persistent damage is like the number one way characters die—every time it ticks you tick closer to dead.",
+          "startMs": 1337270
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pretty close. If he hadn't gotten picked up before his next turn, the scarab would have chewed through his dying condition on its own.",
+          "startMs": 1350650
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, you take the fire tick at the end of your turn even if you stabilize, or it knocks you up a stage while you're unconscious—so the clock is just screaming at them.",
+          "startMs": 1359101
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Marcellus—bless him—Marcellus sees Johnny drop and immediately tries to avenge him with Final Spite.",
+          "startMs": 1370720
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Free reaction when an ally drops to zero. Hits the attacker with persistent poison.",
+          "startMs": 1376002
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Whole table leans in, Josh rolls the save, it succeeds, and then Josh goes, oh, also it's immune to poison.",
+          "startMs": 1380931
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that's painful.",
+          "startMs": 1387974
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Tanner didn't even blink, he was just like, yeah, I figured, I just wanted to try it. That was Marcellus's whole night against the Sentinel, honestly—throwing these big nasty necromancer finishers at a golden construct that just shrugs them off.",
+          "startMs": 1389030
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He's saving all his luck for Nefket.",
+          "startMs": 1403114
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, god, yeah. Before we even get there, though, Benny has to eat a face full of fire just to walk out of the wall, burns a mythic point, and just hammers the Sentinel while it's still lying prone on the sand.",
+          "startMs": 1405879
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Still prone? It never stood up?",
+          "startMs": 1421791
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Couldn't afford to. Benny had reactive strike waiting, and it was slowed from Johnny's applause.",
+          "startMs": 1424065
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Man, Johnny's applause really carried half that fight, even while he was on fire.",
+          "startMs": 1429748
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Then Cassian sprints over with Doctor's Visitation—skips Risky Surgery so he doesn't accidentally slap extra wounded onto Johnny—and crits the Battle Medicine check.",
+          "startMs": 1435052
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Slams his static-charged healer's glove straight onto Johnny's chest like a defibrillator.",
+          "startMs": 1443766
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "On your feet, soldier, we have more to kill. Johnny pops right back awake, wounded, still prone, still actively burning—",
+          "startMs": 1448312
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Nefket's still alive in the back, right?",
+          "startMs": 1455889
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Barely. Throws everything he has left at Marcellus. Full heightened Force Barrage, then a Solar Lance that crits him.",
+          "startMs": 1458920
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oof.",
+          "startMs": 1466119
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Rolled awful on the damage dice, though, so Marcellus stays standing.",
+          "startMs": 1466498
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which is Nefket's last mistake, because Marcellus has had enough. He points at the thrall standing behind Nefket and just detonates it. Necrotic Bomb.",
+          "startMs": 1470665
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, he blew up his own skeleton?",
+          "startMs": 1479758
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Thrall, yeah. Just wipes Nefket out on the spot.",
+          "startMs": 1482410
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Benny was losing it—doing the whole SpongeBob bit about the bomb factory, like Marcellus is just an assembly line pumping out walking grenades—and then before Nefket's body can even dissolve back into the pyramid like Anubek's did, Marcellus uses a reaction.",
+          "startMs": 1485820
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Inevitable Return.",
+          "startMs": 1501354
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Tries to snatch Nefket's spirit right out of the air and raise him as a thrall.",
+          "startMs": 1502111
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on—can he do that? Anubek got vacuumed straight back into the pyramid when he died.",
+          "startMs": 1508173
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh made him roll a Fortitude save for it. Marcellus passes, and Josh describes him feeling this massive, massive force already laying claim to Nefket's spirit—and Marcellus just wrenches it free.",
+          "startMs": 1514535
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Whoa.",
+          "startMs": 1526299
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just straight up says, you are mine, I command the pyramid.",
+          "startMs": 1526678
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's terrifying. Wait—if there's a massive force inside the pyramid pulling the guardians' spirits back, and Marcellus just played tug-of-War with it and won...",
+          "startMs": 1530852
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah.",
+          "startMs": 1539960
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Doesn't that mean whatever's in the pyramid knows they're there now? Like, specifically felt someone steal one of its pieces?",
+          "startMs": 1540339
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Almost certainly. You don't yank a soul out of something that big without it noticing.",
+          "startMs": 1547929
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I didn't even think about that in the moment because I was too busy cheering for the cat necromancer, honestly. I was like, hell yeah, we got one! And then—well, we're about to find out how much it noticed.",
+          "startMs": 1553621
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god. Let them finish the Sentinel first, please.",
+          "startMs": 1568421
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, right. So Johnny's still starfishing on the ground, on fire, keeps the applause going, throws up another Dirge of Doom, Soothes himself, fails his fire recovery again— the man is just a campfire with a lute at this point.",
+          "startMs": 1571836
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Sentinel burns its last mythic point to crit Cassian, Johnny and Cassian bounce it back with Correct the Story—twice, because Josh rolled the exact same number—and the Sentinel still grabs Cassian and hurls him straight into the wall of fire.",
+          "startMs": 1587015
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Spinning toss again?",
+          "startMs": 1602574
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Into the fire, yeah. Hits Benny and two thralls on the way.",
+          "startMs": 1603712
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Cassian—I love this so much—Cassian is out of range to save Benny with Glimpse of Redemption, so he uses it to save one of Marcellus's disposable thralls instead.",
+          "startMs": 1608266
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Why? They're free!",
+          "startMs": 1619271
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because he's a good brother, Nell! You don't let a guy's thrall die if you've got a reaction burning a hole in your pocket.",
+          "startMs": 1620709
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Plus it kept the flanking.",
+          "startMs": 1629162
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "True, true. Anyway, Benny crits it with an Intimidating Strike, Cassian drags himself out of the fire and patches himself up, and Marcellus tries a Thrall Charge—spends a mythic point to make it hit, gets all hyped up, and rolls four ones out of five dice.",
+          "startMs": 1630923
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "No.",
+          "startMs": 1647124
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Four ones! Just pings off the Sentinel's armor for almost nothing.",
+          "startMs": 1647476
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "So the honour goes to Johnny.",
+          "startMs": 1651350
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny finally stands up, casts Sure Strike, fires Needle Darts using their sovereign steel—cold iron—crits the thing, and drops it dead.",
+          "startMs": 1653464
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The burning bard gets the kill!",
+          "startMs": 1660860
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Denies it its whole scripted death move, too. Josh was like, oh, he didn't even get to do the thing he does when he's mortal—just collapses.",
+          "startMs": 1662973
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, what does that mean? The thing he gets to do when he's mortal?",
+          "startMs": 1672130
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Sounded like a last-gasp phase or a death burst when it drops below a threshold. Killing it cleanly skipped the whole trigger.",
+          "startMs": 1677061
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That could have wiped them if Johnny was still down or if Benny hadn't stripped that last chunk of health.",
+          "startMs": 1684809
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And they aren't even out of danger yet, because Johnny is still on fire after the fight ends.",
+          "startMs": 1691853
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh wouldn't hand-wave it. Made them play out the recovery.",
+          "startMs": 1698193
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Cassian's first bright idea is to use his shield to fan the flames—and Johnny's like, you're fanning the flames?—so Benny has to run over and acrobatics-slap the Giant burning scarab off Johnny's denim jacket.",
+          "startMs": 1702015
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Did he get it?",
+          "startMs": 1713915
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Crits the check, drops the recovery down to practically nothing, and Johnny finally puts himself out. Meanwhile Cassian's over there furiously hacking at the Sentinel's body trying to chop it up before it can vanish—",
+          "startMs": 1715314
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Doesn't work. One round later it dissolves into the same yellow and black dust and streams right back into the pyramid.",
+          "startMs": 1727564
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So Marcellus really only stole Nefket. The Vizier, Anubek, and the War Sentinel are all back inside.",
+          "startMs": 1734914
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "All three of them.",
+          "startMs": 1740863
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which brings us to the car. They smartly decide, hey, maybe we shouldn't sit on the pyramid's front porch while we bandage up, so they pile back into their vehicle—",
+          "startMs": 1742263
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hang on, their shield—Cassian's shield survived all that?",
+          "startMs": 1752763
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Just barely. He told them afterward he stopped blocking late in the fight because it was a couple of points from snapping in half. Marcellus had to sit in the car repairing it while Cassian ran treat wounds on everybody.",
+          "startMs": 1755563
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, smart. If a champion's shield breaks mid-fight you lose half your kit.",
+          "startMs": 1769562
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So they're patched up, refocused, Cassian's asking if they're actually going inside the pyramid now—and then they look up.",
+          "startMs": 1774112
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "At the top of the pyramid.",
+          "startMs": 1780762
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The upside-down half? Wait—you guys brought up the inverted pyramid earlier, why is the top half floating upside down in the first place? Do they know who built it?",
+          "startMs": 1782862
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nobody knows who made it. It fell into the waste outside the First Bastion about two hundred years ago.",
+          "startMs": 1793011
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just slammed down out of nowhere—or drifted in, I guess—smooth black stone, split clean in half, with the top floating five hundred feet in the air upside down. Gold dust pouring up, black dust falling down.",
+          "startMs": 1799961
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Sever thinks there's a dormant power source inside. An Accord scouting party went in once and never came back.",
+          "startMs": 1812401
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So it's not even native to the Far Realms. Something dropped it there two hundred years ago, it's got a dormant engine inside, and Marcellus just yanked one of its guardians out of its grip.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And now there's a Giant eye open at the crown.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Two halves of Anaïs, staring right down at their car—and then it shoots a freaking laser beam at them.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "A laser beam?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Marcellus literally called it pyramids with freaking laser beams on their heads. Benny doesn't even hesitate, just yells that they're popping a J-turn and getting the hell out of there.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Please tell me the car survives.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The blast clips the right side. Spirit damage, which the car is immune to since it's a construct, but the impact nearly flips them.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Starts tipping up on two wheels! Benny's cranking the wheel left to balance it, Cassian's throwing his body weight across the seats, and Marcellus is sitting there like, my thralls are literally pushovers, they don't weigh anything, I've got nothing for this.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Benny sticks the save?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Barely keeps it upright and floors it back toward the Bastion. Johnny rolls to see if any of this matches the doors of the Ashen Pact—the Sinister Six, as they keep calling them—or if it's a Thessian.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nothing. Unrelated eldritch horror.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—unrelated? There's a Giant floating black pyramid with Anaïs on top that shoots spirit lasers, and it's not even connected to the Ashen Pact or the Thessians?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not that Johnny can tell. The Far Realms are big, and ugly things wash up out there.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I don't know, though. Could it be something the Accord ran into before, or maybe it's tied to whatever Benny's about to see? Because they don't even make it back to the Bastion before things get way weirder.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh right, they're still driving back.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "First they spend half the car ride arguing about invading their own strider.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Cassian wants to march those ten thousand Accord soldiers straight onto the Providence and declare a crusade.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny messages Benny privately like, look, this cat is crazy, but an invasion might not be the worst idea—and Benny immediately pushes back.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Benny's the voice of reason? The nine-year-old android?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Consistently.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He lays it out super cleanly, too. He's like, we can't even explain the secrets of the world to these people, so if we just roll up with an army and say do what we tell you or we blow you up with phlogiston, every faction on board is going to start plotting our murder by dinner.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "He's completely right. That's how you turn a home base into a siege.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "See, I kind of see Cassian's side, though. If the end of the world is coming and you've got petty factions squabbling over tithes on the one ship that can get you to the Voidsong, maybe you don't have time to hold a town hall.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You don't have to hold a town hall to avoid acting like a warlord. If they walk in waving banners and calling it a conquest, even the people who might help them will dig in out of spite.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, okay, fair—and they kind of meet in the middle, right? Instead of a full military takeover, Cassian suggests just quietly killing Grayson and the head of MoCuP, blaming it on a phlogiston barrel accident, and then telling everyone else what's actually at stake.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold up—Grayson. I remember that name from the summit episode a while back, I asked about him then, and I know they pulled some barrel con on him recently, right?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Swapped God's Blood into barrels disguised as phlogiston.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, right. So what's his actual hold on the strider, and who is MoCuP?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Grayson's been squeezing them over tithes and jockeying for control of the strider. MoCuP's another faction on board—Johnny thinks the head of MoCuP is tied in with Herald.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Herald from the Ashen Pact?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. One of the six. They need to kill someone who's tainted by Herald anyway, or at least root out Herald's influence, so MoCuP is already on the chopping block.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Johnny floats this hilarious plan to lure Grayson to Giovanni's—the Italian diner—and blow the whole place up.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Giacomo's.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Giacomo's, right! And Cassian and Marcellus immediately freak out on him. Like, that's sacrilege, you can't blow up Giacomo's, it's neutral ground!",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—they're fine starting a holy crusade and executing people in staged explosions, but the Italian diner is sacred?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You don't break truce on neutral ground. Once you do that, nobody ever meets you at a table again.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Plus Benny pointed out he wants Grayson's tactical notes and books intact, not turned into ash. So they're still kicking this around, driving across the waste—and suddenly Josh asks for Will saves.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "In the car? Out of nowhere?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Completely out of nowhere. Benny fails. Just slumps right over the steering wheel, out cold.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god, the eye? Or the pyramid dust?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Marcellus rolls well enough to recognize it. Says he's seen people succumb to the spirits of the waste out here—if they get him far enough away, or get a curse-breaker on him, he might pull through.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny grabs the wheel so they don't ditch the car, Cassian takes over driving, and they haul ass back to the First Bastion.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, Argyle and Anzu have been sitting back at the Bastion this whole time, right?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, they stayed behind while the other four went to the pyramid.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Cassian literally carries this unconscious android child up to Argyle and goes, hey, I kept him safe in the fight, he just kind of rolled over. Marcellus adds, gentlemen, we were irresponsible with your boy.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Johnny's screaming that Benny's mind got eaten by aliens.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Argyle spends eight hours casting Break Curse on him, with Johnny aiding the check.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Finally breaks through—and when Benny wakes up, man, the whole vibe of the session just drops through the floor.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Why? What happened to him?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He's rattled. Not joking around at all. Asks if he ate something weird before driving, begs them to tell him he did, and Johnny's like, I think I saw you inhale some of that mummy dust.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Benny says he saw something that was too real. That there's way more out there than the Ashen Pact—way more coming straight here, to Faerrin.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Coming to Faerrin? Like what?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Another ship from Sedecium. And something else, further out, of similar size and power.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "All of it aimed straight at them. And Benny's delivery is just so flat, you know? No big speech, just this kid sitting there going, there's too much coming here.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second. Let me make sure I've got the pieces straight—Sedecium is the military coalition out past the firmament that hunts Thessians, right?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Fourteen or fifteen systems centered on Ushas.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And the Ashen Pact—they're the six gods from a Godhome who want to burn Faerrin clean?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Five left now. They killed Esoterica at the heart of the Hesperid with a spike of holy gold.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, the one Sedecium called, uh... Gomorrah?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Gremory.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Gremory, right. Why do they even have different names for them?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Same gods, different catalogs. Sedecium tracks them as cosmic threats from outside the firmament, so they file them under their own designations. On Færrin, people know the six as Pyre, Herald, Giant, War, Esoterica, and Regent.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, so if five of the Ashen Pact are still out there, and Sedecium is sending another ship—presumably to deal with Thessians or whatever's on Færrin—then what is the third thing Benny saw? The thing of similar size and power?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Nobody knows. That's the part that gave me chills. Because Johnny immediately asks the million-dollar question—what is the Voidsong that everybody in the entire universe wants?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Seriously, though! What is the Voidsong? I've heard it come up every episode I've been on, and I still don't know if it's a weapon, a god, a radio signal, or what.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nobody in the world knows for sure. It's a song that carves itself into your soul—people hear it on radio broadcasts, in whispers—and half of Færrin thinks it's revelation while the other half thinks it's a trap.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "All they know for certain is that it's actually inside Færrin's inner sphere, not out in the void, and it wants something. And now we find out it's loud enough—or important enough—that the Ashen Pact, Sedecium, the Outer Gods, and whatever third thing Benny just saw are all converging on it at once.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So it's a beacon. Or a prize. Either way, if they don't reach it first, Færrin becomes a parking lot for four different apocalypses.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pretty much. That's why Marcellus says they need to get to her first.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—he said her?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He did.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, I caught that too! Could just be a turn of phrase, or maybe Marcellus and the Accord know something about the Voidsong they haven't spelled out yet. Either way, Cassian jumps right back on the crusade train—like, see, this is why we need a unified strider, no side deals, straight to the Voidsong.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And now Argyle's back in the room, so they actually have their full party brains together.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, they start drawing up the actual checklist. Tell everyone on the strider what's coming, drop off anyone who wants out when they pass Færrin Prime, kill Grayson and MoCuP, and figure out which two of the Ashen Pact to target next.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Johnny votes for Herald and Pyre.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Makes sense, right? Herald is the one who corrupted the creatures on the strider—",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Pyre taught Tywelwyn how to make a Heart. Built the Embercall for Pyre. Those two already have hooks deep in Færrin.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So before they commit to seizing the strider, Argyle—being the sensible celestial champion he is—casts Read Omens on turning the strider into a vessel of the crusade within the next week.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Good spell. Always cast your divinations before a coup.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the omen hits Jorge like a brick.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, man, you could hear the realization just wash over him. He starts going, that fucker, I knew it, I knew that fucker—",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What did the omen show him?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Grayson's been replaced by a clone. One of the missing clones from downstairs.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—downstairs where? On the strider?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, there were clones missing from the lower decks earlier. And whatever Argyle saw in the omen just confirmed that the Grayson walking around isn't the real one.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh! So if they had lured him to Giacomo's and blown up the diner—",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wouldn't have done a thing! Just would have blown up a decoy, ruined neutral ground, and tipped off the real Grayson.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Or whatever replaced him.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, hold on. You don't think the real Grayson is hiding out running the puppet? Marcellus floated that right away—like, the walking-around one is a simulacrum and the real Grayson is tucked away somewhere grotesque.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's one read. I'm not convinced Grayson is the one holding the leash, though.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Why? Who else would be?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Could be a straight body-snatch. If those clones came from downstairs—near the lower hull, near the Machine God or Herald's old mess—maybe Grayson isn't hiding by choice. Maybe he's dead, or locked in a tank, and somebody else is wearing his face to stall the strider.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, man... if MoCuP or one of Herald's people swapped Grayson out, then killing the clone doesn't even touch the real problem. You've got an infiltrator sitting in the command structure.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, and remember how they pulled that fake phlogiston con on Grayson a couple weeks ago? If he was already a clone back then, whoever's piloting him might not even care about the tithes—they might just be keeping the strider pinned in place until the other ships arrive.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Exactly. That's way messier than a greedy rival hiding in a bunker.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, I hate how much sense that makes. Because right after the clone bomb drops, Argyle tries to go one step further and ask the six Outer Gods for a crusade blessing.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Like, mechanically? Divine Intercession?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah. Not even asking for magic items or another strider like they gave Aurelia—just a visible sign, a permission slip, so everyone aboard the Providence knows they're on a divine mission.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the table immediately splits on it. Benny's like, gods don't hand out boons for free, there's always a sacrifice—and Johnny just pumps the brakes hard.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Why's Johnny against it? Isn't he blessed by one of the Outer Gods?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Watcher With One Thousand Eyes, yeah. Brought Johnny back from the dead to serve as his eyes across the continent.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So why wouldn't he want to call home?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because the last time they reached out to a god it went sideways, and Johnny is legitimately terrified that if they knock on the door, the god who answers is going to turn out to be a Thessian.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—he thinks one of the Outer Gods might be a Thessian? Even his own patron?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He said it outright. We don't know if the Watcher is a Thessian.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And remember—well, you weren't on the show way back in May when we talked about this, Nell—ever since Johnny got close to the Voidsong, it's been jamming his connection to the Watcher. He tries to hear his patron and gets the Voidsong instead.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh... oh, wait. If the Voidsong jams the Watcher's signal, and Johnny doesn't know whether the Watcher is a Thessian, then reaching out for a crusade blessing isn't just risky because of a price—it's risky because they don't even know whose side their own gods are on.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Although Cassian pushes back pretty hard on that.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Cassian's got the most pragmatic take of the whole night, honestly. He's like, look, even if they are Thessians, it doesn't change our calculus—they're the ones holding up our sphere, they're the ones who raised us from the mud, and the Judge of Ages was practically cheering when we killed Esoterica.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, who's the Judge of Ages?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Patron of the Scale—Argyle's order. Frames himself as the impartial intermediary between the other Outer Gods.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Cassian's point is, our churches sent us after the Voidsong, the Judge backed us killing an Ashen Pact god, so clearly they want us doing this. Why not ask for a sign that keeps us from having to murder half the strider?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I mean... I see both sides, honestly. From a game perspective, asking the GM for a divine boon right before a massive political takeover is either the smartest shortcut in the campaign or the biggest monkey's paw trap you've ever walked into.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Benny brought up the strider getting thrown millions of miles starward again.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, nobody wants a repeat of that. Though I kind of want them to do it next week just to see who answers.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "If anyone does.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, what if they make this big heartfelt group plea to the six Outer Gods and all that comes back through the line is the Voidsong?",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, don't say that. Now I'm going to be thinking about that all week.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Still leaves the eye on the pyramid, too.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, god, yeah—they just drove away from that thing after stealing one of its guardians and getting blasted in the fender.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Benny still had enough of its dust in his lungs to see ships coming from beyond the Ashen Pact.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Doesn't feel like a thing that forgets who woke it up.",
+          "startMs": 1818536
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Nope. Not even a little bit.",
+          "startMs": 1818536
+        }
+      ]
     }
   ]
 }
