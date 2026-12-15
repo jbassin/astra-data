@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-15",
+  "show": "through-a-song-darkly",
+  "summary": {
+    "title": "The Pyramid's Golden Guardians and Benny's Broken Mind",
+    "synopsis": "The party continues a brutal combat at the pyramid against the Ashen Pact's mummified guardians. A new golden-armored creature emerges from the dead Vizier's chest, joining Anubek, Nefket, the Gilded Kopesh, a Canopic War Sentinel, and a Scarab Artillerist. Through a storm of reactions, mythic points, and critical hits, the party triumphs—only for Benny to succumb to a psychic affliction on the drive home, revealing cosmic-scale threats beyond the Ashen Pact. The party then plans to seize the Strider and seek divine blessing for a crusade.",
+    "key_beats": [
+      "A new golden-armored creature emerges from the dead Vizier's chest, larger and angrier than the others, kicking off phase two of the pyramid combat",
+      "The party chains devastating reactions across enemy turns: Cassian's Glimpse of Redemption nullifies hits, Disarming Block strips weapons, and reactive strikes punish movement",
+      "Marcellus Recall Knowledge's the Scarab Artillerist (learns its lowest save is Fortitude, resistant to electricity and fire), then Life Taps Nefket for drained 3 and heals Johnny for 54 HP",
+      "Johnny uses Roaring Applause to fascinate and slow the Canopic War Sentinel, forcing it to clap helplessly each turn while the party dismantles the other enemies",
+      "Benny crits the Gilded Kopesh with Death Drinking for 41+ damage; later finishes it with a mythic-powered 53-damage crit after a Slamdown",
+      "Anubek dissolves into yellow-and-black powder and is pulled into the pyramid—retreating rather than dying",
+      "Marcellus kills Nefket with a Necrotic Bomb thrall explosion and uses Inevitable Return to raise it as a thrall, but discovers a massive cosmic force has already laid claim to Nefket's spirit—wrenching it free anyway",
+      "Johnny goes unconscious to the War Sentinel's attacks and is thrown into a Wall of Fire; the party saves him with assisted recovery (removing the scarab) and Battle Medicine from Cassian",
+      "The remaining enemies dissolve into powder and are pulled into the pyramid; the party retreats to their car to Treat Wounds and regroup",
+      "On the drive back, Benny succumbs to 'Ruby Madness'—a psychic affliction from the area; Argyle performs an 8-hour Break Curse ritual (aided by Johnny) and Benny wakes with visions of threats beyond the Ashen Pact: another ship from Sedecium and something else approaching",
+      "Cassian casts Read Omens about their plan to seize the Strider; the omen reveals Grayson has been replaced by a clone—one of the missing clones from downstairs—meaning the walking Grayson is a simulacrum",
+      "The party debates and decides to seek divine intercession from the Accord for a blessing on their crusade, planning to kill Grayson and the head of MoCuP before taking the Strider to the Voidsong"
+    ],
+    "characters_present": [
+      "Benny",
+      "Cassian",
+      "Marcellus",
+      "Johnny",
+      "The Vizier (dead)",
+      "Anubek",
+      "Nefket",
+      "The Gilded Kopesh",
+      "Canopic War Sentinel",
+      "Scarab Artillerist",
+      "Argyle (NPC)",
+      "Anzu (mentioned)",
+      "Grayson (mentioned/revealed as clone)"
+    ],
+    "locations": [
+      "The Pyramid (exterior, combat site)",
+      "The party's car/vehicle",
+      "Argyle's location (for Break Curse ritual)",
+      "The Strider (mentioned)"
+    ],
+    "factions": [
+      "The Ashen Pact",
+      "The Sinister Six",
+      "The Accord",
+      "MoCuP (mentioned)",
+      "The Iridescent Church (mentioned)"
+    ],
+    "items": [
+      "Death Drinking (Benny's weapon ability)",
+      "Grievous Rune (from Anzu)",
+      "Cassian's shield (repaired mid-rest)",
+      "Healer's Toolkit",
+      "Sovereign Steel (material for Needle Darts)",
+      "Scarab drone barrage (enemy ability)",
+      "Wall of Fire (enemy spell effect)",
+      "Read Omens (divination spell)",
+      "Break Curse (ritual)"
+    ],
+    "cliffhanger": "The party resolves to seek divine intercession from the Accord to bless their crusade—seizing the Strider, eliminating Grayson (now revealed as a clone) and the head of MoCuP, and marching on the Voidsong—while cosmic threats beyond the Ashen Pact loom on the horizon."
+  }
+}
