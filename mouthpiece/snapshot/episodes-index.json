@@ -61370,6 +61370,2659 @@
           "startMs": 2724266
         }
       ]
+    },
+    {
+      "id": "000.through-a-song-darkly.2026-12-15-special-roundtable",
+      "kind": "special",
+      "arcNo": 0,
+      "arcSlug": "through-a-song-darkly",
+      "arcTitle": "Through a Song, Darkly",
+      "episodeNo": 0,
+      "isMain": true,
+      "date": "2026-12-15-special-roundtable",
+      "dateSortKey": 20261215,
+      "title": "Six Gods in the Basement",
+      "episodeTitle": "Six Gods in the Basement",
+      "hosts": {
+        "A": {
+          "name": "Bram",
+          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in loose, rolling sentences that pile clause on clause, makes big sweeping claims he then has to walk back, and reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve). Leads with how a scene felt and drives the story forward, sometimes overshooting or losing his thread mid-sentence"
+        },
+        "B": {
+          "name": "Maeve",
+          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. The crispest talker of the three — speaks in short, plain sentences and fragments, hands over the exact word, name, or date Bram fumbles for in passing, and gets right back into the story with him. Not a fact-checker or lecturer; the friend who remembers. Just as invested in the characters as he is: wonders aloud why someone did what they did, floats her own theory about what a faction is up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the party's heroics, never at him. Grounds events in how the world works, and isn't infallible — she can misread a motive or get a detail wrong on occasion"
+        },
+        "C": {
+          "name": "Nell",
+          "persona": "bright, eager, quick on the uptake; the new friend who has played a lot of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, place, or name comes up cold she asks plainly without guessing, and checks her grasp of an answer by testing its consequence or implication rather than reciting it back. Never misremembers and never bluffs; her texture is eagerness — wants every side-thread pulled at once, delights in details the regulars take for granted, and now and then has to be told they'll get there. Talks fast and leans forward with questions, sometimes stacking two or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
+        }
+      },
+      "synopsis": "A special episode: the theory roundtable is back. The hosts answer for their last predictions, dig into the Astra's deepest mysteries with everything that has happened since, and lock in three new predictions each.",
+      "durationMs": 0,
+      "audioBytes": 0,
+      "hasAudio": false,
+      "hasTranscript": false,
+      "audioVersion": "",
+      "chapters": [],
+      "wikiLinks": [],
+      "transcript": [
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—no, I'm not dodging it, I'm just saying that if you put a three-headed golden chandelier in an engine room, a reasonable person expects him to break out of the engine room.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You put sixty-five percent on him breaking the anchor and leaving the room.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And he did survive Argyle's first shot! I get half credit for that.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "You do not get half credit for a boss surviving round one, Bram. That's just how bosses work.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Fine, fine, put it on my tab. No session to recap this week, so we're back in the theory chairs, and I am starting off two-for-nothing in the hole from our last roundtable.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, right, your Accord bet too.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, yeah, I said the Accord would march up to the Providence first, recognize the Machine God, and demand the keys back. Instead the party drove south to the First Bastion themselves, nobody's even introduced the Sever to the Machine God yet, and she immediately went, cool, let's do a crusade.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "To be fair, she did accuse them of stealing the War Machine first.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "See? Spiritually I was right there.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Spiritually you lost both of the ones that actually came due.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, yours got bruised too, don't sit there looking smug.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Shaken, I'll own shaken. I said killing Esoterica would stop the six-second heartbeat without unfolding the six Hesperid wrecks, which it did.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That Wick read was honestly so clean. All six ship fragments just stayed frozen in the air like a broken kaleidoscope.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right, I just thought escaping would force them to pick or rewrite a timeline. Instead they climbed through a ceiling door, walked back to the castaways' shard, and took the train home.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Sometimes a ceiling door is just a ceiling door.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Meanwhile, I am sitting here losing my mind because they literally went down to Lifeline's hospital, tapped five barrels of glowing blue liquid, and still did not ask the cheapest question.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god, they still haven't showed it to Vestira or Oliver Day.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Not a drop! They bottled five whole barrels of mystery blue fluid, drove them past three Sedecium scientists whose ship runs on glowing blue godblood, and handed them to skeletons instead.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "We are definitely getting to those five barrels, because Argyle's omen at the end of the pyramid session just turned that prank into a house fire.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, before we even get to Grayson, we have to start where the last roundtable left off, right? Because the second Esoterica shattered into those six dragon arms, everything we thought we knew about Færrin's gods got flipped upside down.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The white void with Insuperlex.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. And the bomb Johnny tried to sweep under the rug when they briefed the Scale.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, that scene back on the strider was incredible. Johnny standing there giving Bishop and Lance the neat, scrubbed version of the Hesperid trip, and the GM just casually pointing out, hey, we're skipping that the Judge is a Thessian, huh, while Argyle is quietly melting through the floorboards.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, let's lay out the actual breadcrumbs on that one, because I remember walking away from that episode going, hold on, is it confirmed, or is it just heavily implied?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's two pieces locked together. First, in the white void, Insuperlex tells them there are none of the Ashen Pact's kind that have passed the wall, not in their current form.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not in their current form. Every hair on my neck stood up when Josh said that.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right, and the party came out of that conversation convinced the Judge of Ages himself is a Thessian. And then back at the Hesperid, Anzu mentions to Oliver Day that Færrin's six Outer Gods weren't always there—they showed up through a crack in the sky.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Oliver's whole face just drops, metaphorically. Because in Sedecium's playbook, Higher Kinds are always native to their world.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Always. Born with the crystal sphere from the first singularity, like Harmony, Ruin, and Preservation back on Ushas.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, so Sedecium assumed the Ashen Pact showed up at Færrin to eat the Outer Gods' native planetary power and ascend. If the six Outer Gods are immigrants who crawled through a sky-crack at year zero, that whole theory falls apart.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Plus Josh teased the table right after! Like, come on, what are the odds the Judge is the only Thessian in a pantheon of six?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's the question. If the Judge is a Thessian, are all six Outer Gods Thessians?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—let's test the big snag right away, though. Earlier, when Argyle cast auguries about going after Esoterica and the Ashen Pact, the Judge was practically cheering him on. Like, yes, kill these things, wipe them out.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, why would a Thessian want his own cousins dead?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because Thessians aren't a happy family. Look at what we know about the generations. First-generation Thessians like Hunger or Harrow are basically enslaved to their concepts—pure apex predators. Fourth-generation ones, like Gremory and Astaroth and Paimon, are the weakest, and closest to human sanity.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So if you've got six fourth-generation Thessians—or altered ones—who figured out how to squeeze past Færrin's wall, maybe they didn't want to strip the planet to gravel like the others do.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "They set up a farm instead of a slaughterhouse.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Exactly. Sustainable worship. You show up to a mundane world, hand out magic and raiments, let mortal churches grow for centuries, and sip off the top instead of draining the sphere dry.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then six loud, hungry cousins show up on your front lawn trying to crack the firmament and burn the whole farm down. Of course the Judge is handing Argyle a god-killing revolver and saying, get off my lawn.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, I buy that as the clean read, because it fits Insuperlex's phrasing. Not in their current form means they changed themselves—bound themselves, maybe took mortal-friendly shapes—to get past the wall.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "There's another version of that, though, and honestly I like it even more. What if Færrin isn't a farm to them? What if it's a bunker?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "A bunker from what?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "From Harrow. Or from their own seniors. Or from Sedecium and the Fifth Sundom. Think about it—Færrin has a double firmament, a mundane shell nobody paid attention to until the crack at year zero.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh! Wait, if six rogue Thessians deserted the rest of their kind and hid inside a double-walled shell, then the Ashen Pact prying at the firmament isn't just competition—it's blowing their cover.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because the second that wall breaks, Sedecium's main fleet and everything worse in the Astra can see six fat Thessians curled up inside.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. That explains why the Judge is so urgent about killing the Pact, and why the churches have been so obsessive about policing who crosses the firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, what cuts against the bunker theory? Because Oliver Day's point still hangs there—if the Outer Gods aren't native Higher Kinds, then what are the Ashen Pact actually here to eat?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, unless the Outer Gods moved into a house that already had something huge locked in the basement.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which we'll hit in two seconds when we talk about the inner firmament. Before we jump there, though, could it be that only the Judge is a Thessian, and the other five aren't?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I thought about that. The six Outer Gods feel wildly different, don't they? You've got the Judge, the Iridescent Host, the Watcher With a Thousand Eyes, the Eternal Pulse, the Heir of the Plague, and the Compelled.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I mean, Thessians narrow around a single concept when they ascend, though. Esoterica was all weird secrets and folded space, War is war, Herald is bugs and a song. You could totally map Law, Light, Sight, Undeath, Plague, and Compulsion onto six Thessian concepts.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You could. Though if they're a coalition of unrelated refugees—one Thessian, five other weird cosmic drifters who all piled through the same crack chasing whatever's inside Færrin—that would explain why the Watcher just quietly vanished at Helmyster while the Judge stays hands-on.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I don't know, from a GM perspective, if Josh joked about how ridiculous it'd be for the Judge to be the lone Thessian out of six, that feels less like a fake-out and more like him nudging the table to connect the dots.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, I'm all in on all six being Thessians. Actually—wait, can I throw one completely unhinged long shot on the table before we move on?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Always.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "What if Insuperlex saying they didn't pass the wall in their current form means they literally had to fuse with mortals to get inside—like, the six heroes of the Eddic Crusade?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, didn't the six Outer Gods arrive at year zero, way before the Eddic Crusade?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, the Crusade was centuries later, and the six heroes were empowered by all six Outer Gods.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, right, okay, timeline breaks that a little—unless the heroes merged with them later, or replaced them, or—no, you're right, I'm reaching. I'm retreating back to the six-Thessian bunker.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Smart retreat. Though wait—pause for one second on what the Judge being a Thessian does to Argyle.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god. Argyle.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "My poor boy! He's a celestial servant of the Judge, bound into the body of a demon-spawn who is literally the Judge's grandson.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Sigzil Haight—the Shackle, one of the four devil princes—is a fiendish child of the Judge.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a minute. Last roundtable we talked about those four devil princes—Sigzil Haight, the Harlequin, the Hooded, and the Fourth—suddenly waking up from long subservience because of the Eye.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, and my totally untouched forty-percent bet that Argyle's missing demon half is Sigzil Haight's kid!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Forget the paternity test for a second, think about the motive. Why did four devil princes suddenly decide to rebel against their patrons and cut deals with War?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Because the Eye showed them the truth.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. If you find out your divine father isn't a native god of law at all—he's a disguised alien predator squatting in a stolen sphere—you don't stay subservient.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Dame Quay is back in Hallia quietly digging into records of the Scale's founder and his strider! If she pulls that thread and finds out the Judge is a Thessian, the entire Scale is going to split down the middle.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, and remember what the Sever taught them about locating a god's body? You pair a piece of the god with a piece of a follower.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh no.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Argyle's missing half is literally the Judge's blood grandson. He's walking around voidward carrying a piece of the Judge in his veins.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I hadn't even put those two together. If the Ashen Pact or the devil princes grab Argyle's other half, they don't just have a hostage—they have a compass aimed straight at the Judge.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's awful. I love it. I'm terrified for Argyle, and he doesn't even have his devil half around to talk him through it.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Okay, so if we're mostly agreeing the six Outer Gods are Thessians—either farming Færrin or hiding inside it—that leaves Oliver Day's big hanging question. What is actually inside Færrin that's strong enough to pull the Ashen Pact here?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which brings us straight to the Sever dropping the single biggest map-flip of the entire campaign.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "When she sat there at the First Bastion and went, oh, you're conflating two firmaments—I actually paused the recording and stared at my ceiling.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Voidward doesn't lead out into space. Voidward leads deeper into Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let's make sure we've got the geometry straight, because it changes everything. There's an outer firmament enclosing the Far Realms—where the strider and the Accord are right now—and then there's a second, inner firmament deeper inside Færrin itself.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Like a Russian nesting doll! You think you're sailing off the edge of the world toward the Void Side Wall, and really you're spiraling inward toward the core.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which completely wipes out the old objection to my Vocalist prediction from last time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, here we go, Maeve's victory lap.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not a victory lap yet—just gained support. Last time I said the Vocalist is the real Aurelia using the central Echo Fragment as her instrument, and the yellow city people see in the Voidsong is Old Thessia's memory coming off that fragment.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And right before they even met the Sever, Argyle got that omen in the Machine God's refurbished Pilgrim's Way.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right! The gilded gothic hallway with the fresco of the six Eddic Crusade heroes fighting, and his eye got pulled straight to Aurelia at the very top, mouth wide open, shouting down to her party.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Open-mouthed, calling out to her people. You don't put that glint on Aurelia mid-shout by accident right before the Sever tells you the Voidsong comes from inside Færrin's inner sphere.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, that's a huge point for Aurelia. I won't pretend it isn't. Still, let me play devil's advocate with Johnny's guess from the Hesperid episode, because I can't shake it either.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The native Higher Kind read.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah! Think about how cleanly that solves Oliver Day's problem. Færrin was completely mundane before the crack at year zero. Why? Because its true native Higher Kind was either asleep or walled off behind the inner firmament when the six Outer Gods showed up and usurped the surface.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So the Vocalist isn't Aurelia at all—it's Færrin's original planetary god, locked in the basement for millennia, singing to anyone who'll listen so somebody finally breaks its cage open.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And that's what the Ashen Pact smells from across the Astra! You can't ascend off foreign Thessians, Oliver said that doesn't make sense. You ascend off a real Higher Kind.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Wait, here's the piece that snags on the native Higher Kind theory, though. Anzu specifically noted after the Esoterica fight that the Vocalist creates a harmony just like the Thessians do.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "True. Herald's song and the Voidsong operate on the exact same harmonic wavelength—that's literally how Anzu overwrote Herald's song in Egan's mindscape.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which brings back—everybody brace yourselves—the yellow sandwich!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh god, the warm coat is back out of the closet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hear me out! Don't laugh at the yellow sandwich, because the inner firmament actually makes it stronger. What if Færrin's inner sphere isn't a random native god—what if it holds a piece of Formless, or the third Echo Fragment, or a hidden shard of Old Thessia itself?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—Old Thessia was Formless's homeworld, right? The one that got wiped when Formless sacrificed itself to make the Thessians?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. When Formless vanished in an instant, reality rebounded in three waves—the three Echo Fragments. One was on Althane, claimed by T3C. One is held by Torment. And the third sits near the center of the Astra.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the Hesperid's sensor map lit up almost entirely in the center of the Astra! Plus people hearing the Voidsong see a strange-angled yellow city. If Færrin's inner firmament is basically a vault holding the third Echo Fragment—or Formless's last piece—then of course the song sounds like a Thessian harmony, and of course every Thessian and Sedecium ship in the cosmos is piling toward Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, then why did Argyle's omen single out Aurelia shouting at the top of the fresco?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because she's the one holding it. That's why my theory doesn't actually fight Bram's yellow sandwich—it just puts Aurelia in the driver's seat.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, if Aurelia is inside the sandwich, I'll share the coat.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Think about what an Echo Fragment does when you claim it. It gives you godlike power and total anonymity, erasing your history up to three degrees removed.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh! Wait, if Aurelia claimed an Echo Fragment—or merged with whatever's behind the inner firmament—at the end of the Eddic Crusade, that would explain why nobody in Calaria remembers what really happened to her!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Exactly. And here's my wilder version of it, just floating it out there: what if Aurelia and Færrin's inner-sphere power are now the same being? Like, she went down there at the end of the Crusade, inherited the mantle or fused with it, and that terrified the six Outer Gods' churches so badly they immediately condemned six-color raiments and kicked the Accord out.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, why would the churches panic over six-color raiments specifically?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because Aurelia's Accord wore patchwork raiments of all six Outer Gods together! If the six Outer Gods are Thessians trying to keep their monopoly, a mortal hero who unites all six and then touches Færrin's true core is an existential nightmare.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, let's check the consequence of that. If Aurelia is down there—whether holding an Echo Fragment or fused with Færrin's Higher Kind—does that mean she's the good guy? Or has seven hundred years of singing a cognitohazard into people's brains turned her into something you really don't want to let out?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Egan didn't exactly look thrilled to have the Voidsong stamped over his brain. And it made people wander off into the wastes!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I don't think a desperate distress call from behind a firmament comes through gently. Even if it's Aurelia, a god-sized shout through a cosmic wall is going to fry mortal wiring.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Where do we each land on the Vocalist right now, then? Because I'm genuinely torn between Aurelia-with-the-Fragment and pure native Higher Kind.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I'm sticking hard with Aurelia wielding the third Echo Fragment behind the inner firmament. The Pilgrim's Way omen sealed it for me.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I'm riding with Maeve's merged version—Aurelia fused with whatever's down there, whether it's Formless's vault or the Higher Kind, because I still want the yellow city to be real Old Thessia memory.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I'm going to hold the line on Færrin's trapped native Higher Kind, with Aurelia as its champion or jailer down there—like, maybe she's not the Vocalist, maybe she went down there to hold the line and she's shouting a warning, not an invitation.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ooh, Aurelia shouting \"stay back\" instead of \"come here.\" I hate how plausible that is.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That actually segues right into the Accord themselves, because someone has been sending the Sever dreams.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah! Let's talk about the First Bastion, because that episode had about twelve different bombs tucked inside one conversation with a catfolk commander in a blue mask.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Lay out the timeline first. The Accord are the exiled Eddic Crusade army—nearly three thousand warriors living in this colorful walled settlement in the gray waste.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Stranded out there for, uh, four hundred years—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Seven hundred.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Seven hundred years, right. And the Sever tells them she's suspicious because a month ago—right around when the Providence got flung out here—she got a prophetic vision of a new crusade led by an old War Machine.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And the kicker: the only other time any of her people ever got a vision was seven hundred years ago, and it led them through a one-way threshold that stranded them in the Far Realms.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Two visions in seven centuries. That's not normal church prophecy, that's a sniper shot.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And before we even guess who sent them, look at what the guards on the walls were holding when the party drove up.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Glass-tubed rifles! Identical to the Fifth Sundom spell-looms from Campaign one!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, pause for the new girl—I saw the Fifth Sundom name-dropped in the Hesperid's files alongside the Coalition of the Stars, and I know Sedecium was founded out of a crashed Sundom bomber. What actually was the Fifth Sundom?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Fifth Prosperous Empire of the Sundom. Back before it collapsed, it spanned an entire arm of the Astra, and its entire reason for existing was exterminating the Thessians.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Total war economy, galaxy-wide, obsessed with the number three. They built spell-looms—clear titanium shells spooling charged magical thread—and crazy sentient station AIs like Inevitable Sunrise—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Inevitable Everdawn.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Everdawn, right—and whole planetary weapon-forges like Althane's reincarnation cycle. Then the empire shattered into vassal states and rival blocs, and their anti-Thessian toys got scattered all over the Astra.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, so if the Accord's guards are walking around the Far Realms carrying Fifth Sundom spell-looms, that means one of two very different things. Either they've been scavenging crashed Sundom wrecks in the gray waste for seven hundred years—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which fits what the Sever told them about the Far Realms being a flytrap. Ships get pulled toward Færrin and can't leave.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "—or the Accord and the Providence themselves were built with Fifth Sundom tech before they ever left Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Look at the mosaic in the First Bastion! That's the piece that makes me lean way past salvage. The mural shows the Providence back in its glory days flanked by three towering ancient Hearts.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Machine God, a light-veined golden orb, and a glowing blue cylinder with an amorphous shape floating inside it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—three Hearts? You just said the Sundom was obsessed with the number three.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yes! Three ancient, unbound Hearts running a walking city built specifically to fight gods. And the Sever's mask has pale blue inlay that Josh literally told the table is too close to Sedecium's godblood to brush off as a coincidence.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's not jump too fast, though. What cuts against the Providence being a Sundom project? If the Sundom built the Accord seven hundred years ago, why wouldn't the Sever know what a Thessian is, or what the Sundom was? She called the strider the old War Machine, and she knew how to track a god's body using a piece of the god and a piece of a follower, sure, but she didn't recognize Sedecium.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—Sedecium is newer than the Fifth Sundom, isn't it? If the Accord got stranded seven hundred years ago, Sedecium might not have even existed yet, or was tiny.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fair point. And even if the Accord wasn't built by the Sundom directly, think about what happens if a Fifth Sundom ship crashed in the Far Realms five hundred years ago and the Accord either salvaged it or took in the stranded crew.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, how does that explain the blue cylinder Heart in the pre-exile mosaic, though? That mural depicts the Providence back during the Eddic Crusade, before they crossed the threshold!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right, that's the one detail salvage can't explain easily. The blue cylinder Heart was already on the strider seven hundred years ago. Unless the blue glow—the godblood medium—isn't exclusively Sundom tech, it's just what raw divine essence looks like across the Astra.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, let's check the other half of the Accord mystery: who sent the Sever those two visions? Because seven hundred years ago, somebody told the exiled Accord to march through a one-way door and wait in the dark. And then last month, somebody rang the alarm bell and said, wake up, your ride is here.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That has to be the Vocalist! If Aurelia is stuck behind the inner firmament, she realized the panjandrum churches were about to wipe out her loyal army after the Crusade. So she sent them a dream to stash three thousand six-color crusaders outside the firmament where the churches couldn't touch them.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "A sleeper army kept on ice for seven centuries until the Providence finally came back out.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I like that a lot—it gives the seven-hundred-year exile a real purpose instead of just being a tragic mistake. The Sever thought they stranded themselves, when really they were being kept sharp patrolling the gray waste against anything prying at the wall.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, could it be two different senders? Like, Aurelia sent the first one seven hundred years ago, and then a month ago, when the Menhir died and the strider got tossed out here, somebody else sent the second dream?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Who else has been quietly moving pieces onto the board against the Ashen Pact?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Insuperlex. Or T3C.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh! T3C! If T3C sent the Sever's dream a month ago, remember how Echo Fragment anonymity works—the Sever wouldn't even be able to remember the face or name of whoever spoke in her vision.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, did she describe who spoke in the vision? No, she just said she received a vision she thought might be a trap to expose them!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And think about the timing. \"Approximately one month ago.\" That lines up right with the Providence crossing out past the firmament—or right after the Menhir died and Insuperlex held the strider together in transit.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, think like a GM for a second. You've got three thousand trained warriors sitting in a fortress in the wasteland, and your four-person party needs to fight at least two more Ashen Pact gods and take over a walking city. If the Vocalist sent both dreams, it's cleaner emotionally—Aurelia calling her old army home. If Insuperlex sent the second one, it means Insuperlex is stacking the deck way harder than he admitted.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, why did Insuperlex even admit he kept the Providence from breaking up in transit? Because he wants them to have a worthy fight! Sending the Sever a dream to hand them an army feels a little too helpful for the Mountain.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Unless the challenge ahead is so massive that without three thousand Accord warriors, the party just dies immediately and ruins his story.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, fair. Speaking of Insuperlex, let's jump straight into him, because the Accord's one-way threshold seven hundred years ago connects directly to what Mr. Split told them in the white void.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "First of all, Bram, I owe you half an apology from the last roundtable.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, really? Mark the calendar!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Last time you said with totally relaxed confidence that the Accord's threshold through the firmament had to be Petr, the Narrative sibling of thresholds. And then immediately Insuperlex shows up and tells the party he can open a door, provide a threshold, as it were.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "“Provide a threshold, as it were!” He literally dropped Petr's name-word like a wink! I'm taking full credit for that one.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Half credit. Insuperlex is the one cutting the deal, probably calling in a favor from Petr. And he also told them something way more specific: there are four, and only four, possible routes into Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, I love a hard number like that. When a GM gives you “four, and only four,” every single one of those four is a real thing on the board. Let's count them!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, route one is easy: Petr's Narrative threshold, the one Insuperlex is dangling for two Ashen Pact kills. Probably the same door the Accord took out seven hundred years ago.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Route two: the hairline fracture beneath Teller's Run in Hallia. The one they bombed the research facility next to back in Season Four, where they saw the two-mile-tall robed figure behind the barrier.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—did bombing the facility close that crack, or just collapse the underground lab around it?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Collapsed the facility and sent a mushroom cloud over Teller's Run, yeah, but the crack itself was a fracture in reality suspended in midair. I doubt mundane explosives sealed a firmament tear.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, so Petr's door, Teller's Run... what's route three? The original sky-crack from year zero? Or whatever breach the Harlequins used to take the Providence out on the pilgrimage?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Could be the same thing, or tied to the missing Starward Atlas. The Harlequins clearly had a charted route out for War's pilgrimage before the Menhir's death threw the strider off the map.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And route four?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The inner firmament. Whatever passage leads deeper inside Færrin toward the Vocalist.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait—if voidward goes inward, does crossing the inner firmament actually take you back into Færrin, or deeper below it?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "If Færrin is nested between two firmaments, coming in from the core is still a route into Færrin. That gives us four clean doors: Petr's threshold, Teller's Run, the year-zero or Harlequin breach, and the inner firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hang on, let's check Insuperlex's own motive here, because he's being weirdly polite to the people who just shot his sibling in the face with a god-killing revolver.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right! Argyle literally deleted all of the Menhir—wiped a whole Narrative sibling off the board—and Insuperlex pulls them into a white void and goes, look, I'm mad, sure, I spent quite a bit of plot to come talk to you, and I'm honoring my dying sibling's wish, so let's be allies.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Think about what the five Narrative siblings actually are. Aut is the Writer. Menhir was the Heroes. Insuperlex is the Mountain—the obstacle. Petr is the Threshold. Renge is the Fickle Mistress.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "They're story structure! They don't work like regular gods; they run on narrative economy.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Exactly. Without Menhir—without heroes climbing impossible mountains—what is Insuperlex? Just a rock sitting in the dark with nobody to test. And what do Thessians do?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "They drain worlds and reverse entropy. They end everything.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No worlds, no stories, no Narrative. Insuperlex hates the Ashen Pact because Thessians break the whole book. If the party kills two more Pact gods, they're doing the work Menhir would have wanted, and they're keeping the Mountain relevant.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, I buy that he genuinely wants the Ashen Pact dead. What I don't buy is that a Narrative sibling opens a free door with zero strings attached.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, one hundred percent! Remember Aut? Every time Aut gave them a favor, it was some innocent little thing like, draw three dots in the dirt when you get there, and it ruins somebody's decade.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right! So if Insuperlex calls Petr and opens a threshold back into Færrin for the party, what's the catch? Does the door stay propped open behind them?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Look at the Accord's history. Seven hundred years ago, they took a one-way threshold and got trapped in the wastes. What if opening Petr's door for the Providence lets the Accord march back into Calaria—or worse, lets one of those inbound fleets follow them straight through the seal?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, a monkey's-paw exit! You get home, congratulations, and you dragged a Sedecium dreadnought or an Ashen Pact god through the cat flap behind you.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Plus, we still haven't heard a peep from Aut since the Menhir died.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah, Maeve, your prediction from last time—that Aut is going to lean on Sir Arctos back in Hallia with a harmless little favor—is completely untouched so far because we haven't cut back to Hallia once.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Still holding steady on that one. Because remember back on the strider, right before the Pharos, the twins warned them that a particularly rude sibling of their patron had visited the night before and spoken to someone else.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Who did Aut talk to? That's still hanging out there!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Could be a rival leader on the strider—Silven Grayson, Giannos Hasikos, maybe the Master of Ceremonies—so Aut can cast a brand-new set of protagonists now that Iconoclasm went off-script.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Or Aut and Insuperlex split right down the middle after Menhir's death. Insuperlex plays nice in the Far Realms to get the Ashen Pact killed, and the second the party steps through Insuperlex's door back into Hallia, Aut's trap snaps shut.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "With Hallia already overflowing with black-market guns—remember Red's phone call?—Detective Brooks vanished in a puddle of blood and three claw marks, Minister Vane stuck in council chaos, and poor Sir Arctos sitting there selling Polar Shiv soda with Aut's hidden mark on his chest.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, Hallia is not going to be the city they left.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, before we leave Insuperlex, we have to talk about the weirdest tiny moment from the Scale briefing. Johnny describes Insuperlex as “Mr. Split”—half visible, bifurcated—and Lance Vesper visibly flinches and tries to hide it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Lance Vesper! The kid Argyle just broke that nighthag curse off of!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Son of Macharius Vesper, the Puritan Custode inside the Scale. And Lance is a Voidsong listener too.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, why on earth does a Scale operative recognize the Mountain of the Narrative on sight from a two-word description?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, Aut already keeps high-placed contacts inside Belvedere. What if the Scale—or Macharius Vesper's Puritan wing—has its own backroom deal with Insuperlex?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Or Lance met him during whatever landed him under that curse in the first place. Think about what Insuperlex represents—impossible trials, testing heroes. If the Puritans in the Scale have been dealing with Insuperlex, or if Lance's father struck a bargain with Mr. Split...",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, if Lance knows who Insuperlex is, does he also know about the other siblings? Because if the Scale realizes the party didn't just survive out here, they actually killed one of the Narrative—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—yeah, Bishop is going to have a stroke. Argyle needs to corner Lance in a hallway and just ask him straight up where he met the half-invisible guy.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Preferably before they try to stage a coup on the strider. Which—let's go there right now, because everything back on the Providence is about to detonate.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh man. The five false barrels and the doubled Grayson. Let's put all the pieces on the table for this one, because it's a mess of their own making and I adore them for it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, let's trace the sequence. They come back from the Hesperid with real phlogiston. They don't want to hand real fuel over to Grayson, Manus Sudrenus, and Walter Stoke's bloc at the Giacomo's summit.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So they go down to Lifeline's hospital—the purged fane the Machine God took over—and siphon off, uh, seven barrels of glowing blue vat liquid—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Five. Two for the Iridescent Church, three for Grayson's side.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Five barrels, right, disguised as phlogiston! They drop them off at Giacomo's. Nice folks in Iridescent Church robes haul off two barrels, and two giant skeletons with muscles grown onto them haul off three barrels for Grayson's bloc.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Without ever testing what the liquid is, while Radiant Arms is simultaneously trying to distill “god blood moonshine” on the strider, and while Anzu checks on Galzu in the exact same room and notices her raiment looks slightly bigger.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then at the very end of the pyramid session, they decide to seize the Providence for the Accord's crusade, Argyle casts Read Omens on the week ahead, and sees Benjamin Grayson doubled—one figure standing in for another.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the table immediately jumped straight to the empty vats downstairs in Lifeline's hospital.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—back up for me on Benjamin Grayson, because I joined this season and I only know him as the shady CEO of Amber Call on the strider. What did they find in his basement in Season One?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Nell, you missed peak Season One horror. They followed the murdered Anti-Zorbon Taskforce down into the Quiet Below, walked into this impossible underground plain of red lightning and grass with a Victorian manor called Nos Mortem—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Staffed by undead.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Staffed by undead, and hidden in Grayson's study they found the upper half of Mr. Whiskers in the middle of a blood-filled lichdom circle, plus Grayson's journals about replacing a person's motivations while keeping their whole personality intact.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, what's the Zorbon? I've heard you guys joke about it, is that a real thing?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Urban legend in Hallia—a fungal mind-controlling parasite people whispered Grayson was tied to. Nobody ever proved it was real, except somebody did butcher the Anti-Zorbon resistance in the sewers.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And on the strider, Silven Grayson holds the territory right next to the void-creature tunnels, and the monsters just walk right past him without touching him! He refuses to explain why.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, so hold on. Now we've got Argyle's omen showing Grayson doubled, and two completely opposite ways to read it, both of which are terrifying.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's lay them side by side. Read one is the table's instant guess: back in Season Five, when they cleared Lifeline's hospital, they found two empty suspension vats still full of glowing blue liquid, plus flesh-wearing skinwalkers running around.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So one of the missing sleepers from those two empty vats walked upstairs, killed or hid the real Grayson, put on his face, and has been running Amber Call's truce this whole time!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And if that's true, the party just hand-delivered three full barrels of Lifeline's own vat fluid directly to an escaped Herald sleeper!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god. They literally mailed the monster its own charging station.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Now look at read two, though—which honestly fits Benjamin Grayson's Season One journals even tighter. What if nobody replaced Grayson? What if Grayson made the copy himself?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, using his Pulse necromancy?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. He's a high-level Pulse necromancer working on lichdom and motivation replacement, and he's been parked next to void tunnels for months. Why on earth would a paranoid Calarian senator and necromancer walk around in the open on a devil-run death-strider in his real body?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He wouldn't! He'd send a disposable flesh-puppet or homunculus to the cookouts and summits while the real, half-lich Grayson sits hidden in a vault somewhere pulling the strings.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—check the phrasing of Argyle's omen again. One figure standing in for another. That works for both an enemy impostor and a self-made decoy!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It does. What makes me lean slightly toward read two—or a hybrid of both—is Silven Grayson's truce with the void creatures. If a random Herald sleeper just stole Grayson's face recently, why has Silven been chummy with the void tunnels since the strider stalled?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Unless Amber Call made a deal with the sleepers downstairs! Or—wait, can I toss the Zorbon back in? What if Grayson really was messing with a fungal mind-parasite back in Season One, and it finally grew a duplicate vessel of him?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That would be the funniest possible horror payoff for a Season One running gag, I'll give you that.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, don't let the second empty vat slip away! There were two empty vats in Lifeline's hospital, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Two empty vats, still full of blue fluid.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, player-brain kicking in: if a GM puts two empty tanks in a creepy hospital, you don't just use one of them. If one missing sleeper is Grayson—or working with Grayson—who is the second one?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Look at who sat at the Giacomo's neutrality table with Silven Grayson! Walter Stoke, Manus Sudrenus, and—uh, the radio guy from MoCuP, Giannos... Vesper?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Giannos Hasikos. Lance is Vesper.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Giannos Hasikos, thank you. Wait—Maeve, didn't you bring up Giannos when we were looking at the First Bastion mosaic?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, I am so glad you remembered that. Look at Giannos Hasikos on the Providence. He's the head of the Ministry of Cultural Progress—spun off from the Iridescent Church, owns the radio monopoly across Calaria, Tormeré, and part of Brithwyn.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Radio monopoly in a campaign about a deadly cosmic song is already a giant red flag.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It gets worse. Giannos wears a big iridescent raiment, keeps his ancestry blurred behind a glamour, and emits this quiet mental compulsion that makes people reluctant to bother him unless they consciously push past it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And he's secretly building his own independent network of Hearts! Turned down an invite to join another network because he, uh, \"prefers the competition.\"",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Now put that right next to the First Bastion's mosaic of Herald's insectoid forces. Josh specifically told them you have to consciously focus your eyes on the tapestry to tell the things are bug-like—your gaze just slides right off them.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second! That's the exact same effect! You have to consciously push past it to notice what you're looking at!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No way. Giannos Hasikos is a Herald sleeper from the second empty vat!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Either he's compromised by Herald—maybe the second sleeper from Lifeline—or MoCuP is running its own play to hijack the Voidsong over national radio once they reach the inner firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, why not both? Think about what happens if a Herald-compromised faction head owns the radio spectrum across three nations. You don't even need radar dishes anymore—remember Season one, Embercall's illegal radar dishes spreading resonance across Hallia?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh! Pyrelight and the Ashen Pact spent all of Season one and two setting up radar dishes on diners to broadcast a destructive resonance! MoCuP already owns every legal radio tower in the country!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And remember back on the strider when Verdant Holdings got wiped out, and Benny was sure it was sabotage? Somebody inside the nineteen orgs has been quietly knocking pieces off the board the whole trip.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And nobody ever checks on Giannos because his aura literally makes you go, eh, I'll bother him later.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Even the party forgot to poke at him until they literally decided to whack the head of MoCuP as part of their crusade plan!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which brings us right back to those five barrels of Lifeline's blue fluid. Because whether Grayson is a vat-clone, a lich-puppet, or working with Giannos, the Iridescent Church now holds two barrels of it and Grayson's bloc holds three.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, what actually is Lifeline's blue fluid? Because now we have three separate glowing blue things that all look way too similar to be an accident.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Count them out. One—Sedecium's icy-blue synthetic godblood, which they buy at interstellar fuel depots, plus the crew backup barrels on the Hesperid. Two—Lifeline's glowing blue suspension fluid, which held Herald's sleepers for seven centuries and currently holds Galzu. Three—the Sever's pale-blue mask inlay and the third original Heart in the First Bastion mosaic—a blue cylinder with an amorphous shape floating inside.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, let's check the snag on that, because Sedecium's real godblood freezes the air around it and strips insulation off wires. Lifeline's fluid wasn't freezing people solid—it was a warm-enough stasis bath.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, which means Lifeline's liquid isn't pure refined rocket-fuel godblood—it's either a diluted organic cousin of it, or it's the raw biological medium that the Providence's third blue-cylinder Heart used to produce!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, I really like that. Think of the third original Heart as the strider's life-support and memory core—Lifeline itself, maybe, or its ancestor—producing a divine-essence suspension fluid that stores consciousness and conducts power.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Sedecium's \"synthetic\" godblood—wait, Oliver Day said they don't brew it themselves, they stop at interstellar fuel depots and fill up. Who's running those depots?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Well, we know Sedecium's fleet just siphoned a third of a dead planet-sized Thessian into a beam of light. Call it \"synthetic\" on the label all you want, I'm pretty sure real godblood is refined divine ichor—Thessian or Higher Kind essence—and somebody out there is harvesting dead gods to sell fuel.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, so bring that right back down to the strider. What happens in the next two sessions when the Iridescent Church pours two barrels of organic memory-storing godblood into an engine or a Heart, thinking it's phlogiston?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Boom?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Worse than boom. If it carries residual Herald or Sleeper imprint—and remember, the party siphoned it from Lifeline's vats—it could contaminate whatever Heart they feed it to.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And what happens when Grayson's necromancers pop the lid on their three barrels? They're Pulse necromancers working on clones and lichdom! They're not going to go, aw shucks, fake fuel. They're going to go, holy smokes, Iconoclasm just handed us three barrels of pure divine stasis fluid!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh no. They thought they were scamming Grayson, and they actually just supercharged his clone factory.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Plus, Radiant Arms is distilling godblood moonshine down the street. The Giacomo's truce is going to be ash by the time the party drives back from the First Bastion.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—and now look at the person still floating inside that exact same Lifeline tank network. Galzu.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ah, Anzu's sister. Every time they leave the strider, my stomach drops thinking about her in that tank.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Last roundtable I re-locked my bet at eighty-five percent that Lifeline's fluid works like save data, and if they don't pull Galzu out of Lifeline's circuit before the strider moves, the centipedes will just write themselves back over her mind.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Save data with an opinion! Still my best line of the season.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And on the trip down to tap those five barrels, Anzu looked at Galzu through the glass and noticed her raiment looked slightly bigger. Not obvious, just a little bit bigger.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "She's unconscious in a purged vat, and her raiment is growing! That is a flashing red warning light!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, how? The Machine God purged the tainted fluid and killed the remaining Herald kin when it took over Lifeline's fane.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Sure, but Galzu is still sitting inside Lifeline's hardware—tanks that marinated in Herald's sleepers for seven hundred years. Either the Machine God's purge missed something in the pipes, or Herald's song is broadcasting straight through the stasis medium and cultivating her raiment while she sleeps.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—let me play out the awful twist here, because the Sever just dropped a piece of lore that aims straight at Galzu like a dagger.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Don't say it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The Sever told them that if you have enough people with Herald's song, you can steer the Providence straight toward Herald's body. And to locate a god's body, you pair a piece of the god with a piece of a follower.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, that is cruel.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "They need to kill two more Ashen Pact gods to earn Insuperlex's door home! Esoterica is down, five are left, and Galzu is sitting in their basement with a growing Herald raiment.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The Sever or the Machine God is going to ask Anzu to use his own sister as a compass to hunt Herald.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Anzu has to choose—do we pull her out now and try to cure her before the centipedes finish overwriting her, or do we keep her tapped into Herald's signal long enough to find Herald's body?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's such a brutal table choice. Wait—is there any hopeful read on her raiment growing? What if it's not Herald's raiment growing at all?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, hang on—remember the twelve-sided green stone from Season four?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The one stolen from Belvedere right when Galzu disappeared with the Singers of the Herald's Star. Atum told Benny they detected it had a harmonic resonance similar to the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, so if Galzu absorbed something from that twelve-sided green stone before Herald got its hooks into her, could the Voidsong—or her original patron—be fighting back inside the tank?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's possible. It'd be a great twist if Anzu dives back into that endless pit of centipedes expecting to lose her and finds a little pocket of green resonance holding the bugs back.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "What even was that twelve-sided green stone, though? We never found out! Could it be a Sundom tuning key? Or a socket piece for the strider's bridge or the inner firmament?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Atum was willing to send Benny after it, and Atum doesn't chase trinkets. Speaking of Atum—Nell, your Atum bet from last time is still untouched too, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah, Benny hasn't dreamed of Atum or gotten a fax from Belvedere since they left Færrin. Still sitting on my seventy-percent call that Atum's going to demand the Machine God's unbound construction secrets and Benny saying no will be the first forecast Atum ever misses.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Especially now that the Machine God is remembering its glory days! Back in the refurbished Pilgrim's Way, it literally told them it wasn't the only one piloting the strider back then.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It absorbed Tally, took over Lifeline's fane, and it's waking back up into a full Eddic-era unbound Heart. And Atum's wiki-level core obsession is escaping the modern restrictions that bind Calarian Hearts.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, and didn't we hear Atum has other crafted children who went rogue and take whatever forms they choose? Because my player radar is screaming that one of Benny's rogue siblings is either hiding on the strider or waiting for them back in Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait—could Giannos Hasikos be a rogue child of Atum? Indistinct ancestry, building his own network of Hearts...",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Ooh, that's a fun alternate read on Giannos. I still think the eye-sliding glamour screams Herald louder, though.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Same, Herald tapestry is too exact a match. Alright, let's get in the SUV and drive northwest from the First Bastion, because we have been circling around the single weirdest landmark in the entire campaign.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The Inverted Pyramid! Oh, that whole two-session stretch was just pure dread from the second they left the walls.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's set the scene cleanly so we don't mix up what actually happened. Northwest of the First Bastion, out in the gray waste, sits a split black-and-gold pyramid that fell from the sky about—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—two thousand years ago—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Two hundred. Newer than the Accord.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, two hundred years ago! Wait, that's huge—it wasn't even there for the first five centuries of the Accord's exile! It just dropped out of the sky two hundred years back.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Lower half sits upright on the ground. Upper half hovers upside down five hundred feet in the air. Gold dust cycles upward, black dust cycles downward, and warm black stone veins full of pressurized fluid snake out across the dirt.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And on the drive out, before they even reached it, Benny felt something slowly pulling his focus upward out of his body. Like the whole northwestern waste is skimming consciousness off anyone who gets close.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the Accord sent an expedition into the golden lower chamber two centuries ago and everybody died to whatever lives inside.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Then our crew shows up—Benny, Johnny, Marcellus, Cassian—while Argyle and Anzu stayed back at the Bastion to brief the Sever. And they get jumped by ten-foot armored Egyptian-styled guardians—Vizier Chemtep, Nefket the Scarab Artillerist, Anubek the Gilded Kopesh, and then a four-armed Canopic War Sentinel literally rips out of Chemtep's bloodied chest.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That fight nearly ended them! Johnny went down—Nell, I thought your Raelion death-prediction was about to trigger right there on the sand!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "My heart stopped! They stabilized him right in time, so my Raelion bet lives to fight another day.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Look at what happened after they killed the guardians, though. Three massive clues in five minutes. One—every slain guardian instantly dissolved into yellow-and-black powder like sand and ash and got sucked straight back into the pyramid.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Two—when Marcellus tried to raise Nefket as a necromancer thrall, Josh told him he had to physically wrench the spirit out of the grip of a \"massive, massive force\" holding dominion over it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And three—as they're scrambling back to the car, a giant eye opens atop the pyramid and starts firing laser beams after them!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "What is in that pyramid? They went looking for a spare battery to jumpstart the Providence and accidentally knocked on the front door of a laser-shooting pharaoh god!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Okay, let's sort the four big theories on what built it and what just woke up, because they lead to wildly different places.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Start with the most grounded one. Remember the Sever's rule about the Far Realms—things drawn to Færrin get too close and realize it's much harder to leave than to arrive.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. So two hundred years ago, a vessel or tomb-ship of a foreign god—or one of the remaining Ashen Pact—fell into the waste and got trapped.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, which Ashen Pact god would have gilded khopeshes, scarab artillerists, canopic sentinels, and a giant pyramid?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Regent. Paimon.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh! Regent! A fourth-generation Thessian whose whole concept is kingship, majesty, pharaoh-style dominion!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, test that against the clues. Regent fits the golden tomb aesthetic, fits a massive force owning its servants' spirits, fits falling into the Far Realms flytrap two hundred years ago while trying to get at Færrin, and fits recycling its dead guardians back into itself to conserve power.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "What doesn't fit Regent as cleanly is the giant beam-firing eye on top. Unless that's just a generic pharaoh-pyramid eye motif—which, fair, pyramids and giant eyes go together like peanut butter and jelly.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, does Josh ever put a giant waking eye on top of a pyramid in a campaign where there is literally a mysterious cosmic power called \"the Eye\" just for decoration?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—pause and remind me exactly what we know about \"the Eye\" from Season Five, because I know it woke the devil princes, and that's about it.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Back in the Harlequin Fane's library, Curator Osyluth told them the four devil princes—Sigzil Haight, the Harlequin, the Hooded, and the Fourth—were roused from long subservience by an impersonal power called the Eye. And Osyluth specifically said, to his knowledge, the Eye is not the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, check the timeline on that! When did the devil princes wake up?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "\"Recently,\" according to Osyluth.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And the Inverted Pyramid crashed two hundred years ago. If the Eye fell into the Far Realms two centuries back, maybe it spent a hundred and eighty years slowly siphoning minds off the waste, building enough juice through those warm fluid veins to reach across the firmament and wake up Færrin's devil princes as its ground army!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh! That connects the Harlequins, Sigzil Haight, Argyle's missing half, and the pyramid into one giant knot! If the party goes back and describes that giant laser eye to Osyluth, and Osyluth just turns pale and leaves the room, we'll know instantly.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Wait—I have a third read that I actually can't stop thinking about, because it's the only one that explains Benny's Ruby Madness vision cleanly.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh! Yes! Where did Benny's vision of the inbound Sedecium ship come from?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Exactly! Why does inhaling yellow-and-black guardian dust from an Egyptian pyramid give an android a hyper-specific telemetry readout of an approaching Sedecium ship and another power of similar size?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Maybe the massive force inside the pyramid is watching the sky!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Or the pyramid isn't a tomb at all—it's a crashed Fifth Sundom or Coalition of the Stars psychic observatory, or a containment vault. Look at the physical details: warm pressurized fluid veins pumping through stone—like godblood conduits—cycling dust between an upright base and a hovering inverted crown, pulling consciousness upward like an antenna.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, so the dust that got into Benny's head wasn't random madness—it was leaked interstellar sensor data stored in the pyramid's memory dust!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Just like Lifeline's fluid stores memories, and Sedecium's backup barrels store minds. If that pyramid is an ancient observatory or dreadnought-probe that crashed two hundred years ago, its sensors are still tracking traffic coming toward Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hold on, if it's a Sundom or Coalition observatory, what was the \"massive, massive force\" Marcellus had to wrestle Nefket's soul away from?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Either a sentient station AI—like Inevitable Everdawn—or whatever it was built to contain! What if it's a Sundom prison-vault holding a trapped entity, and the guardians are the wardens?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, or the fourth, totally wild option: could the giant eye atop the pyramid have anything to do with the Watcher With a Thousand Eyes?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Johnny's Outer God!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Think about it! On the Night of the Midnight Sun—when Calaria dropped that weave-folding bomb on Raelion—Johnny's vision showed the Watcher didn't stay and watch. The Watcher just faded away right as the whole mountain bowl twisted into a single point.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The snag there is the calendar. The Inverted Pyramid fell two hundred years ago, and the Night of the Midnight Sun was way more recent—Johnny was literally alive for it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, so it can't be a chunk of the Watcher knocked loose by the Midnight Sun. Unless the Watcher—if the Outer Gods are Thessians or cosmic travelers—left an outpost outside the firmament two centuries ago, or something outside the firmament has been competing with the Watcher's sight.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, while we're glancing at Johnny and the Midnight Sun for two seconds—did the Sever's inner-firmament reveal change how you read Raelion at all, Nell?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, completely. In Johnny's vision, right after the flash of light, the entire landscape twisted and pulled inward into a single point at the center of the mountain bowl. Combined with Professor Ashmont's Wick model—where a huge weave vector shifts reality to another point in Configuration Space—the Midnight Sun didn't vaporize Raelion. It folded it!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Either into a neighboring point in Configuration Space, or pulled inward toward the inner firmament. And the bomb worked by driving a silver beacon spike straight into a Heart inside its fane.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which means if the Watcher got blinded or pushed off Raelion when it folded, and Johnny actually dies next time instead of getting stabilized—",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "—my Raelion bet cashes in, and he wakes up in a twisted bowl of ghosts who already know the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's hope Johnny stays upright a little longer, though, because back at the pyramid, where are we actually landing on what's inside that golden lower chamber?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I'm going with Regent—Paimon—or a foreign pharaoh-god trapped in the flytrap, who is also somehow tied to the Eye. Wait, can I split the difference? No, I'll commit: I think it's Regent, one of the Ashen Pact, sitting right in their backyard waiting to be kill number two for Insuperlex's deal.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I'm going with Osyluth's \"the Eye\"—a separate third-party power that crashed two hundred years ago, woke the four devil princes, and is running its own play independent of both the Voidsong and the Ashen Pact.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I'm riding Maeve's observatory-vault theory—a crashed interstellar containment ship running on memory-carrying dust and godblood veins, which is why Benny got literal radar traffic in his brain when he breathed it in.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Speaking of Benny's brain—let's zoom all the way out to the sky above Færrin, because that Ruby Madness vision is the scariest cliffhanger we've had all season.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's read back what Benny actually told them when he woke up on the drive back from the pyramid. Beyond the Ashen Pact, there's another ship coming from Sedecium. And then there's something else coming—of similar size and power.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Two colossal arrivals, already inbound, on top of five surviving Ashen Pact gods and whatever's behind the inner firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, let's tackle the \"something else\" first, because we have three monster candidates sitting right there in Astra lore. Candidate one: the Coalition of the Stars.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's the name that popped up in the Hesperid's reference files right next to the Fifth Sundom!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. When they were flipping through the Hesperid's logs, it went Fifth Empire of the Sundom, then Coalition of the Stars. If Benny saw a Sedecium capital ship and something else of \"similar size and power,\" the most literal reading is a rival interstellar polity's warship racing Sedecium to Færrin's prize.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "A Coalition dreadnought showing up in the Far Realms right behind Sedecium's relief ship. That's clean, that's terrifying, it turns the gray waste into an interstellar parking lot fight.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Now look at candidate two, though, because this is the one that makes my blood run cold. Harrow.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Harlow—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Harrow. Formerly Leitmotif.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Harrow, right, the God Eater!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, hold on—who is Harrow? You mentioned that name earlier when we talked about the Outer Gods hiding in a bunker, and I have no idea what a God Eater is.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Harrow is a first-generation Thessian—one of the original ten, strongest and most completely consumed by its concept. And its concept is hunting and devouring other Thessians.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Everywhere it feeds, it trails this massive yellow swarm of twin-jawed mouths! And recently in Astra history, Harrow killed Tithe—an entire planet-sized Thessian worshiped by advanced civilizations behind ship-deflecting barriers—and settled in to eat the body.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And while Harrow was busy eating Tithe, Sedecium's fleet snuck in, planted a beacon on the surface, siphoned off a third of the dead god in a giant beam of light, and bolted before Harrow could turn around.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second! Sedecium stole a third of a dead Thessian right off the God Eater's dinner plate?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yep! Total dine-and-dash on a cosmic apex predator!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, test the consequence of that! If Harrow is following Sedecium—or smelling five Ashen Pact outside Færrin and six disguised Outer God Thessians inside Færrin—when Harrow gets here, does it accidentally save the party by eating the Ashen Pact first, or does it just crack Færrin open like a walnut?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Both! It'd eat the Ashen Pact as appetizers and then realize the main course is hiding behind the firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Imagine the Ashen Pact—these terrifying unstoppable gods—suddenly looking up at a yellow cloud of twin-jawed mouths and just scattering in sheer panic.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, would Benny describe a first-generation planet-eating Thessian as \"similar size and power\" to a Sedecium ship?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's the exact snag. A Sedecium citadel or capital cruiser is huge, sure, but Harrow just ate a planet-sized god. Unless Harrow's own physical body is ship-sized—or unless Benny's human-ish android brain just binned both things under \"unimaginably huge.\"",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which brings up candidate three! What if the second massive thing is Zugg's new citadel?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, I forgot Zugg is off building a second citadel of his own.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, Zugg is the immortal merfolk wizard who co-founded Sedecium, right? The one I almost tried to bet Pella was last time?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Haha, yes, the merfolk wizard from Risk of Ruin! And T-three-C—or Sedecium's main citadel Elysium—also operates on a citadel-sized scale. So Benny could be seeing Sedecium's official relief ship arriving alongside Zugg's private mobile citadel, acting totally independently.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Either way, you can't talk about an inbound Sedecium ship without talking about who pointed Sedecium at Færrin in the first place.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "\"The entity\"!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, pause—Oliver Day mentioned \"the entity\" steering Sedecium toward a huge burst of power near the center of the Astra, and you guys keep saying T-three-C. Who actually is T-three-C?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "In Campaign One, Risk of Ruin, four adventurers founded Sedecium out of that crashed Fifth Sundom stealth bomber: Dorcan, Rotok, Zugg, and T-three-C, a warforged seeker.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Then in Campaign Two, Deep Eyes, on Althane, T-three-C was the Broker—the guy running the Network. And at the end of that arc, he claimed Althane's Echo Fragment.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Claiming it made him a god and wiped him out of every record and memory up to three degrees removed. Back at Sedecium headquarters, there are three statues of the founders standing in a row where four used to be, and nobody notices the empty gap.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—if he's completely erased from their history and nobody can observe him, how does Sedecium's intelligence network even know an \"entity\" is steering them?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "By the shape of the holes! Leads keep landing on their desks, weapons show up where they need them, patrol routes happen to cross crises. You can't see the hand, only the pattern of nudges, so they just call it \"the entity.\"",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that is so cool. And Oliver Day said \"the entity\" pointed Sedecium toward a massive burst of power close to the center of the Astra—which matches that sensor map on the Hesperid lighting up almost entirely in the center!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right! And remember the Hesperid's primary mission directive wasn't just sightseeing—it was to contain Gremory!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And we know why Gremory was public enemy number one for Sedecium. Back on the Inevitable Everdawn—that ancient Fifth Sundom orbital AI—Sedecium found an occult torture ritual written in silver ink all over its core, and recognized Gremory's handiwork.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a minute! Put those two pieces together! Sedecium was panicked because fourth-generation Thessians suddenly found a new way to ascend after the Higher Kinds stopped naming them. And Gremory was caught torturing a Fifth Sundom orbital AI to extract what it knew!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He tortured the ascension trick—or the coordinates to Færrin's inner firmament—right out of Inevitable Everdawn's core!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Exactly. That bridges the entire Sundom history straight into Through a Song, Darkly. Gremory raids a Sundom AI, learns about whatever sits inside Færrin—probably the third Echo Fragment or Formless's vault near the center of the Astra—and brings five fourth-generation buddies with him to crack the shell.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And T-three-C—who already holds one Echo Fragment from Althane—detects the burst of power, realizes what happens if fourth-generation Thessians get their hands on another Echo Fragment, and starts quietly steering Sedecium ships straight here to stop them!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Everything fits together like clockwork! Wait—which also means T-three-C might literally have nudged the Sever's dream a month ago too, or nudged the inbound relief ship!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Now let's look at the two nightmare complications waiting on the strider right now, because Oliver Day is actively building a communications array to call Sedecium HQ.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no. Complication one: time dilation.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Esoterica's six-fold Hesperid wreck scrambled time across seventy-two years of shards. When they found the crew backup barrel, Oliver casually shrugged and said, for all he knows, a cloned copy of himself might already be walking around back at Sedecium depending on how long they've been gone.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait—what if the inbound Sedecium ship Benny saw is carrying freshly decanted clones of Oliver Day, Vestira Koi, Pella, and Lieutenant Slade?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Imagine Oliver finishes wiring up the radio on the strider, sends out a hail to the approaching Sedecium cruiser, and his own voice answers back on the speakers!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "\"Hey, Oliver?\" \"Yeah, Oliver?\" \"Who's flying the ship?\" That would be pure gold.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And terrifying, because if Sedecium declared the Hesperid lost to Gremory, the relief ship isn't coming to hand out blankets and hot cocoa. It's a containment kill-team.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which leads straight into complication two—and honestly, this might be the biggest ticking bomb in the whole campaign. What happens when Oliver Day calls Sedecium HQ and reports that Færrin doesn't just have five Ashen Pact outside the wall... it has six more Thessians hiding inside as the Outer Gods?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Sedecium does not negotiate with Thessians. They just siphoned a third of Tithe's corpse for fuel and sent a suicide ship to ram Gremory.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "If Sedecium's military command hears that Færrin is a double-walled bunker housing six rogue Thessians who are farming mortal faith, they aren't going to help Iconoclasm liberate Calaria.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "They're going to quarantine the whole sphere—or drop a beacon and harvest the place!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Suddenly Johnny hiding the Judge's secret from the Scale looks small compared to what happens if Oliver Day figures it out before he hits transmit.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—Oliver already figured out the Outer Gods aren't native Higher Kinds! He's halfway there! All it takes is one loose word from Argyle or Anzu, or one scan of Argyle's raiment once the comms array goes live, and Sedecium flips from reluctant ally to terrifying third front.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the party is sitting there planning a crusade to seize the strider, whack Grayson's clone, take down MoCuP, and march into the inner firmament—while Sedecium and maybe Harrow or the Coalition of the Stars are barreling down the highway toward them!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's a six-way pileup in slow motion.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, before we go to the lightning round, let's check our own boards on the inbound forces. Who do we each think the \"something else\" of similar size and power actually is?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I'm leaning Coalition of the Stars—or a Fifth Sundom successor fleet. Benny's phrasing, similar size and power, reads like a rival capital ship to me, and Josh deliberately planted Coalition of the Stars in the Hesperid files two sessions before Benny's vision.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I'm with Maeve on the GM craft there. You don't flip past Fifth Sundom and Coalition of the Stars in a logbook unless one of them is about to walk onstage. Though I really, really want it to be Harrow just for the sheer chaos.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You know me, I can't resist the big cosmic swing. I'm betting it's Harrow—trailing Sedecium straight from the Tithe heist—and that it's going to force the party into the worst temporary alliance of their lives.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Worse than teaming up with Silven Grayson?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, tied with Silven Grayson.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Alright, we've pulled apart pretty much the whole board—from the Judge and the inner firmament to Grayson's clone, Galzu's tank, the laser pyramid, and inbound fleets. Should we lock in our lightning round?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yes! Rules check: three new predictions each—or a re-lock only if we have a brand-new reason—one sentence each, plus how sure we are, so future-us can get roasted properly next time.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Ladies first, Nell? You've been keeping us honest all night.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Gladly, and no, I am not sneaking in a fourth bet that Pella is Zugg this time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Coward.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Prediction one: The doubled Grayson from Argyle's omen is Grayson's own necromantic puppet rather than a hostile impostor, while Giannos Hasikos of MoCuP is the real Herald-compromised infiltrator from Lifeline's empty vats—seventy percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, splitting the two empty vats cleanly across Grayson and Giannos. I like that.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Prediction two: The Sever or the Machine God will propose using Galzu's growing Herald raiment as the \"piece of a follower\" compass to track down Herald's body, forcing Anzu to choose between risking his sister and earning one of Insuperlex's kills—seventy-five percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's so mean and so dead-on.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And prediction three: When Oliver Day finally gets his comms array working and hails the inbound Sedecium ship, a freshly decanted clone of one of his own crew—probably Oliver himself—will answer the call—sixty percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, I want that scene so badly. Okay, my turn. Prediction one: All six of Færrin's Outer Gods will turn out to be altered Thessians who sealed themselves inside Færrin as a bunker, and the moment Sedecium realizes it, Sedecium's command will treat Færrin as a target to quarantine or harvest rather than rescue—seventy-five percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Bleak! Classic Maeve.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Prediction two: The giant beam-firing eye atop the Inverted Pyramid is the physical seat of Osyluth's \"the Eye\" that roused the four devil princes, and Osyluth will immediately recognize it the second the party describes it back on the strider—sixty-five percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "If Osyluth drops his clipboard over that, you win the whole episode.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And prediction three: The five false barrels of Lifeline's fluid will blow up the Giacomo's truce before the party even finishes organizing the crusade, because the Iridescent Church's barrels will contaminate whatever they touch while Grayson's necromancers realize they were just handed pure divine stasis medium—eighty percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Eighty percent! Maeve's practically putting her house on those barrels. Alright, my turn—watch me climb out of my zero-for-two hole. Prediction one: The Sever's crusade visions both seven hundred years ago and a month ago came from Aurelia behind the inner firmament, who merged with Færrin's core power and deliberately stashed the Accord in the Far Realms as her sleeper army—seventy percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Clean, emotional, and only one coat this time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, growth! Prediction two: Lance Vesper's flinch at \"Mr. Split\" means the Puritan wing of the Scale has an existing secret bargain with Insuperlex—or another Narrative sibling—that is going to collide head-on with the party's cover-up of Menhir's death—sixty percent.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that's a juicy one. I forgot how bad it'll be if Lance connects the dots on Menhir.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And prediction three, my trademark big swing: the equal-sized power coming in behind Sedecium's relief ship in Benny's vision is Harrow the God Eater, trailing Sedecium from the Tithe heist straight to Færrin's buffet of eleven Thessians—fifty percent, because I still refuse to learn caution.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fifty percent is practically conservative for you.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I'm maturing! Wait, did we even leave ourselves room to talk about Illmari Vaino and the burned-faced Master of Ceremonies?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no, we didn't touch the gyroscope tower blind spot at all!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Save it for the next one—once they actually seize the strider and kick open the roof apparatus, we'll have fresh breadcrumbs on Illmari anyway.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Deal. Until then, somebody please tell Anzu to check on his sister, and tell Benny to stop inhaling pyramid dust.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And hand Oliver Day one single teaspoon of the blue fluid, I am begging you.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not a chance they remember.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Zero chance. They're gonna march straight into a six-way cosmic war with five missing barrels and a half-broken radio, and honestly, I wouldn't have them any other way.",
+          "startMs": null
+        }
+      ]
     }
   ]
 }
