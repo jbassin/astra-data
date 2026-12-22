@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-22",
+  "show": "through-a-song-darkly",
+  "summary": {
+    "title": "The Bell of Calling and the Siege of the Strider",
+    "synopsis": "The party performs a divine ritual in the First Bastion to beseech the Six for a crusade boon, and is transported to a mysterious dream-village where they must repair a chapel bell by gathering its missing pieces from the village's six residents. Upon ringing the bell and completing the harmony, they receive a divine boon and a directional pull toward the Six's enemies. They rush back to the Strider to find it under siege by a massive undead horde controlled by Amber Call and the Pale Lantern, with Machine God having renovated the interior and the northern half lost.",
+    "key_beats": [
+      "The party, rested in the First Bastion with Benny's consciousness restored, decides to perform a ritual beseeching the Six for a boon to launch their crusade. Argyle leads the ritual using incense from the Machine God's temple, with Johnny (performance), Marcellus (society/lore), and Benny (athletics — moving the Bastion's giant sails) as secondary participants.",
+      "The ritual succeeds with a strong total check. Marcellus addresses the gathered crowd of Accord members. Six bell tolls sound and the party is transported to a dream-like village on a grassy hilltop surrounded by dense forest, under an endless blue sky with no celestial bodies.",
+      "The party explores the village of six residents: a Well Woman (humming), a Ringer in the chapel (not humming), a Gravedigger (not humming), a Miller (humming), a Homeowner (humming), and a Shepherd (humming). The chapel bell is missing its clapper, rope, and mounting beam, and has six Vancian names engraved inside that cannot be retained in memory.",
+      "The party solves the village puzzles: trades a cast iron pan from the Homeowner for the clapper (used as the Miller's doorstop); swaps their rope for the Well Woman's rope; builds a new butterfly roof for the Homeowner to reclaim the wooden beam; and chisels the six unreadable names onto the blank gravestones for the Gravedigger.",
+      "Anzu telekinetically hauls the beam into the bell tower and the party hoists the holy gold bell into place. They ring the bell six times, completing the harmony — all six villagers now hum together. The party is pulled back to the barrow in the First Bastion with ornate new raiments and true halos, having received a divine boon (Fortifying Brew: 20 temp HP for 12 hours, +2 vs disease/poison) and a directional pull toward the Six's enemies at a different angle than the Voidsong.",
+      "The party decides to use their 12-hour buff window to rush back to the Strider and deal with Grayson. They cast Wanderer's Guide and drive four hours back, finding the Strider's exterior streamlined and renovated by Machine God, with a massive new structure visible on top.",
+      "Machine God welcomes them back, reports he has fully assimilated the Undercroft and can make any modifications and even walk the Strider short distances. He connects Marcellus and Cassian to his network as 'children of the Six' returning home.",
+      "The party discovers the northern half of the Strider has been overrun by Amber Call and the Pale Lantern Society, who merged eight or nine segments into a massive undead wasteland with zombies, ghasts, ghouls, and draugr. The Protectorate is under siege; Hildebrandt's territory was lost.",
+      "The party reunites with allies — Egan, Anouk, Anaïs, and new Scale members Bishop, Lance Vesper, and another Cassian. Bishop expresses serious reservations about bringing 2,000–3,000 Accord soldiers who claim ownership of the Strider, but tentatively accepts after Marcellus's diplomatic explanation of the Accord's ancestral mission to protect Færrin.",
+      "The session ends as the party plans to split into teams to assault Grayson and deal with the undead horde, with the Strider under active siege on its northern front."
+    ],
+    "characters_present": [
+      "Argyle",
+      "Cassian",
+      "Marcellus",
+      "Benny",
+      "Johnny",
+      "Anzu",
+      "Egan",
+      "Anouk",
+      "Anaïs",
+      "Bishop",
+      "Lance Vesper",
+      "Caspian Drake",
+      "The Sever",
+      "Machine God",
+      "Well Woman (village NPC)",
+      "The Ringer (village NPC)",
+      "The Gravedigger (village NPC)",
+      "The Miller (village NPC)",
+      "The Homeowner (village NPC)",
+      "The Shepherd (village NPC)",
+      "Yao (Protectorate, comm contact)"
+    ],
+    "locations": [
+      "First Bastion (central barrow)",
+      "Dream Village (chapel, graveyard, mill, home, well, pastures)",
+      "The Strider (Undercroft, Fane, northern sections)"
+    ],
+    "factions": [
+      "The Accord",
+      "The Scale",
+      "The Protectorate",
+      "Amber Call",
+      "Pale Lantern Society",
+      "Iridescent Church",
+      "Moe Cup",
+      "Machine God",
+      "The Six (Sinister/Ashen Pack)",
+      "Hildebrandt"
+    ],
+    "items": [
+      "Bell of Calling (holy gold bell with six Vancian names)",
+      "Bell clapper (holy gold)",
+      "Well rope",
+      "Wooden bell tower beam",
+      "Marcellus's brooch (from Homeowner)",
+      "Fortifying Brew (divine boon: 20 temp HP, +2 vs disease/poison, 12 hours)",
+      "Divine raiments and halos",
+      "Directional divine pull toward the Six"
+    ],
+    "cliffhanger": "The Strider is under siege by a massive undead horde from Amber Call and the Pale Lantern Society across its northern half, while the party — buffed with divine boons and with 2,000–3,000 Accord reinforcements incoming — plans to split into teams to assassinate Grayson and retake the Strider, with Bishop and the Strider's allies tentatively on board but deeply wary of the Accord's claim of ownership."
+  }
+}
