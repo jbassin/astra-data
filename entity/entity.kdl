@@ -653,6 +653,9 @@ entity "Divex" kind="person" being="mike" {
 entity "Divine Amphora" kind="phenomenon" page="Phenomena/Althane/Divine Amphora" {
     source "akasha"
 }
+entity "Divine Chorus" kind="phenomenon" page="Phenomena/Harmony/Divine Chorus" {
+    source "akasha"
+}
 entity "Divine Energy" kind="phenomenon" page="Phenomena/Althane/Divine Energy" {
     alias "divine energy"
     source "akasha"

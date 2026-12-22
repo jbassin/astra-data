@@ -1730,6 +1730,20 @@
       "target": "Judge of Ages"
     },
     {
+      "alias": "Farrow Cross",
+      "heading": null,
+      "resolved": "People/Farrow Cross",
+      "source": "Divinity/Divine Raiment",
+      "target": "People/Farrow Cross"
+    },
+    {
+      "alias": "Argyle",
+      "heading": null,
+      "resolved": "People/Argyle",
+      "source": "Divinity/Divine Raiment",
+      "target": "People/Argyle"
+    },
+    {
       "alias": "Ragged Roost",
       "heading": null,
       "resolved": "Geography/Færrin/Calaria/Ragged Roost",
@@ -12615,6 +12629,13 @@
       "target": "Eternal Pulse"
     },
     {
+      "alias": "Providence",
+      "heading": null,
+      "resolved": "Org/The Harlequins/Providence/index",
+      "source": "Org/Pale Lantern Society/index",
+      "target": "Org/The Harlequins/Providence"
+    },
+    {
       "alias": "Prime Meridian",
       "heading": null,
       "resolved": "Org/Prime Meridian/index",
@@ -14498,20 +14519,6 @@
       "target": "Phenomena/Firmament"
     },
     {
-      "alias": "Verdant Holdings",
-      "heading": null,
-      "resolved": "Org/Verdant Holdings/index",
-      "source": "Org/The Harlequins/Providence/Machine God",
-      "target": "Org/Verdant Holdings/index"
-    },
-    {
-      "alias": "Ætherion Limited",
-      "heading": null,
-      "resolved": "Org/Ætherion Limited/index",
-      "source": "Org/The Harlequins/Providence/Machine God",
-      "target": "Org/Ætherion Limited/index"
-    },
-    {
       "alias": "Lifeline",
       "heading": null,
       "resolved": "Org/The Harlequins/Providence/Lifeline",
@@ -14526,6 +14533,27 @@
       "target": "Org/The Harlequins/Providence/Tally"
     },
     {
+      "alias": "Verdant Holdings",
+      "heading": null,
+      "resolved": "Org/Verdant Holdings/index",
+      "source": "Org/The Harlequins/Providence/Machine God",
+      "target": "Org/Verdant Holdings/index"
+    },
+    {
+      "alias": "Ætherion Limited",
+      "heading": null,
+      "resolved": "Org/Ætherion Limited/index",
+      "source": "Org/The Harlequins/Providence/Machine God",
+      "target": "Org/Ætherion Limited/index"
+    },
+    {
+      "alias": "Infinite Horizon",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/index",
+      "source": "Org/The Harlequins/Providence/Machine God",
+      "target": "Geography/Færrin/Infinite Horizon/index"
+    },
+    {
       "alias": "Iridescent Church",
       "heading": null,
       "resolved": "Org/Iridescent Church/index",
@@ -14533,11 +14561,32 @@
       "target": "Org/Iridescent Church/index"
     },
     {
+      "alias": "Ministry of Cultural Progress",
+      "heading": null,
+      "resolved": "Org/Ministry of Cultural Progress/index",
+      "source": "Org/The Harlequins/Providence/Machine God",
+      "target": "Org/Ministry of Cultural Progress/index"
+    },
+    {
       "alias": "Johnny",
       "heading": null,
       "resolved": "People/Johnny",
       "source": "Org/The Harlequins/Providence/Machine God",
       "target": "People/Johnny"
+    },
+    {
+      "alias": "Marcellus",
+      "heading": null,
+      "resolved": "People/Marcellus",
+      "source": "Org/The Harlequins/Providence/Machine God",
+      "target": "People/Marcellus"
+    },
+    {
+      "alias": "Cassian",
+      "heading": null,
+      "resolved": "People/Cassian",
+      "source": "Org/The Harlequins/Providence/Machine God",
+      "target": "People/Cassian"
     },
     {
       "alias": "Providence",
@@ -14832,6 +14881,34 @@
       "resolved": "People/Oliver Day",
       "source": "Org/The Harlequins/Providence/index",
       "target": "People/Oliver Day"
+    },
+    {
+      "alias": "Protectorate",
+      "heading": null,
+      "resolved": "Org/Protectorate/index",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Org/Protectorate/index"
+    },
+    {
+      "alias": "Pale Lantern",
+      "heading": null,
+      "resolved": "Org/Pale Lantern Society/index",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Org/Pale Lantern Society/index"
+    },
+    {
+      "alias": "Amber Call",
+      "heading": null,
+      "resolved": "Org/Amber Call/index",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Org/Amber Call/index"
+    },
+    {
+      "alias": "Grayson",
+      "heading": null,
+      "resolved": "Org/Amber Call/People/Silven Grayson",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Org/Amber Call/People/Silven Grayson"
     },
     {
       "alias": "Providence",
@@ -18411,6 +18488,13 @@
       "target": "Aut"
     },
     {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "People/Anzu",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
       "alias": "Iconoclasm",
       "heading": null,
       "resolved": "Org/Iconoclasm/index",
@@ -18528,6 +18612,13 @@
       "resolved": "People/Egan Arithmites",
       "source": "People/Argyle",
       "target": "People/Egan Arithmites"
+    },
+    {
+      "alias": "Divine Chorus",
+      "heading": null,
+      "resolved": "Phenomena/Harmony/Divine Chorus",
+      "source": "People/Argyle",
+      "target": "Phenomena/Harmony/Divine Chorus"
     },
     {
       "alias": "Actinium Convox",
@@ -18705,6 +18796,13 @@
       "target": "Org/Sedecium"
     },
     {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "People/Benny",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
       "alias": "Omnivox",
       "heading": null,
       "resolved": "Org/Omnivox/index",
@@ -18836,6 +18934,20 @@
       "resolved": "People/Marcellus",
       "source": "People/Cassian",
       "target": "People/Marcellus"
+    },
+    {
+      "alias": "Providence",
+      "heading": null,
+      "resolved": "Org/The Harlequins/Providence/index",
+      "source": "People/Cassian",
+      "target": "Org/The Harlequins/Providence"
+    },
+    {
+      "alias": "Divine Chorus",
+      "heading": null,
+      "resolved": "Phenomena/Harmony/Divine Chorus",
+      "source": "People/Cassian",
+      "target": "Phenomena/Harmony/Divine Chorus"
     },
     {
       "alias": "Hildebrandt Corporation",
@@ -19643,6 +19755,13 @@
       "target": "Divinity/Outer Gods/Watcher With 1,000 Eyes"
     },
     {
+      "alias": "Cunning Man",
+      "heading": null,
+      "resolved": "People/Sharp the Cunning Man",
+      "source": "People/Johnny",
+      "target": "People/Sharp the Cunning Man"
+    },
+    {
       "alias": "Roundhat Gang",
       "heading": null,
       "resolved": "Org/Roundhat Gang/index",
@@ -19678,13 +19797,6 @@
       "target": "Divinity/The Narrative/Menhir"
     },
     {
-      "alias": "Cunning Man",
-      "heading": null,
-      "resolved": "People/Sharp the Cunning Man",
-      "source": "People/Johnny",
-      "target": "People/Sharp the Cunning Man"
-    },
-    {
       "alias": "Voidsong",
       "heading": null,
       "resolved": "Phenomena/Harmony/Voidsong",
@@ -19704,6 +19816,13 @@
       "resolved": "Org/The Harlequins/Providence/index",
       "source": "People/Johnny",
       "target": "Org/The Harlequins/Providence"
+    },
+    {
+      "alias": "Divine Chorus",
+      "heading": null,
+      "resolved": "Phenomena/Harmony/Divine Chorus",
+      "source": "People/Johnny",
+      "target": "Phenomena/Harmony/Divine Chorus"
     },
     {
       "alias": "Ghost",
@@ -19949,6 +20068,20 @@
       "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid",
       "source": "People/Marcellus",
       "target": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid"
+    },
+    {
+      "alias": "Providence",
+      "heading": null,
+      "resolved": "Org/The Harlequins/Providence/index",
+      "source": "People/Marcellus",
+      "target": "Org/The Harlequins/Providence"
+    },
+    {
+      "alias": "Divine Chorus",
+      "heading": null,
+      "resolved": "Phenomena/Harmony/Divine Chorus",
+      "source": "People/Marcellus",
+      "target": "Phenomena/Harmony/Divine Chorus"
     },
     {
       "alias": "Hildebrandt Corporation",
@@ -22219,6 +22352,55 @@
       "target": "Geography/Færrin/Infinite Horizon/Far Realms/Hesperid"
     },
     {
+      "alias": "Voidsong",
+      "heading": null,
+      "resolved": "Phenomena/Harmony/Voidsong",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "Phenomena/Harmony/Voidsong"
+    },
+    {
+      "alias": "Thessians",
+      "heading": null,
+      "resolved": "Divinity/Thessians",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "Divinity/Thessians"
+    },
+    {
+      "alias": "holy gold",
+      "heading": null,
+      "resolved": "Phenomena/Holy Gold",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "Phenomena/Holy Gold"
+    },
+    {
+      "alias": "Johnny",
+      "heading": null,
+      "resolved": "People/Johnny",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "People/Johnny"
+    },
+    {
+      "alias": "Argyle",
+      "heading": null,
+      "resolved": "People/Argyle",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "People/Argyle"
+    },
+    {
+      "alias": "Marcellus",
+      "heading": null,
+      "resolved": "People/Marcellus",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "People/Marcellus"
+    },
+    {
+      "alias": "Cassian",
+      "heading": null,
+      "resolved": "People/Cassian",
+      "source": "Phenomena/Harmony/Divine Chorus",
+      "target": "People/Cassian"
+    },
+    {
       "alias": "twin suns",
       "heading": null,
       "resolved": "Geography/Færrin/Alternate Planes/Godhome",
@@ -22350,6 +22532,20 @@
       "resolved": "Geography/Færrin/Brithwyn/index",
       "source": "Phenomena/Harmony/Voidsong",
       "target": "Geography/Færrin/Brithwyn/index"
+    },
+    {
+      "alias": "Thessians",
+      "heading": null,
+      "resolved": "Divinity/Thessians",
+      "source": "Phenomena/Harmony/Voidsong",
+      "target": "Divinity/Thessians"
+    },
+    {
+      "alias": "Argyle",
+      "heading": null,
+      "resolved": "People/Argyle",
+      "source": "Phenomena/Harmony/Voidsong",
+      "target": "People/Argyle"
     },
     {
       "alias": "Færrin",
@@ -25926,14 +26122,14 @@
           "target": "Divinity/Thessians"
         }
       ],
-      "date": "2026-11-17T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-11-17T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -25985,6 +26181,16 @@
           "target": "Judge of Ages"
         },
         {
+          "alias": "Farrow Cross",
+          "heading": null,
+          "target": "People/Farrow Cross"
+        },
+        {
+          "alias": "Argyle",
+          "heading": null,
+          "target": "People/Argyle"
+        },
+        {
           "alias": "Ragged Roost",
           "heading": null,
           "target": "Geography/Færrin/Calaria/Ragged Roost"
@@ -25995,14 +26201,14 @@
           "target": "Org/The Accord"
         }
       ],
-      "date": "2026-06-05T16:40:21-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-06-05T16:40:21-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -32999,14 +33205,14 @@
           "target": "Divinity/Divine Raiment"
         }
       ],
-      "date": "2026-12-01T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-01T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -37016,7 +37222,7 @@
           "target": "Divinity/Ashen Pact/War"
         }
       ],
-      "date": "2026-11-24T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [
           "Silven"
@@ -37025,7 +37231,7 @@
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-11-24T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -37090,14 +37296,14 @@
           "target": "Org/Iridescent Church/index"
         }
       ],
-      "date": "2026-07-20T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-07-20T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -38662,7 +38868,7 @@
           "target": "Phenomena/Voidheart"
         }
       ],
-      "date": "2026-08-17T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [
           "the Ear that Hears the Truth",
@@ -38672,7 +38878,7 @@
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-08-17T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -40170,14 +40376,19 @@
           "alias": "Pulse",
           "heading": null,
           "target": "Eternal Pulse"
+        },
+        {
+          "alias": "Providence",
+          "heading": null,
+          "target": "Org/The Harlequins/Providence"
         }
       ],
-      "date": "2026-06-05T16:40:21-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [],
         "extra": {
-          "date": "2026-06-05T16:40:21-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -42383,16 +42594,6 @@
           "target": "Phenomena/Firmament"
         },
         {
-          "alias": "Verdant Holdings",
-          "heading": null,
-          "target": "Org/Verdant Holdings/index"
-        },
-        {
-          "alias": "Ætherion Limited",
-          "heading": null,
-          "target": "Org/Ætherion Limited/index"
-        },
-        {
           "alias": "Lifeline",
           "heading": null,
           "target": "Org/The Harlequins/Providence/Lifeline"
@@ -42403,24 +42604,54 @@
           "target": "Org/The Harlequins/Providence/Tally"
         },
         {
+          "alias": "Verdant Holdings",
+          "heading": null,
+          "target": "Org/Verdant Holdings/index"
+        },
+        {
+          "alias": "Ætherion Limited",
+          "heading": null,
+          "target": "Org/Ætherion Limited/index"
+        },
+        {
+          "alias": "Infinite Horizon",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/index"
+        },
+        {
           "alias": "Iridescent Church",
           "heading": null,
           "target": "Org/Iridescent Church/index"
         },
         {
+          "alias": "Ministry of Cultural Progress",
+          "heading": null,
+          "target": "Org/Ministry of Cultural Progress/index"
+        },
+        {
           "alias": "Johnny",
           "heading": null,
           "target": "People/Johnny"
+        },
+        {
+          "alias": "Marcellus",
+          "heading": null,
+          "target": "People/Marcellus"
+        },
+        {
+          "alias": "Cassian",
+          "heading": null,
+          "target": "People/Cassian"
         }
       ],
-      "date": "2026-11-24T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-11-24T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -42679,16 +42910,36 @@
           "alias": "Oliver Day",
           "heading": null,
           "target": "People/Oliver Day"
+        },
+        {
+          "alias": "Protectorate",
+          "heading": null,
+          "target": "Org/Protectorate/index"
+        },
+        {
+          "alias": "Pale Lantern",
+          "heading": null,
+          "target": "Org/Pale Lantern Society/index"
+        },
+        {
+          "alias": "Amber Call",
+          "heading": null,
+          "target": "Org/Amber Call/index"
+        },
+        {
+          "alias": "Grayson",
+          "heading": null,
+          "target": "Org/Amber Call/People/Silven Grayson"
         }
       ],
-      "date": "2026-12-01T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-01T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -43164,14 +43415,14 @@
           "target": "Bestiary/Void"
         }
       ],
-      "date": "2026-07-20T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-07-20T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -47162,16 +47413,21 @@
           "alias": null,
           "heading": null,
           "target": "Aut"
+        },
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
         }
       ],
-      "date": "2026-10-19T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-10-19T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -47267,16 +47523,21 @@
           "alias": "Egan",
           "heading": null,
           "target": "People/Egan Arithmites"
+        },
+        {
+          "alias": "Divine Chorus",
+          "heading": null,
+          "target": "Phenomena/Harmony/Divine Chorus"
         }
       ],
-      "date": "2026-10-05T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-10-05T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -47450,16 +47711,21 @@
           "alias": "Sedecium",
           "heading": null,
           "target": "Org/Sedecium"
+        },
+        {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
         }
       ],
-      "date": "2026-12-15T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-15T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -47638,16 +47904,26 @@
           "alias": "Marcellus",
           "heading": null,
           "target": "People/Marcellus"
+        },
+        {
+          "alias": "Providence",
+          "heading": null,
+          "target": "Org/The Harlequins/Providence"
+        },
+        {
+          "alias": "Divine Chorus",
+          "heading": null,
+          "target": "Phenomena/Harmony/Divine Chorus"
         }
       ],
-      "date": "2026-12-08T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-08T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -48756,6 +49032,11 @@
           "target": "Divinity/Outer Gods/Watcher With 1,000 Eyes"
         },
         {
+          "alias": "Cunning Man",
+          "heading": null,
+          "target": "People/Sharp the Cunning Man"
+        },
+        {
           "alias": "Roundhat Gang",
           "heading": null,
           "target": "Org/Roundhat Gang/index"
@@ -48781,11 +49062,6 @@
           "target": "Divinity/The Narrative/Menhir"
         },
         {
-          "alias": "Cunning Man",
-          "heading": null,
-          "target": "People/Sharp the Cunning Man"
-        },
-        {
           "alias": "Voidsong",
           "heading": null,
           "target": "Phenomena/Harmony/Voidsong"
@@ -48799,6 +49075,11 @@
           "alias": "Providence",
           "heading": null,
           "target": "Org/The Harlequins/Providence"
+        },
+        {
+          "alias": "Divine Chorus",
+          "heading": null,
+          "target": "Phenomena/Harmony/Divine Chorus"
         },
         {
           "alias": "Ghost",
@@ -48846,14 +49127,14 @@
           "target": "Geography/Færrin/Calaria/Hallia/Teller's Run/index"
         }
       ],
-      "date": "2026-10-05T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-10-05T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -49075,16 +49356,26 @@
           "alias": "inverted pyramid",
           "heading": null,
           "target": "Geography/Færrin/Infinite Horizon/Far Realms/Inverted Pyramid"
+        },
+        {
+          "alias": "Providence",
+          "heading": null,
+          "target": "Org/The Harlequins/Providence"
+        },
+        {
+          "alias": "Divine Chorus",
+          "heading": null,
+          "target": "Phenomena/Harmony/Divine Chorus"
         }
       ],
-      "date": "2026-12-08T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-08T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -49736,7 +50027,7 @@
           "target": "Geography/Færrin/Infinite Horizon/Far Realms/Walking Forest"
         }
       ],
-      "date": "2026-12-08T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [
           "Sever"
@@ -49745,7 +50036,7 @@
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-08T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -52161,6 +52452,61 @@
     {
       "crossrefs": [
         {
+          "alias": "Voidsong",
+          "heading": null,
+          "target": "Phenomena/Harmony/Voidsong"
+        },
+        {
+          "alias": "Thessians",
+          "heading": null,
+          "target": "Divinity/Thessians"
+        },
+        {
+          "alias": "holy gold",
+          "heading": null,
+          "target": "Phenomena/Holy Gold"
+        },
+        {
+          "alias": "Johnny",
+          "heading": null,
+          "target": "People/Johnny"
+        },
+        {
+          "alias": "Argyle",
+          "heading": null,
+          "target": "People/Argyle"
+        },
+        {
+          "alias": "Marcellus",
+          "heading": null,
+          "target": "People/Marcellus"
+        },
+        {
+          "alias": "Cassian",
+          "heading": null,
+          "target": "People/Cassian"
+        }
+      ],
+      "date": "2026-12-22T00:00:00-04:00",
+      "frontmatter": {
+        "aliases": [],
+        "campaigns": [
+          "through-a-song-darkly"
+        ],
+        "extra": {
+          "date": "2026-12-22T00:00:00-04:00"
+        },
+        "img": null,
+        "tags": [
+          "Choral"
+        ],
+        "title": null
+      },
+      "path": "Phenomena/Harmony/Divine Chorus"
+    },
+    {
+      "crossrefs": [
+        {
           "alias": "twin suns",
           "heading": null,
           "target": "Godhome"
@@ -52254,16 +52600,26 @@
           "alias": "Brithwyn",
           "heading": null,
           "target": "Geography/Færrin/Brithwyn/index"
+        },
+        {
+          "alias": "Thessians",
+          "heading": null,
+          "target": "Divinity/Thessians"
+        },
+        {
+          "alias": "Argyle",
+          "heading": null,
+          "target": "People/Argyle"
         }
       ],
-      "date": "2026-09-07T00:00:00-04:00",
+      "date": "2026-12-22T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-09-07T00:00:00-04:00"
+          "date": "2026-12-22T00:00:00-04:00"
         },
         "img": null,
         "tags": [
