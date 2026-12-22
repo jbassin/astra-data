@@ -64023,6 +64023,2170 @@
           "startMs": 4438224
         }
       ]
+    },
+    {
+      "id": "000.through-a-song-darkly.2026-12-22",
+      "kind": "session",
+      "arcNo": 0,
+      "arcSlug": "through-a-song-darkly",
+      "arcTitle": "Through a Song, Darkly",
+      "episodeNo": 31,
+      "isMain": true,
+      "date": "2026-12-22",
+      "dateSortKey": 20261222,
+      "title": "The Unfinished Hymn",
+      "episodeTitle": "The Unfinished Hymn",
+      "hosts": {
+        "A": {
+          "name": "Bram",
+          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in loose, rolling sentences that pile clause on clause, makes big sweeping claims he then has to walk back, and reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve). Leads with how a scene felt and drives the story forward, sometimes overshooting or losing his thread mid-sentence"
+        },
+        "B": {
+          "name": "Maeve",
+          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. The crispest talker of the three — speaks in short, plain sentences and fragments, hands over the exact word, name, or date Bram fumbles for in passing, and gets right back into the story with him. Not a fact-checker or lecturer; the friend who remembers. Just as invested in the characters as he is: wonders aloud why someone did what they did, floats her own theory about what a faction is up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the party's heroics, never at him. Grounds events in how the world works, and isn't infallible — she can misread a motive or get a detail wrong on occasion"
+        },
+        "C": {
+          "name": "Nell",
+          "persona": "bright, eager, quick on the uptake; the new friend who has played a lot of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, place, or name comes up cold she asks plainly without guessing, and checks her grasp of an answer by testing its consequence or implication rather than reciting it back. Never misremembers and never bluffs; her texture is eagerness — wants every side-thread pulled at once, delights in details the regulars take for granted, and now and then has to be told they'll get there. Talks fast and leans forward with questions, sometimes stacking two or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
+        }
+      },
+      "synopsis": "The party lays its crusade before the gods with a very public plea in the heart of the First Bastion — and the answer arrives as a summons, plucking six self-described humble pilgrims clean out of the world. They wake on a hill above a nameless village where everyone hums the same unfinished hymn, a chapel bell lies silenced and stripped for parts, and the freshest graves bear no names that stay remembered. Restoring the song becomes the holiest repair job of their careers — a rope here, a clapper there, one very fashionable replacement roof — until six tolls complete the harmony and send them home crowned in new light. But homecoming brings no rest: the Strider has grown strange new architecture, a tide of the dead is swallowing its north, and everyone keeps asking the same question — what's the plan?",
+      "durationMs": 0,
+      "audioBytes": 0,
+      "hasAudio": false,
+      "hasTranscript": false,
+      "audioVersion": "",
+      "chapters": [],
+      "wikiLinks": [
+        {
+          "name": "First Bastion",
+          "page": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+          "note": "The walled refuge of the Accord in the gray wastes of the Far Realms, ruled by the Sever, whose residents were driven out of Færrin after the Eddic Crusade under a deal that forbade return. Its cloth canopies, mask-covered people, and multi-colour raiments make the party's plea there a very public act."
+        },
+        {
+          "name": "The Accord",
+          "page": "Org/The Accord",
+          "note": "An order of champions raised during the Eddic Crusade to serve Aurelia and her five fellow heroes, sworn to all six patrons at once. Erased from Færrin's histories and exiled after the war, they still fight from the First Bastion centuries later."
+        },
+        {
+          "name": "Sever",
+          "page": "People/Sever",
+          "note": "The catfolk woman who leads the Accord at the First Bastion from a pale-blue glowing mask, an unusual prophet among a people who last dreamed some seven hundred years ago. She named the strider's crew allies against any threat to Færrin and expects over half her people to ride with a new crusade."
+        },
+        {
+          "name": "Ashen Pact",
+          "page": "Divinity/Ashen Pact/index",
+          "note": "A group of six gods — Pyre, Herald, Giant, War, Esoterica, and Regent — whose likenesses stand on six god doors beneath the Gas-n-Go. Five remain after Esoterica was killed with a holy-gold spike; outside Færrin they are known as Thessians, with War, Esoterica, and Regent being the fourth-generation Astaroth, Gremory, and Paimon."
+        },
+        {
+          "name": "War (Astaroth)",
+          "page": "Divinity/Ashen Pact/War",
+          "note": "War is two creatures melded into one, a pair of torsos locked in an endless struggle, each driving a sword through the other's heart. Sedecium knows War as Astaroth, a fourth-generation Thessian."
+        },
+        {
+          "name": "Regent (Paimon)",
+          "page": "Divinity/Ashen Pact/Regent",
+          "note": "Regent appears as a man draped in furs and gaudy jewelry with a face in perpetual shadow and a tower of crowns on his head. Sedecium knows Regent as Paimon, a fourth-generation Thessian."
+        },
+        {
+          "name": "Mephistopheles",
+          "page": "Divinity/Unknown Entities/Mephistopheles",
+          "note": "A Thessian whose name the party recognizes; Sedecium knew him as Mephistopheles. The older graves' names and the newer Thessians' habit of keeping their own names is exactly the tangle the party debates tonight."
+        },
+        {
+          "name": "Thessians",
+          "page": "Divinity/Thessians",
+          "note": "Apex predators from beyond the firmament that drain stars and planets inside crystal spheres, ascending in four generations each ten times larger than the last. They have smooth gray skin, no face, three arms and three legs set radially, and can only be surely killed by a Holy Gold needle."
+        },
+        {
+          "name": "Voidsong",
+          "page": "Phenomena/Harmony/Voidsong",
+          "note": "A song that exists only in listeners' heads, with no physical sound; it marks those who dream it and drives them to seek answers, drawing them to Hallia and Iconoclasm. Listeners can resonate with one another, and the song can be passed between people — the village hymn tonight is repeatedly compared to it."
+        },
+        {
+          "name": "Machine God",
+          "page": "Org/The Harlequins/Providence/Machine God",
+          "note": "An ancient Heart in the lower hull of the strider, the broken upper half of a mechanical man that served as the first crew's eyes and ears. Freed from a heart thief, it now controls the entire Undercroft and has consumed the fallen Hearts Lifeline and Tally, and it can fold corridors and walk the strider short distances on one plane."
+        },
+        {
+          "name": "Amber Call",
+          "page": "Org/Amber Call/index",
+          "note": "A medical rescue and insurance company that bills for every scrape; aboard the strider it has claimed much of Garrick Textiles' old territory. According to the Protectorate it has courted other factions against its chief rival, the Iridescent Church."
+        },
+        {
+          "name": "Benjamin Grayson",
+          "page": "Org/Amber Call/People/Benjamin Grayson",
+          "note": "Benjamin Grayson is the CEO of Amber Call, a Calarian council member, a follower of the Pulse, and secretly a powerful necromancer who keeps a lichdom ritual circle in Nos Mortem. A recent augury showed him doubled, with one figure standing in for another — the Grayson walking around is a copy, which is exactly the man the party now plans to kill."
+        },
+        {
+          "name": "Holy Gold",
+          "page": "Phenomena/Holy Gold",
+          "note": "A mythical starmetal that appears only by divine providence, in tiny quantities, and can strip a god of its divinity; every attempt to manufacture it has failed. Sedecium considers a Holy Gold spike the only sure way to kill a Thessian — some two in three worlds have deposits."
+        },
+        {
+          "name": "Phlogiston",
+          "page": "Phenomena/Phlogiston",
+          "note": "A volatile red sand-like fuel mined from deep underground, packed into sealed, metal-lined barrels because it won't keep in open air. A single barrel can power a locomotive — and it is the leverage the party has been using with Grayson."
+        },
+        {
+          "name": "The Compelled",
+          "page": "Divinity/Outer Gods/The Compelled",
+          "note": "The former patron deity of the Raelion Empire, now followed by few Raelish refugees, whose teachings centre on predestination and reaching one's ideal life. Egan follows the Compelled, and the village gravedigger's mark is mistaken for it tonight."
+        },
+        {
+          "name": "Judge of Ages",
+          "page": "Divinity/Outer Gods/Judge of Ages",
+          "note": "The patron of the Scale, who styles himself the impartial intermediary between the Outer Gods, with golden radiant raiment and a ring from horizon to horizon. The ringer's gold ring prompts Argyle to ask if he follows the Judge."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Poor Benny barely gets his consciousness stuffed back into his head, and the very first thing the party does is go looking for a body shop.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, their car got hit by a pyramid death laser! You can't ride into a holy crusade with a scorched fender, Nell, you just can't.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They didn't even have to pay for it. Half the First Bastion lined up just to touch the Athentine.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, it was glorious. Johnny and Cassian walk out there, turn on the charm, and suddenly every mechanic in the place is treating their beat-up wagon like a saint's kneecap.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, from a table standpoint, rolling that high on diplomacy right out of the gate is huge. Free repairs, no material cost, instant goodwill.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Helps that they're walking around with Cassian and Marcellus. The whole city already thinks they're about to lead a holy War.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, okay, that's the part I'm still piecing together—who is the Sever, and why is she running the Accord out here in the Far Realms?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She's their prophet. Catfolk woman in a pale-blue glowing mask.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the wild part is, nobody in the Accord had dreamed in something like, uh, four hundred years? Five hundred?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Seven hundred.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Seven hundred years, right, and then she starts dreaming again. So when she looks at the party and says, yeah, take my two grown sons and go save Færrin, everyone listens.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—why were they out in the gray wastes in the first place? Did they lose a War?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Won it, mostly. The Accord was raised during the Eddic Crusade to serve Aurelia and her five fellow heroes—all six patrons at once.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then after the War, the folks back home cut a deal that basically erased them from history and kicked them out past the firmament. Can't come back.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Centuries sitting in a walled tent city waiting for a fight that never came.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, so bringing her sons along doesn't just get their car buffed out—it means they're sitting on an army that's been bored for centuries.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Bored and very, very loud. Which brings us straight to the big one, because last week they ended the session terrified to even talk to the Six, and tonight Argyle just kicks the door off the hinges.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Did they skip right past the Grayson omen thing? Argyle brought up that weird vision of two Graysons, and Johnny immediately went, or we could just blow up their base.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Classic Johnny. He didn't want to untangle a clone mystery before breakfast.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And to be fair, they had bigger fish. Argyle's over here going, look, we're basically the gods' hitmen, let's just ask them for a GPS and a blessing.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which is such a bold way to poke a GM. Divine intercession in Pathfinder is notoriously loose—there's no neat spell block for it.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh made them build a ritual for it. And he asked whether they wanted to do it quietly or make a show.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Of course they made a show. You don't haul out stolen censers and incense from the Machine God's old temple to whisper in a closet.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Hundreds of masked Accord faithful packed into the central barrow, more waiting outside under the cloth canopies.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That whole skill setup was so smart, though. Everyone pitched something completely different to stack the bonus on Argyle's check.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny going, religion has always been showbiz, let me roll performance—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He wasn't wrong.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—and Marcellus digging into old pre-exile traditions and getting the whole room chanting.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "My favorite was Benny. The GM shot down him just lifting a heavy rock in the corner, so instead this nine-year-old android goes and hauls the Giant Bastion sails by himself.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just one small robot kid pulling rigging that normally takes a whole crew. That's how you earn a circumstance bonus.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "All three secondary checks nailed it, too. Set Argyle up on a silver platter.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And then Argyle rolled terrible on the main check.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ugh, my heart dropped. The whole barrow cheering, Marcellus giving this big speech about the ancestors' War, and Argyle's die just hits the floor like a brick.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, can I say something? I know Johnny talked him into burning the Mythic point to reroll it, and it worked out, so good for them—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, you wouldn't have rerolled?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I don't think I would have! Mythic points are so scarce, and this wasn't a save-or-die fight. If you get a shaky result on a divine plea, the GM still gives you a plot hook—maybe a weirder, harder one, sure, but you keep your Mythic point for when something tries to eat your soul again.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No way, Nell, you cannot whiff that roll in front of five hundred zealots. Think about the room! Argyle is doing full high mass with looted temple incense, asking the Six to bless a crusade, and if nothing happens—or worse, if the gods brush them off—the whole Accord goes home.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Would they, though? The Sever already backed them.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She backed them, yeah, but she's not going with them. They need the rank and file to believe the Six are still listening.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right! If you burn a Mythic point anywhere in a campaign, you burn it when you're calling heaven on speakerphone.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Also, Argyle got a fresh Mythic point ten minutes earlier for doing the recap. He was playing with house money.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, fair. If it's a fresh recap point, fine, spend it on the fireworks.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And what fireworks—well, except at first there weren't any. That was the part that got me. This rush of energy shoots straight up out of the six of them, sinks right back down, and then... dead quiet.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Just the barrow holding its breath.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then from way off in the distance, a bell rings. One, two, three, four, five, six.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Gut-tug, blink, and they're gone.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Six tolls, six pilgrims, plucked clean out of the world. Johnny looked like he was about to have a panic attack.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, he was having flashbacks. The second they vanished, Noah just drops that line about Johnny remembering the last time they tried to talk to a god.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What happened the last time? He kept bringing up some endless white void like it was the worst day of his life.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It was up there. Earlier in the campaign they tried reaching out to the divine, and instead of a polite chat, reality just peeled away.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Dropped them straight into this blinding, featureless white nowhere—no floor, no sky, nothing—and then basically slingshotted them clean out of Færrin into the Far Realms. That's a big part of why they're stuck out here in the first place.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god. So every time Argyle gets pious, Johnny's bracing to get launched into another dimension.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pretty much. Except this time there's grass.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, a soft little hill, wildflowers, gentle breeze. Looks like the outskirts of Hallia, except when you look around, it's just an endless wall of dense forest in every direction.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No paths into the trees. And when they look up, there's a bright blue sky with no sun.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Not even the weird Godhome sky?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nothing. No sun, no moons, no stars. Just daylight coming from everywhere at once.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's the kind of detail that puts your hair up. Everything looks cozy on paper—a tiny clearing north of the hill, five rustic little thatched buildings, animals wandering around, a one-room white stone church—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "With an empty bell tower.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—and then you realize there's no sun and nobody's singing words, they're just humming.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Four voices, right? Johnny caught that on his performance check.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Four distinct parts harmonizing. Pleasant, ethereal, except the melody won't stay in his head.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Like trying to hold water in your palms. You hear it, it feels like something's missing, and the second a note passes, it's gone.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And then Argyle gets hit with deja vu and compares it to the Voidsong. Okay—I've heard the Voidsong come up a couple times since I joined the show, mostly around Egan, but what does resonating with it do, and why does it matter that this hymn washes off?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Voidsong has no physical sound. It only exists inside the listener's head, and once it's in there, it burrows in and stays.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Drives you a little nuts, honestly—pulls you toward Hallia and Iconoclasm, makes you hunt for answers. Back when they dove into Egan's mindscape, Anzu had to jam the Voidsong into Egan's head just to push the Herald's song out.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And anyone carrying it can resonate. Send out a silent ping and feel other listeners echo back.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So if this village hymn has the exact same structure as the Voidsong, except it's audible and it slides right off your brain...",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Something's missing from it. Two voices, for a start.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Six-part harmony, only four people humming. And the bell tower's empty. Oh, I love a puzzle dungeon that doesn't look like a dungeon.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You can tell the table smelled it immediately, too. Argyle's two zealots—well, Argyle and Cassian—just march straight down the hill while Argyle's basically waving his arms going, summon your mythic power, everybody.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Just in case it turned out to be an Ashen Pact trap.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right! He even admitted out loud he thought the bell was going to stop at three pulses and drop them into a boss arena. Instead they walk into the cutest little farming village you've ever seen.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Chapel straight ahead, graveyard beside it, little handmade house to the right, a grain mill with stacked wheat to the left, and a stone well right in the middle of the road.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Johnny immediately goes into full bard mode at the well. Walks right up to the older woman pulling water and hits her with the six humble pilgrims line.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "\"We are but six humble pilgrims.\" He commits to that bit with every single villager.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Every single one! And she sets her bucket down, stops moving her mouth to hum—except the humming keeps going anyway.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Ew.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Very quiet kind of unsettling. She's friendly, wrinkled, wearing patchwork farmer's cloth and a copper bangle on one arm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which Argyle clocks right away! He's like, oh, copper, that's the—uh, the Scale, right? No, wait—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Pulse. Patinaed copper raiment.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, the Pulse, the healer folks. I always mix up the metallic colors.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's a lot of colors.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And she's completely unfazed by six heavily armed weirdos strolling out of the woods. What's the village called? The village. Only one around, no need for a name. What's her name? The well woman.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And then Johnny asks how many people live there.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "\"Well, there's only six.\" Just deadpan.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You could practically hear the table's mood pivot on that line. Funny for half a second, then cold.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Six party members, six villagers, six tolls of the bell. Are the villagers supposed to be the Six gods?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's what they start guessing right away. Avatars, or echoes, or whatever's left of them.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because look at who's humming and who isn't. The well woman's humming. Somebody hammering away inside the mill is humming. Meanwhile there's a gravedigger leaning on a shovel outside the chapel—dead silent.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So they head to the chapel first to see what's up with the empty tower.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I loved this whole scene. Smooth white stone walls, heavy door propped wide open because the weather's always mild, a few plain pews, a lectern. And right in the middle of the aisle on the floor sits a massive bell.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just plopped on the flagstones like somebody gave up halfway through moving furniture.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And down at the far end, hunched in a pew by himself, is a man in rough brown friar's robes. Shaved head, sharp green eyes, gold ring on one finger.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not humming. Just looks exhausted. Tells them service is self-directed these days, take any seat you like.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Argyle spotted that gold ring fast. He asked if the guy followed the Judge of Ages—who's the Judge, by the way? Another one of the Six?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Patron of the Scale, Argyle's own order. Calls himself the impartial go-between for the Outer Gods. Golden radiant raiment, and a ring that stretches from horizon to horizon.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Ah, okay, so seeing a plain gold ring on a monk's finger is like flashing an ID badge at Argyle.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Except the guy just looks down at his hand and shrugs. Says it's just something he wears.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which somehow makes him sound even more like the Judge than if he'd said yes! Like a retired god who doesn't even want to talk shop anymore.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He's completely checked out. When Johnny asks about the bell on the floor, he just says he's done with it—better to let sleeping dogs lie.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Says the bell was for calling parishioners, and nobody shows up anymore, or the ones who do aren't up to the task.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Benny—God bless Benny—just goes, yeah, well, maybe nobody shows up because you took the bell down and stuffed it with wool.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nine-year-old logic cutting straight through divine depression.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He wasn't wrong! The thing is stripped bare—no clapper, no rope, just crammed full of sheep's wool so it can't even accidentally chime.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, this is where my Pathfinder brain lit up, because instead of just poking it, they actually ran magical forensics. Detect Metal and Identify Magic right on the spot.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the bell turns out to be one solid, tarnished hunk of Holy Gold.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on—I know gold is valuable, obviously, but the way the table gasped, Holy Gold isn't just fancy church metal, is it?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No. It's a mythical starmetal. Only shows up by divine providence, usually in tiny flecks, and nobody's ever figured out how to forge or manufacture it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "It strips divinity right out of a god. Sedecium told them a Holy Gold needle is the only sure way to kill a Thessian—and here's a whole church bell cast out of the stuff, sitting on the floor stuffed with wool.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "No wonder Argyle stopped feeling confident about his second-level Mending spell.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Ha. Yeah. Anzu rolled huge on Identify Magic, too—turns out it's a Bell of Calling, not cursed, and the way you activate it is... you ring it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Groundbreaking magical scholarship from the psychic bird.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hey, sometimes you need the GM to confirm it's not a trapped artifact before you yank the wool out!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fair. And when Argyle pulls the wool out and tries Mending anyway, the spell fizzles—not because the metal rejects it, just because the bell isn't broken. It's pristine. Just taken apart.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Except getting his face right up inside the bell lets him spot names engraved along the inner rim.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Weird ones. He knows they're names, he can read them in the moment, and the second he says one out loud or writes it down, it vanishes clean out of his memory.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, like Vancian magic—the act of using it wipes the slot. That is so eerie. Wait, did they count how many names were in there yet, or did they jump straight to hunting parts?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Straight to parts. Identify Magic told them it needs to hang in the tower, needs a clapper, needs a rope.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Johnny's already eyeing the well woman's rope, while Benny's guessing the clapper's been melted down into someone's soup ladle or a shovel.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which is why Argyle burning a Locate slot right there was so smart. You're in a tiny five-building pocket plane—don't guess, just ping the item.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Boom, pings straight into the mill. Holy Gold clapper's sitting right over there.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Only before they go chase it down, they swing out to the graveyard next door, because the gravedigger's the other one who isn't humming.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, and Argyle pulls Marcellus aside first like, hey buddy, I know you're a necromancer and you love chatting up the dead, maybe take two steps back here.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which lasts about three seconds before Marcellus calls her a fellow mulcher of the morose.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "God, what a greeting. Imagine leaning on your shovel in the quiet of a country churchyard and a masked catfolk necromancer hits you with that.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She took it well. Said it was pretty accurate.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What did she look like? Because Argyle reacted hard to her description, didn't he?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Gaunt, older woman, heavy tunic, no jewelry at all—just her hands dyed deep red from digging in the clay.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Argyle immediately yells, she's a follower of the Compelled! Because Egan's patron is—wait, no, red clay isn't the Compelled, is it? I think Argyle got his gods crossed there.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He did. The Compelled is Egan's deity, the old Raelion Empire patron of predestination. No red clay there—Argyle mixed up the colors in his head.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And she's standing over fresh graves?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Freshly filled. Dirt packed back over them, plain blank headstones out front, and behind them this whole neat little grid of older graves—maybe a hundred of them.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And she's just idling there, completely unbothered. Says they're welcome to pay respects, she's been here a long while.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—a hundred graves in a village of six people?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. All the ones further back have names carved on them. Just single words, no family names. Only the fresh ones right in front are blank.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Argyle checks them with religion and comes up completely empty—none of the six patrons' names, nothing from church history.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And then Johnny asks the one question that cracks the whole scene open.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He walks out between the stones and asks if there's one called Gremory.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Josh doesn't even make him sweat for it. Even on a modest perception roll, because it's close to the front, there it is—Gremory, carved right into the stone.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, pause—who is Gremory? The whole table froze when that name dropped.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Esoterica. One of the Ashen Pact.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You remember the six god doors under the Gas-n-Go℠—well, you might not have heard that whole arc, Nell, that was way back, but the Ashen Pact are six awful gods: Pyre, Herald, Giant, War, Esoterica, and Regent.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Outside Faerrin, they're called Thessians. Apex predators from beyond the firmament—smooth gray skin, no faces, three arms and three legs set in a ring. They drain stars and planets inside crystal spheres.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And they grow in generations, each one ten times bigger than the last. Real nightmare stuff. Only reason there are five left in the Ashen Pact instead of six is because Esoterica—Gremory—got killed with a Holy Gold spike.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold everything. A Giant star-eating predator from beyond the firmament... has a neat little headstone in a village churchyard?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Near the front of the grid, too.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And there's a hundred of them back there! Every single one a single-word name!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, wait—if Gremory's near the front because they died recently, does that mean every stone in that cemetery is a dead Thessian? Or—no, Argyle said something right before they checked the back row, didn't he?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He guessed maybe the bell rings when they ascend. That's why their names stop sticking.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, that gave me chills. Because Johnny pulls out his little notebook and starts walking all the way to the very back of that grid to find out who was buried first.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "If this quiet little farm town is where Thessians come from—or where their old names go to die—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Then whatever they're about to read off the back row is going to tell us a whole lot about the things they're crusading against.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And it's alphabetical. The whole back row starts right at A—Agaris, Amon, Andrus, Astaroth, just rattling off one after another until Josh is practically reading a phone book of demons.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Astaroth and Paimon are both in there. And Mephistopheles.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, and the table catches it right away because Sedecium knew them by those names—Astaroth is Regent and Paimon is War, wait—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Flip them. Astaroth is War, Paimon is Regent.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, War and Regent, thank you. War's the horrible two-torsos-stabbing-each-other thing and Regent's got the tower of crowns and the face in shadow.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So they're not dead, though, right? Because the party's whole crusade is to go kill them.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's the tangle. Gremory's actually dead, and Mephistopheles died as Mephistopheles, so either these stones mark something else—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Or Benny's right, and when they ascend into Thessians, some piece of who they were dies and gets buried here.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the newer generation just stopped taking new titles and kept their old names.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that's creepy. Wait—if this is where they came from before they turned into star-eaters, then what did Argyle just do right after that? He said he wanted to resonate, and Josh gave him six pings back.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, what does resonating with it actually do? I keep hearing it compared to the village hymn, and I still don't get how it works.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Voidsong only exists in your head. No physical sound—it marks people who dream it, pulls them toward Hallia and Iconoclasm, and if two people carry it they can ping each other across distance.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Like a psychic tuning fork. Anzu stuck it in Egan's head back in that mindscape session to shove the Herald's song out, and now—",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So if the whole village pinged back in pieces, that means the village isn't singing the Voidsong, they're singing... parts of it?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fragments of whatever came before it. Argyle's guess is the Voidsong was Faerrin's original god, and this little village is the echo.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which—I mean, bold claim from the half-angel who just called the gravedigger a follower of the Compelled five minutes ago, but honestly, I kind of buy it.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Especially once they walk into the mill.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, the mill! This huge shirtless guy knee-deep in grain, covered head to toe in flour so his skin looks gray, and Argyle does it again—points right at him and goes, that's the Compelled!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He mixes up the Compelled and the Deep Fire every single time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Bless him. Anyway, the miller's humming away, wind blowing through a lifted barn door to turn the wheel, and dangling off the pulley holding that door up is a massive hunk of tarnished holy gold.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The clapper.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right there in plain sight.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And he won't give it up for free?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Needs something heavy enough to keep the door open, or he can't mill flour. No rocks on the road, no car—they got plucked straight out of the bastion with just what was on their backs.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So they knock on the house across the way, and out comes this sweet older woman with mother-of-pearl buttons on her tunic, cooking up a big pot of red paprika stew, just dying to show off the house she built herself.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—is she humming too?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Constantly. And she's rattling on about her thatch roof and the big wooden beam holding it down, keeps out the winter weather—and then she adds, well, it's always spring here, but just in case.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Johnny sweet-talks her into parting with her worst cast-iron pan, still hot from the stove.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Classic adventure-game trading chain.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, totally! And while they're sitting there eating her stew, Marcellus asks about visitors, and she gets all huffy about the last two guests who came through—some knobby old goblin man with a literal fish swimming through the air behind him.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They called her handmade brooch stupid. Hurt her feelings.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold everything—a goblin and a floating fish came to a god-village just to insult a lady's jewelry?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Apparently. Argyle tries to be polite and says he'd wear it on his armor, and she shoots him right down—says it's for fabric, and besides, she wasn't giving it away.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then they jog the cast-iron pan back over to the mill, and here's the bit that gave me goosebumps. They unhook the clapper, the door swings shut—and the miller just stops humming.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Mid-note?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right on the spot. Then they tie the pan on, the pulley hauls the door back up, and his voice just clicks back into the tune.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, no. They're not choosing to hum.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No. The work is the song.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah! If they can't do their job, their part of the harmony drops out. Which is why the gravedigger's just leaning on her shovel out front doing nothing—she's got six fresh graves and no names to carve on them.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And nobody told her who they were?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The old ones all told her their names before they passed. These six bodies were just there, so she buried them and got stuck.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Benny—god love Benny, nine-year-old android with the blunt curiosity of a kid—just asks her what Gremory was like.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That whole scene got me.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right? She gets all fond and tells them Gremory was a weird little kid who kept to himself, used to run up with a bucket of mud calling it a potion, drink it, and get sick.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Esoterica. The star-eating monster they killed with a holy-gold spike.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Used to drink mud potions.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Argyle asks about Astaroth and Paimon, and she says they were peas in a pod—always playing knights and princesses. Astaroth always wanted to be the knight, running around beating kids up, and Paimon was happy being the princess as long as she got to boss him around.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—that actually fits War and Regent way too well.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's awful, honestly. Makes it a lot harder to think of them as faceless cosmic predators when someone remembers them scraping their knees in the dirt.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Johnny tries to fish for the rest of the Ashen Pact—asks about a really big kid, and she remembers a gentle Giant whose name she can't quite recall, and then he asks if there was a kid nobody ever noticed—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And she says, well, I wouldn't remember if there was.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ha! And then the very first grave in the back, Agaris—she says he was one of those horse people. Not a centaur, just a kid who was way too into horses.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, didn't Johnny name him Vaquero?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Johnny jokes that they're hunting a Thessian named Vaquero and Josh just goes, yep, canon.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Though it's funny how quick the names slip even for her. She knows Agaris, she knows Gremory, but half the others just slide off her mind.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which they find out even harder once they swap the well woman's rope—Johnny just hands over his standard-issue fifty feet of rope, Benny hauls up the bucket, same thing happens, she stops humming while the rope's off and starts right back up once it's tied.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, did they even check if the old rope was magic?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Marcellus thought about it, Benny basically shrugged and said they weren't keeping it anyway. They headed out to the pastures to find the last villager—the shepherd.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Blue cloak, gnarled staff, something like a thousand white sheep milling around him, and Benny drops a little two-thousand-eyes joke that the shepherd actually catches.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Two thousand eyes? Is that a god reference?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Watcher. Johnny's patron—the one who brought him back from death.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh! So the shepherd's—wait, don't tell me, are all six villagers the six patrons?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Seems pretty likely. Copper bangle on the well woman for the Pulse, gold ring on the ringer for the Judge of Ages, blue cloak and a flock of eyes for the Watcher.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, I didn't even clock the mother-of-pearl buttons on the homeowner until just now—that's the Host, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Iridescent.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Everything fits! And the shepherd is way sharper than the rest of them—he's the one who actually names the goblin and the fish. Graxix and Halixbenthys.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Halixbenthys is a great name for a mean flying fish.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Apparently the fish tried to set his sheep on fire and couldn't manage it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the shepherd reads right through Johnny, says no, those two aren't the ones buried out front, and then refuses to tell them his sheep's names because they're his sheep, not theirs.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So wait—if the gravedigger doesn't know the six fresh names, and the shepherd doesn't either, where did they get them? Because the bell—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Marcellus remembered the six names engraved inside the bell.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right! The ones Argyle saw when he pulled the wool out, the ones that vanish from your head the second you try to hold onto them.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, smart. So Benny writes them down on paper—and they stay on the paper?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Stay on the paper, vanish right out of Benny's skull. He hands the sheet to the gravedigger all proud, and she squints at it and goes, blank piece of paper?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Aw, no!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's a lovely little rule. She can't read them off paper, nobody can hold them in their head, so Benny just pulls the chisel attachment out of his Swiss polytool—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not Swiss, Josh made sure to remind everyone Switzerland isn't real—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "—spends a Mythic point, and just carves all six names straight into the headstones by hand.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Burning a Mythic point on a stone-chiselling check is honestly iconic. That's the kind of table commitment I live for.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And he crushes it! Doesn't even know what his own hands are carving, just transfers the shapes from the page to the rock, and the second that sixth name goes in, the gravedigger lets out this big sigh, thanks them, starts packing the dirt flat—and starts humming.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Five out of six.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Now it's just the bell. They hook the clapper and the rope back in, Anzu flaps up into the tower alcove to check where it hangs, and—nothing. Empty groove. No wooden beam.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let me guess. The homeowner's favorite roof beam.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Took it right off the church to spruce up her house, because the ringer wasn't using it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So they march back over, and Johnny tries to pitch her on open-concept roofing.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Please tell me she didn't buy open-concept roofing.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not even a little! He's pressing her—when was the last time it rained here? And she goes, never, because I have a roof. Just totally stonewalling him!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nobody in that village answers a straight question.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So Marcellus steps up, and remember those gems he'd been holding onto from ages ago?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He pulled them out as leverage—sweetened the diplomacy check by a massive margin. Josh called it a materialism bonus.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, I love a long-term inventory payoff. So she takes the jewels for the beam?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "On one condition. They have to build her a brand-new roof first, using a pile of logs that conveniently didn't exist in her backyard five minutes ago.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And this turns into the weirdest home-renovation montage in Pathfinder history. Benny's got the handsaw and the muscle, Marcellus handles the framing, and Johnny handles the—the aesthetics, so of course he builds her a modernist, avant-garde butterfly roof.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "A butterfly roof? The kind that dips down in the middle?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "In the middle of a thatched-roof peasant village! Completely ridiculous—if it ever snowed there the whole thing would collapse—and she loves it. Thinks it's high art.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Benny just stands in the road afterward having a quiet little crisis about building a roof for a metaphorical god in a dream village.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Honestly, fair. Then Anzu uses telekinetic haul to fly the old beam up into the alcove—hollow bird bones couldn't lift it the normal way—sets the pulley, and Benny and Cassian haul the whole solid holy-gold bell up into the tower.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—if they ring it, what's the cost? Because in Pathfinder, finishing a divine puzzle like this usually hits you with a choice.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It does. They ring it six times, and the ringer in the pew finally starts humming. All six voices lock in together, and the harmony turns whole—strong enough to stay in your head.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Except Josh tells them flat out: there's only room for one song in there. If you take this new Divine Chorus, it pushes out whatever else you're carrying.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh! The Voidsong!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. So the party splits.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Marcellus, Cassian, Argyle, and Johnny all let the new harmony in. Benny and Anzu hang onto the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—tactically, that's actually really smart. Now the party has two compasses instead of losing their original lead.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I'm glad Anzu kept it, especially. He's the one who's been pulling at the Voidsong thread longest.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And as the village starts to dissolve around them, the shepherd gives Johnny this little nod and mouths, see you soon—which is deeply unsettling coming from the god who resurrected you—and the ringer, the guy with the gold ring, tells Argyle thank you.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Just thank you. Like he'd been waiting a very long time for someone to care enough to fix it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And boom—they blink, and they're right back in the barrow at the First Bastion.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "How long were they gone?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Barely a moment. The Sever says they just vanished and popped right back.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Except now when Benny resonates, only Anzu pings back, and when Johnny resonates, only the other four answer. And the four with the Divine Chorus feel this constant pull—same general vibe as the Voidsong, just angled slightly off.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—what about the boon? Did they actually get something visible, or just a new GPS heading?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Look up. Their raiments changed—got sharper, more ornate, curling up until they form actual true halos over their heads.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Actual halos! The whole packed barrow goes dead silent for a second, and then the Accord just erupts.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Argyle tries to figure out what ornate raiments even mean, and the only precedent he can think of is Faracross—the head of the Scale, a hierophant who passed into Godhome and came back with raiment-armor.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So they're basically walking around marked as prophets now.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Pretty much! Even though when the Sever walks up and asks what they learned, Marcellus gives this big dramatic speech about passing the firmament, and from her angle they still have no idea where they're actually going.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She takes it in stride, though. Says she won't abandon the people staying behind, names the party her proxies, and throws a Giant early-morning feast out of magically conjured food.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And let me guess—the feast comes with a mechanical buff?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh yeah, Josh hands them Glorious Grub—temporary hit points, saves against poison and disease, lasts twelve hours—and the second Josh says twelve hours, Johnny's eyes just light up.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Uh-oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He does the math on the spot! Four hours back to the Strider with Wanderer's Guide, that leaves eight—wait, originally he thought eight hours travel and four hours left, either way he's ready to jump in the car right now, grab Anaïs and Anouk, build a phlogiston bomb, get the Machine God to dig a tunnel under Grayson's base, blow up Amber Call and MoCuP, and peel back out to pretend they were out drinking the whole time.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Classic Johnny. Hand him a twelve-hour buff and suddenly he's scheduling a War crime before lunch.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, I kind of loved the hustle! Look at it from his angle—when are they going to have a free twelve-hour cushion against poison and disease again, right when they're about to fight a necromancer? Strike while the iron's hot!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Except they had zero intel on what was happening back on the Strider, no idea if a bomb could even be built in two hours, and Marcellus was right next to him pointing out that the Grayson walking around isn't even the real one.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Well, yeah, okay, maybe bombing two whole districts off a twelve-hour hangover cure is a little reckless—",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "No, hold on, I'm with Maeve on this one. Spending a whole prep window rushing blind into a boss's lair just because you don't want temporary hit points to expire? That's textbook sunk-cost buff chasing. That gets parties killed.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Fair, fair. I just admire a bard who hears \"temporary hit points\" and immediately asks for explosives.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—before they even get in the car, who is Grayson, and why does Johnny keep talking about fake phlogiston? I know Amber Call's the medical company, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Medical rescue and insurance—bills you for every scrape. Benjamin Grayson runs it, sits on the Calarian council, follows the Pulse, and secretly runs a lichdom ritual circle in Nos Mortem.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Real piece of work. And a few sessions back, they had to hand over phlogiston—that red sand fuel that blows sky-high if it hits open air—so they gave him fake barrels because they didn't trust him.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Plus Argyle's omen showed Grayson doubled, one copy distorted. The man running Amber Call is a stand-in, and nobody knows where the real one is.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So they stiffed a secret lich-in-training with fake rocket fuel, vanished for a few days, and now they want to drive back onto the Strider and bomb his office?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "When you put it like that, yeah, maybe not the quietest plan.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Benny wasn't thrilled about wiping out whole factions of minions either, though he did joke about checking his permission slip from Atum to see if he was legally allowed to kill them.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anyway, they pile into the car—all six of them crammed in there for four hours with Wanderer's Guide—and as the Strider comes up on the horizon, it looks different.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, quick pause—I know the Strider is their home base, and I know the Machine God's in the basement, but what actually is it? Why does everybody live on this thing?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Think of a massive walking city on twelve metal legs, six to a side, built ages ago to carry a whole crew across the wastes and—with the right machinery—across the Infinite Horizon.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Every faction's carved out its own little chunk of deck up top, and underneath is the Undercroft, where the Machine God lives.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And it can just... walk?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Well, it couldn't until tonight! They roll up and notice all the exterior junk—all the little pipes and greebles—have been stripped smooth and tucked inside, like the Machine God did a deep clean.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That wasn't the scary part, though.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No, not at all. Rising up over the whole northern end of the Strider is this gigantic, wave-shaped structure you can spot from miles away.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Machine God drops cables, reels their car straight into the garage, and he is just delighted with himself—cleaned the hull, restored old prayer sites to the Six, assimilated his two dead siblings—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Lifeline and Tally.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, those two Hearts—so now he owns the whole Undercroft and says he can actually walk the Strider across a single plane if they need him to. Not through the Horizon without the Harlequins' rig, just slow, steady walking.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, how does he react to Cassian and Marcellus? Because they're from the Accord, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Doesn't even ask permission. Just plugs both of them straight into his mind-network and calls them Children of the Heir Six, welcoming them home after thousands of years.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Johnny brags that they've got a thousand Accord soldiers coming to join them, and Josh has to step in and go, uh, no, it's more like two to three thousand out of five thousand.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Two thousand crusaders showing up on a walking city that's already packed with rival factions?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It gets worse. Because right at the end of his cheerful little status report, Machine God casually mentions all the surface refugees who tried to flee down into the Undercroft to escape the undead horde.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Total whiplash! One second they're basking in halos and feast buffs, the next they sprint up into their Fane and see what that Giant wave on the north side actually is.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Bodies. Thousands of humanoid figures frozen in space, sculpted together into a towering wave hanging over Pale Lantern, Amber Call, Garrick Textiles, Harlequin Town, and Ternion Heavy.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Sculpted out of people?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, straight horror-movie skyline. Egan's up on the oily wall sniping shambling undead with his rifle, and Anouk peeks out holding a hammer with a crude rocket strapped to the back of it.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Amber Call figured out the phlogiston was fake. Gave up the polite corporate front, teamed up with the Pale Lantern, and just swallowed the north.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Johnny still asks Anaïs and Anouk if they can whip up a phlogiston bomb that won't kill everybody on board—and Anaïs just loses it on him!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Tells him they're not redoing Rayleigh, and asks if he wants to do the Midnight Sun all over again.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait—Midnight Sun? I remember Johnny's hometown got bombed, right? Why did Johnny freeze up when Anaïs said that?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because Anaïs talked about it like someone who knew way too much. Swore they weren't there, just said if something blows up big, they want to know about it—and Johnny basically pinned that to the board for after the siege.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's definitely coming back to bite them later. Anyway, they pile into the War room, and all their old allies made it, plus three new Scale folks who had to pull back from the north—Ralph Bishop, Lance Vesper, and Cassian Drake.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which caused a lovely little moment when Jorge realized he'd accidentally given his new catfolk champion the exact same name as an existing Scale NPC.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, Josh said two people are allowed to share a name, he's named three things Ki-Rin across three campaigns.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, realistic worldbuilding.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Then Yao from the Protectorate gets on the horn and lays out just how bad the map is. Hildebrandt couldn't hold—their survivors are sheltering with the Protectorate—and Grayson and the Pale Lantern merged nine whole segments into one Giant undead super-Fane.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Nine segments? How much of the Strider is that?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Roughly half. And Yao says the area itself seems to matter—the more deck they swallow, the stronger whatever ritual or effect they're running gets.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that's a ticking clock. And if the Protectorate's stuck defending their northern wall for two days straight, they can't even spare people to watch MoCuP to the south.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, and Benny pings Machine God to ask how long it'd take to walk the Strider over to pick up the Accord—two full days of nonstop crawling.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Forty-eight hours! They can't wait forty-eight hours if half the ship is already an undead wave.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which is why Johnny pitches splitting into two teams—one to kill Grayson, one to handle MoCuP—and then makes the terrible mistake of introducing Marcellus and Cassian to the room.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, god, poor Marcellus! Johnny tees him up, and Marcellus launches into this booming crusader speech about defending Faerrin that makes it sound like the Accord is rolling up with three thousand soldiers to reclaim the Strider as their personal property!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Anouk immediately lifts the rocket hammer.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Ralph Bishop—the Scale guy—literally casts Clear Mind on Johnny right across the table to make sure the party isn't being magically brainwashed!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, smart play by Bishop. If my allies walked in glowing with halos and announced an army was coming to take over the ship, I'd check for mind control too.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Marcellus manages to talk them down with a solid diplomacy roll, explains the Accord's ancient vow properly, and Bishop grudgingly agrees to trust them—on the condition that if this gets him killed, he's coming back to haunt Johnny.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then Josh just drops the mic right on Bishop's last line—okay, what's the plan?—and tells everyone to level up.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, wait—they're splitting into two teams right after a level-up, half the party's carrying the Divine Chorus, two of them still have the Voidsong, the real Grayson isn't even necessarily in that corpse wave, and they haven't even figured out where the new song is pointing them?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Plus Benny noted the one silver lining—rolling up with three thousand crusaders feels a lot less awkward when you're rescuing the Strider from a necromancer instead of conquering it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Grayson really did their PR a favor there. Still, I can't stop thinking about that one thing—the shepherd mouthing see you soon to Johnny.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the direction they're being nudged in now isn't quite the Voidsong's heading.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which means even if they survive Grayson and MoCuP...",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They're going to have to figure out which song they're actually following once they cross the firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And hope whoever's buried in those six blank graves didn't leave anything waiting for them on the other side.",
+          "startMs": null
+        }
+      ]
     }
   ]
 }
