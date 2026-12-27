@@ -69689,6 +69689,2815 @@
           "startMs": 4932765
         }
       ]
+    },
+    {
+      "id": "000.through-a-song-darkly.2026-12-22-special-roundtable-answers",
+      "kind": "special",
+      "arcNo": 0,
+      "arcSlug": "through-a-song-darkly",
+      "arcTitle": "Through a Song, Darkly",
+      "episodeNo": 0,
+      "isMain": true,
+      "date": "2026-12-22-special-roundtable-answers",
+      "dateSortKey": 20261222,
+      "title": "Put Down the Godhood, Pick Up a Banjo",
+      "episodeTitle": "Put Down the Godhood, Pick Up a Banjo",
+      "hosts": {
+        "A": {
+          "name": "Bram",
+          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in loose, rolling sentences that pile clause on clause, makes big sweeping claims he then has to walk back, and reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve). Leads with how a scene felt and drives the story forward, sometimes overshooting or losing his thread mid-sentence"
+        },
+        "B": {
+          "name": "Maeve",
+          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. The crispest talker of the three — speaks in short, plain sentences and fragments, hands over the exact word, name, or date Bram fumbles for in passing, and gets right back into the story with him. Not a fact-checker or lecturer; the friend who remembers. Just as invested in the characters as he is: wonders aloud why someone did what they did, floats her own theory about what a faction is up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the party's heroics, never at him. Grounds events in how the world works, and isn't infallible — she can misread a motive or get a detail wrong on occasion"
+        },
+        "C": {
+          "name": "Nell",
+          "persona": "bright, eager, quick on the uptake; the new friend who has played a lot of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, place, or name comes up cold she asks plainly without guessing, and checks her grasp of an answer by testing its consequence or implication rather than reciting it back. Never misremembers and never bluffs; her texture is eagerness — wants every side-thread pulled at once, delights in details the regulars take for granted, and now and then has to be told they'll get there. Talks fast and leans forward with questions, sometimes stacking two or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
+        }
+      },
+      "synopsis": "A special episode, and a full spoiler warning: the GM sent over his answer key. The hosts open it live, find out how right and how wrong their last predictions were, and settle the score.",
+      "durationMs": 0,
+      "audioBytes": 0,
+      "hasAudio": false,
+      "hasTranscript": false,
+      "audioVersion": "",
+      "chapters": [],
+      "wikiLinks": [],
+      "transcript": [
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "—no, I'm serious, I lay there until five in the morning staring at my ceiling fan like it owed me money.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You could have just gone to sleep, Bram.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "How am I supposed to go to sleep when Josh emails us the actual secrets of the universe at eleven thirty at night and we have a blood oath not to open the file until we sit down at the mics?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "It wasn't a blood oath, it was a group text where you said nobody peek or I'm calling the cops.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Same thing. My brain has been vibrating since midnight. I barely drank half my coffee and my hands are already shaking.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Well, they're printed, they're stapled into chunks, and I dealt them out face down so none of us got to cheat.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, I love this. Wait, before we flip page one, we should probably tell people listening what they're walking into, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Good call. If you're listening to Through a Song, Darkly and you don't want the whole campaign spoiled from top to bottom, turn this off right now.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Seriously, shut it off. Josh sent us the real answers to basically everything we guessed at on the conspiracy board last time, so if you want to stay surprised alongside the table, go away and come back in two years.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's fair. Everyone warned?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Everyone warned.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Alright, I am flipping my first page before I actually pass out. Wait— Maeve, you split these in order, right? Smallest stuff first?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Starting right on the roof of the Strider with the northern siege, then working our way outward. Go ahead, you got page one.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, okay, let me scan this— oh. Oh, you have got to be kidding me.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What? Don't just sit there making a face, read it to us.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Alright, first of all, remember how we spent twenty minutes last time trying to figure out if Silven Grayson was a clone, or a secret mastermind, or an eldritch void puppet—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I locked in that he's a copy or a mind-edited puppet and killing him won't stop Benjamin's plan.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, so you're gonna want to sit down for this. The real Silven Grayson is just a rich, spoiled asshole who isn't very smart.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, what?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Literally. His uncle Benjamin gave up on him a long time ago, and Silven knows basically nothing about anything.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Well, that fits the parlay at Giacomo's. Josh did tell them he sounded like a rich kid in over his head.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, then why did Argyle's omen show two Silvens splitting apart and one of them deforming? And why are the void monsters ignoring him?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's the second paragraph. The actual brain running the whole northern siege is Manus Sudrenus. From the Pale Lantern Society.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Manus Sudrenus. Wait— I don't think we even said his name once last episode. Who is he on the Strider?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He's the Pale Lantern representative. Quiet guy, always hovering near the edge of the room. I completely walked right past him.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "All three of us did. And listen to how he's pulling off the Silven trick— Regent, the Ashen Pact god, dominated one of the Herald's True Kin, and Manus is using that thing to wear Silven's face.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god. A skin-suit.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's the second Silven in Argyle's omen. Whenever Silven showed up looking sharp and dangerous— like at the kickoff gala, or when the Hand of the Void came crawling out of the portal—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Manus was right there next to him.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right there. And when they had that parlay in Giacomo's and Silven suddenly seemed like a clueless idiot, Manus wasn't in the room.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let me trace the timeline of the siege, because if the real Silven knows nothing, why did the fake phlogiston barrels kick everything off?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because the real Silven stumbled onto the fake barrels by accident and threw a giant rich-kid tantrum.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yes. He lost his mind over the fake fuel and forced Manus to pull the trigger on the takeover way earlier than he wanted to.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That is the funniest thing I have ever heard. Iconoclasm accidentally triggered an early zombie apocalypse because a trust-fund kid couldn't keep his mouth shut.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You said Regent dominated one of the Herald's True Kin. That's the skinwalkers from Lifeline's hospital down in the Undercroft, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, and Josh even points out where that hospital was sitting. Right underneath the border between Amber Call and the Pale Lantern, and remember when the party broke in there and found three empty vats?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Two empty vats.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Two, right, two empty vats. One of them was the True Kin wearing Silven's face right now.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Then what came out of the other empty vat? Does it say?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Let me look down the page. Uh, nope. Doesn't say a word about the second vat.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, great. That's not going to haunt me at all.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's classic Josh. Hands you one answer and leaves the second empty tank sitting in the dark.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let's check Manus's motive, because last time we were wondering if the Pale Lantern was trying to cast mass true resurrection on that big wave of bodies, or build an undead Heart. What is he actually doing up there?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh man, this part is genuinely creepy. Manus doesn't even believe in the Pale Lantern's whole sales pitch about bringing dead people back to life.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Really?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not a bit. He thinks the only real art in the world is made out of people, and his actual goal is to freeze the whole world into one perfect snapshot of death.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Ugh. Gross. Like a diorama?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Literally a diorama. The heart of that giant merged northern Fane is called Still Unlife, and if you get past that wave of bodies on the perimeter, the whole inside of it is a fake Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "A fake Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Full of dead people posed like they're just going about their Tuesday, with undead caretakers strolling up and down the streets keeping everything tidy.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Stop. That is horrifying. I would not want to walk my character into a neighborhood full of posed corpses playing grocery store.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Imagine Benny walking into that. He looks like a nine-year-old, he lives in Hallia, and he turns onto a street he knows and everybody on it is dead and posed like a mannequin.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, Josh is evil for that one. And here's the politics part, because you were wondering about Uncle Benjamin Grayson too, Maeve.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. What's Benjamin's angle if he gave up on Silven?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Benjamin made a deal directly with Regent. Regent helps Benjamin take over Calaria's ruling council, conquer the whole country, bring back the old Kingdom, and put Benjamin on the throne as king.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And what did Benjamin promise Manus to get him on board?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "A city or two to practice his death-art on.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Except Benjamin is totally going to break that promise the second he gets his crown.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Of course he is. Never trust a necromancer senator who promises you two whole cities for your corpse sculptures.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "So wait— let me check how close my Silven prediction actually was. I said the Silven running the siege is a copy or a mind-edited puppet, and killing him won't stop Benjamin's plan.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I mean, there is a fake Silven running around, the real Silven isn't running anything, and killing real Silven definitely doesn't touch Benjamin's plan. You just missed Manus.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fair. I completely forgot Manus existed. I'll take partial credit when we tally at the end.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Is there one more thing at the bottom of your page, Bram? Your eyes just went wide.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh. Oh no. Remember Giannos Hasikos?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Who?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The guy from the Ministry of Cultural Progress. MoCuP. The party met him and basically went, oh, he's just some bureaucratic guy, and then last session they put him on their assassination list anyway.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, well, \"just some guy\" Giannos Hasikos is the highest-ranked member of the Singers of the Herald's Star.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You're joking.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Nope. Right there in black and white. The top-ranking Herald cultist on the whole board is the bored ministry guy from MoCuP.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Remember back when they were deciding who to hit during the siege, and they casually tossed MoCuP's boss onto the hit list right next to Silven? They didn't even know who they were about to walk into.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "If they kick in Giannos Hasikos's door thinking they're jumping a mid-level bureaucrat, that fight is going to go sideways fast.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Especially if Anzu's sister Galzu was taking orders from him. Wait— doesn't say if she was, I'm just guessing, don't yell at me.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No, that's a fair guess. We still don't know if Galzu's a true believer, either, I assume?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not on this page. Alright, who's got the next chunk? Because I think we're stepping off the Strider now.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's me. Page two is labeled with the world and the wall. Let me flip it over—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Come on, come on, tell me I'm right about Færrin's native god building a bunker.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Uh. Wait. Hang on, I need to read that first line twice.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "What does it say?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I called it. I literally— wait, I didn't even lock it in, I said it like an offhand question last week.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Called what?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Færrin is Old Thessia.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Wait.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No way.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Not near Old Thessia, not built on top of Old Thessia's bones, not a copy of it. Josh literally underlines it. Færrin is Old Thessia. Same planet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh my god.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You really did say that last episode. Right in the middle of the Voidsong talk, you just went, wait, what if Færrin and Old Thessia aren't two separate places?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I was just spitballing because you said they were both near the core of the Astra. I didn't actually expect it to be one-to-one the exact same dirt.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Pause, let my brain catch up. That means the dream village with the hundred old graves behind the chapel— that wasn't some distant alien memory. That's just... Færrin's past.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And all those ruins, and the Infinite Horizon, and the yellow-roofed city— wait, we'll get to the city in a minute, don't jump ahead. Who built the firmament around it, Nell?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, Maeve, you're gonna hate this next sentence.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Uh-oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, please tell me Maeve got one wrong. Please give me this one tiny gift.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The Narrative built the firmament. All five of them. Aut, Renge, Petr, Insuperlex, and the Menhir.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ha!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yes. They built the shell around Old Thessia and locked it away as a punishment for the Thessians.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Stop the tape. Rewind to last episode. Who sat right in that chair and said, and I quote loosely, oh, I don't think the Narrative built the firmament because Aut sounded annoyed about it and they don't build worlds, they just steer stories?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I said that.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You said that with your whole chest. You sounded so reasonable and grounded that I just nodded along like a fool.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah, I walked right into that one. I bought Aut's whining hook, line, and sinker.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Why did they do it, though? Listen to the reason, because this is wild. The Narrative hate the Thessians. They call them balance-breakers who ruin all the stories the Narrative try to weave across the Astra.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Balance-breakers. Like munchkins wrecking a GM's campaign.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Basically, yeah. And out of all of them, the Narrative despise Formless the most, for making the sacrifice that turned all those mortals into Thessians and put them into the story in the first place.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh. That makes so much sense. If you're five cosmic beings whose whole job is keeping stories working, and one dying god dumps its divinity into a planet of people and creates a hundred immortal world-eaters—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You ground them. You put their whole hometown in a glass jar so they can't ever go back.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "There's a math fix here too. Remember last time we said Formless poured its power into a hundred mortals?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Ten, twenty, thirty, forty.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Turns out Formless counts as the first Thessian. Formless plus ninety-nine mortals makes the hundred.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Huh. I never would have counted Formless inside the hundred.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Let's check the old table clues on this, because Aut did say back in Season five that Giant was stuck behind the same wall made by the same person—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "\"One particular person.\" That sneaky bastard.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He was talking about his own family! Or himself. And Insuperlex knowing there are exactly four routes through the wall— of course he knows how many doors there are, he helped pour the concrete.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let's test the consequence of that. If Færrin is Old Thessia, and the Narrative locked Old Thessia inside a firmament to punish the Thessians... why are there regular people living on Færrin right now? Like Hallia and Calaria and Belvedere?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "People just grew back, maybe? Or mortals who didn't ascend were still left inside the jar when the lid went on? Does Josh say, Nell?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "No, he doesn't get into how modern Calaria started, just that Færrin is Old Thessia and sealing it was the punishment. Wait— if the Narrative hate the Thessians so much, and the firmament is the lock keeping Thessians out of their home planet...",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Then what does that make the Six Outer Gods?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's my page. Let me flip it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, I am not ready. Actually I am ready, hit me.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Okay. Nell, you can go ahead and start doing your victory lap now.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yes.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The six Outer Gods are first-generation Thessians.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "First generation. Not even fourth-gen rookies like Gremory, they're from the original ten.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "First generation. And the reason they're hanging over Færrin blessing people through that crack in the sky is simple. They want their home back. Desperately.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That hits weirdly hard. We were sitting here last week going, oh, maybe they're cosmic whistleblowers, or maybe they're clearing out rival gang territory. No, they're just homesick.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Homesick for eight hundred and fifty years— probably way longer than that, actually, since the sky only cracked eight hundred and fifty years ago. And Josh gave us all six of their concepts.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, remember we talked about how first-generation Thessians narrow down into single ideas? What are they?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Iridescent Host is Supremacy. The Compelled is Compulsion. The Judge of Ages is Judgement. The Eternal Pulse is Eternity. The Watcher With a Thousand Eyes is Recall. And the Heir of the Plague is Succession.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hold on. Run those past me again. Supremacy, Compulsion, Judgement, Eternity, Recall, Succession.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Recall for the Watcher. That fits Johnny's whole eyes-across-the-continent thing, and the shepherd remembering him in the village.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Succession for the Heir of the Plague. Makes you wonder what people on Færrin even got wrong about the Heir.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Judgement for the Judge. So Argyle's boss really is one of the oldest, scariest first-gen Thessians in existence.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And wait— what about the bell? Because remember after they rang that bell six times in the dream village, four of them walked out humming the new harmony, and it pulled them in a slightly different direction than the Voidsong. Where is that harmony actually pointing?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Straight at the Godhome.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The Godhome! The shiny place through the crack in the sky.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah. The Outer Gods aren't just giving out crusade buffs for fun. They want to crown new hierophants.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What's a hierophant in this setting? I've heard the word tossed around a couple times, like Aurelia was one, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh defines it right here so there's no guessing. The Godhome is dangerous to mortals, so the party would actually have to go there and prove themselves. A hierophant is anyone who goes to the Godhome and comes back alive with the gods' blessing.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh man. So when the shepherd looked at Johnny and mouthed \"see you soon,\" and the bell ringer thanked Argyle— they're literally inviting the party up to the house for a job interview that might kill them.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, pause and think like a player for a second. Four out of six party members— Johnny, Argyle, Cassian, and Marcellus— are humming a compass needle that points straight at the Godhome, while Anzu and Benny are still on the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And they're about to drive a three-quarter-mile walking city loaded with two thousand Accord crusaders who all follow the Six.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, they are definitely going to the Godhome at some point. There is zero chance a Pathfinder table gets told \"there's a deadly divine clubhouse where you can become a hierophant if you survive\" and says no thanks.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Especially Argyle. Argyle is already half-golden-halo, he's walking right up those stairs. Wait— so if the Six are first-generation Thessians desperately trying to get back to Old Thessia, what about the Ashen Pact? Are they just another bunch of Thessians trying to get home too?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's my next page. Let me turn it over— oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "What?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, man.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Bram, you just went totally quiet, which has literally never happened before. What is on that page?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "It's about Pyre.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pyre? The fire god from Season one? The Embercall radar dishes and the Ifrit under Teller's Run?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah. Pyre is the leader of the Ashen Pact.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, I kind of figured Pyre was big since they were the first one the party ran into—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No, listen to why. Pyre is second generation. And Pyre can't bear to watch the first generation waste away pining for a home they lost.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Wait.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Pyre wants to burn Færrin down so they can finally let go.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Josh literally wrote: it is a mercy, in Pyre's mind.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, god.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I actually feel kind of sick right now. Think about how we've been talking about Pyre since Season one. Just the angry fire god behind the Embercall and Teller's Run.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Slow down, let me sit with that for a second. The six Outer Gods— the first generation— are basically stuck staring through a window at their dead home, unable to move on for centuries.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Pyre, who came up right behind them in the second generation, looks at their elders rotting away with grief over a locked-up planet and goes, the only way you're ever going to heal is if I burn the house to ashes.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That is devastating. That completely flips the entire war on its head. It's not even good guys versus bad guys over real estate— it's a family argument over whether to hold onto the old home or burn it so everybody can finally walk away.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I mean, burning a populated planet to the ground is still pretty unambiguously bad for everyone living on Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Obviously, yeah, please don't burn Hallia. I'm not rooting for Pyre, I'm just— I didn't expect to feel sad for the god whose Ifrit spent a whole season chasing this party.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It makes the whole Ashen Pact feel so much more human. Which fits, because they used to be people. Wait, what about the rest of the Pact? What generations are they?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, so Pyre is second generation. Herald and Giant are both second—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let me peek at your sheet, Bram—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, sorry, third. Herald and Giant are third generation. Pyre's second.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Third generation for Herald and Giant. Still way older and stronger than Gremory.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, and then War, Regent, and Esoterica are all fourth generation. Which lines up with what we guessed from the graveyard.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What does it say about War and Regent? Because I staked my third prediction on them being childhood best friends.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Better than best friends, Nell. War— Astaroth— and Regent— Paimon— were lovers in their mortal lives. And they are still true allies right now.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh. Oh, my heart.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Remember the gravedigger saying Paimon was okay with being the princess when they were kids?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I knew Josh didn't drop that line for nothing. They were lovers before they ascended, and even as fourth-generation alien gods they still have each other's backs.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which also means, tactically, if the party goes knocking on that pyramid— assuming Regent's even in there, we still don't know— and they kill Regent, War is going to lose his absolute mind.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Or if they go after War first, Regent is right there behind him. You really are pulling both of them if you pull one.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Does that page say where the Ashen Pact actually are right now? Because last session the party was trying to figure out how to hunt two of them down for Insuperlex.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yes, and this last line is a bombshell. War, Regent, and Giant are all further voidward.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Further voidward. So deeper toward the inner sphere?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Mm-hm. Herald is the opposite direction, starward.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, so three voidward, one starward. Where's Pyre?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Pyre is in pieces inside the wall. Inside the Heritors of the Fire.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Stop, pause for the new girl. Who are the Heritors of the Fire? Have we met them?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No, that's new to me too. I've never heard the name, and Josh doesn't explain it. But hang on, remember what Insuperlex said back in Season six?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "None of the Ashen Pact have passed the wall, not in their current form.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not in their current form.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So maybe that's the loophole. Whole gods can't get in. Pieces of one, apparently, can.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh my god. That would explain why there was so much Pyre in Hallia back in Season one. Some of Pyre is already in the house.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Think about what that means for the party's hit list. Johnny was like, let's go kill Herald and Pyre for Insuperlex. How do you shoot a god with a revolver if the god is in pieces on the other side of a locked wall?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You can't. Not until you're back inside Færrin, anyway, and even then somebody has to work out what the Heritors of the Fire even are.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which means if they want to pay Insuperlex's toll out here in the Far Realms, they're looking at Herald starward, or War, Regent, and Giant voidward.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Giant is third generation and a gentle kid from the graveyard, and Herald is third generation and terrifying, so War and Regent— two fourth-generation lovers— are looking more and more like the only fight the party can actually win.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which is going to feel awful now that we know their story.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Everything Josh writes makes you feel awful right before you pull the trigger. It's his superpower.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, wait— if War, Regent, and Giant are all further voidward, let's find out what is actually sitting at the bottom of voidward singing the Voidsong. Who has the Voidsong page?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I do. Let me flip it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Come on, Formless. Come on, buried Higher Kind. Give me something.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Well. We all owe Yao an apology.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yao? From the Protectorate?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yao from the Protectorate.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, Yao was the one who said an impostor is sitting on the throne in Calaria and the real Aurelia is trapped out on the horizon singing for help. And we brushed her off.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "We totally brushed her off. I literally said Aurelia wouldn't be strong enough to blind Aut on her own.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "How is she blinding Aut, then? Because Aut said he can't see the Voidsong at all.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because the singer is the real Aurelia the Sixth, and she's bonded to an Echo Fragment she found in Old Thessia, all the way voidward.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "An Echo Fragment.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah. She's trapped in the city of Carcosa, behind an inner firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Carcosa? That's the yellow-roofed city from the dream?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. Carcosa. And look at how every single piece snaps together— she was banished there by someone called the Usurper, who stole her name and stole her job.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Whoa. Wait. So the Usurper pretended to be Aurelia the Sixth?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not just the Sixth. The Usurper has been the last two Pontifexes. Both the public Aurelia the Sixth, and Aurelia the Seventh who's sitting on the throne right now.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "How does nobody in an entire continent notice that their pope got swapped out and vanished?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because she bonded to an Echo Fragment.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh. Oh, right. It wipes you out of memory and history.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just like T3C in Sedecium. Everybody forgot the real Aurelia the Sixth ever existed the second she picked up that Echo Fragment, so the Usurper just walked right into her robes and nobody blinked.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And that's why nobody who hears the Voidsong can hold onto the singer's face in their head. It's the Echo Fragment erasing her while she's trying to call for help.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let's check the history clues on the public Sixth, because I feel like Maeve is grinning at the bottom of that page.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Look at the details Josh reminds us of. The public Aurelia the Sixth was born in Brithwyn, swore she would never leave her people, and lived to be a hundred and ninety-three.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Two hundred and ninety-three?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "A hundred and ninety-three.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "A hundred and ninety-three, right. That's still ridiculously old for a regular Pontifex, isn't it?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Brithwyn's church never accepted Aurelia the Seventh.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Because they knew something was wrong. Wait— if the public Sixth was already the Usurper, why did Brithwyn's church reject the Seventh? Or did the Usurper take over partway through, or fake a reincarnation? Does Josh say who the Usurper actually is?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Doesn't say who the Usurper is. Just that the Usurper banished the real Sixth to Carcosa and has been both the public Sixth and the Seventh.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Man, poor Yao. She stood there on the Strider telling Anzu straight up, there's an impostor in the Calarian church and the real Aurelia is trapped on the horizon singing for rescue, and we all sat around going, ah, classic church fanatic, couldn't possibly be that simple.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She only had the number wrong. She thought it was Aurelia the First, when it was the Sixth.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And you told me last episode what an Echo Fragment does, so I should have seen this coming. Did the players figure it out at the table?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Look at the little note Josh put at the bottom. Back in the summer, Johnny's player guessed out loud at the table that the Voidsong was an Echo Fragment inside Old Thessia.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He called it in the summer? Come on.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And in the fall, Argyle's player said out loud that Old Thessia has one.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That table is terrifyingly sharp when they aren't blowing up mines or throwing piss-soaked coins.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Pause for a second, though, because I just realized how sad Aurelia the Sixth's story actually is.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Think about what she's been doing down there. She gets betrayed, stripped of her throne, chucked behind an inner wall into a dead Old Thessian city, bonds to an Echo Fragment that literally erases her from everybody's memories so nobody is even looking for her...",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And she starts singing just hoping somebody strong enough will hear her and come pull her out.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And here's the worst part. She had no idea the Echo Fragment would broadcast her song clean out of the world.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh no.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Clean out of the world? Past the outer firmament?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right out across the Astra. She thought she was shouting for help to people on Færrin. Instead, she accidentally lit a flare gun visible from half the universe.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, she didn't mean to pull the monsters in.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No wonder the Voidsong sounded so desperate and pleading when Anzu listened to it. Last time I was worried it was some ancient Thessian lobster-trap bait trying to eat Anzu at the finish line, and it's just a lonely woman trapped in Carcosa who doesn't even know she rang the dinner bell for every nightmare in space.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Listen to the list of things her song actually lured to Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hit me.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Ashen Pact. Sedecium. A new Sundom empire. The Kaathe of Orbits-Upon-Light. The Being from the Everwell. Harrow. And more.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold everything. Stop right there. Who are the Kaathe of Orbits-Upon-Light and the Being from the Everwell? Have we heard those names before?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Kaathe, yes. They're from Deep Eyes, little floating glass orbs with somebody living inside, and they helped found the old Sundom. Their homeworld went quiet ages ago. The Being from the Everwell, though, no. Never heard of it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And \"and more.\" Those two words at the end of a GM's list should be illegal.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second, Maeve. You said Harrow is on that list.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Harrow is on the list of things the song lured, yeah.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So does that mean you got your third prediction right about what Benny saw coming?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Hold on, let's check whoever has Benny's page before I start celebrating.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I've got the Benny page right here, it's a short one. Let me flip it.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Come on, Harrow. Give me Harrow.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Uh. Bad news, Maeve.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, come on.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Remember how Benny's mind broke on the drive back from the pyramid, and he saw two huge things heading straight toward them— another Sedecium ship, and something else of the same size and power?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The second thing isn't Harrow. It is the Sixth Great and Prosperous Empire of the Sundom.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Sundom!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Explain the Sundom to me again, because I know you mentioned them once last week when we talked about Althane and Deep Eyes. Who are they?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They were the ancient mortal empire that fought a massive war against the Thessians. They're the ones who hid Althane and built the Lighthouse to try to breed a mortal who could kill a Thessian.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the Fifth Empire got completely wiped out in that war against the Thessians. So this ship— or fleet, whatever's coming— is the Sixth Great and Prosperous Empire, rebuilt out of the ashes of the Fifth.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let's test the implication of that. You've got a Sedecium war fleet coming— founded by anti-Thessian ex-adventurers who harvest Thessians— and the brand new Sundom empire coming, whose whole historical reason for existing was fighting a total war against the Thessians.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right on top of a planet that literally is Old Thessia, surrounded by five Ashen Pact Thessians and six Outer God Thessians.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Harrow is also out there somewhere in the neighborhood because the song lured it too.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I'm honestly kind of glad it's the Sixth Empire instead of Harrow, even if it costs me my prediction. At least you can theoretically talk to an empire. You can't negotiate with a planet-eating hunger.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Can you talk to the Sundom, though? If they're anything like the Fifth Empire that turned a whole planet into a cruel cycle of apocalypse just to build a god-killer, they don't sound super friendly.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, they are absolutely not friendly. They're ruthless. I just mean they're people with ships, not a giant mouth in space.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So let's just take a quick tally of who is converging on poor Aurelia the Sixth in Carcosa right now. Iconoclasm on a walking city. Two thousand Accord crusaders. The Ashen Pact. Sedecium. The Sixth Empire of the Sundom. Harrow. The Kaathe of Orbits-Upon-Light. The Being from the Everwell.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And all she wanted was for somebody from Calaria to come unlock her door and help her get her pope hat back.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Worst accidental SOS in the history of the Astra.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Honestly, wait— how does she even stay alive if Sedecium and the Sundom and the Ashen Pact all arrive at Carcosa at the same time? And what does Anzu do when he finally meets the Vocalist and finds out she's a deposed Pontifex with an Echo Fragment?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I mean, Anzu ran away from home and hates high society, and his psychic patron turns out to be the rightful head of the church. That is going to be the funniest conversation.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Plus she's carrying an Echo Fragment. Remember what happened when T3C took an Echo Fragment? And Sedecium is literally hunting the entity— T3C— who has one. If Sedecium finds another Echo Fragment sitting inside Carcosa, they are going to lose their minds.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Aut. Now we finally understand why Aut was practically begging the party to draw three dots in the dirt at the source of the Voidsong.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right. Because Aut can't see through an Echo Fragment.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Formless's magic is the one thing the Narrative hates most in the entire universe, and there's a piece of it sitting inside their locked-up punishment planet, leaking a song right through the wall they built.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No wonder Aut looked like he was about to blow a gasket in Season two. Somebody punched a hole straight through his soundproof basement using the magic of the one god he despises most.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that ties directly into the Menhir. Because wait— if the whole Narrative built the firmament and hates the Thessians, why on earth did the Menhir hand Iconoclasm a revolver with seventeen god-killing bullets and let Argyle shoot it?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Who has the Menhir page?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's me. Flipping it now.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's see how close I got on the mentor-has-to-die theory.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh. Oh, this is actually really moving. Listen to this. Josh writes that this whole story has played out over and over— history is like poetry, it rhymes.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And the Menhir saw its own family's part in that repetition. The Narrative keeping everything locked in these endless cycles, steering stories, punishing gods, watching mortals get ground up in the middle.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And the Menhir believed the only way out of the loop was to make room for mortals to grow.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So it really did want to die.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "It chose Iconoclasm to be the Heroes, and it gave them The End to free all of Færrin from the divine.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "All of Færrin from the divine. Not just the Ashen Pact.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "All of it. The Ashen Pact, the Outer Gods, maybe even the Narrative's thumb on the scale. And look at the last two sentences— it can't control what they do with the gun. It can only hope.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Whoa.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That hits different than just \"the mentor dies in Act Two.\" The Menhir looked at Aut and Renge and Petr and Insuperlex running the exact same tragedy across the Astra forever and went, I'm breaking the wheel, here's seventeen bullets, good luck kids.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And remember when they took the gun in the white void, how Josh described the Menhir as feeling grateful and melancholy?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah. And when Argyle panicked and shot it, we all laughed because it felt like such a classic player blunder— oh, whoops, I accidentally shot the quest-giver with the gun it just handed me.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Except it chimed Johnny's ammo box on purpose. It literally pointed at the gun so Argyle would pull the trigger and clear the Heroes' archetype off the board so they could actually decide for themselves.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Seventeen bullets. One for the Menhir, one for Esoterica. Fifteen left.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Let's do the math. Five Ashen Pact left. Six Outer Gods. Four remaining Narrative siblings.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second. Five plus six plus four...",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fifteen.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Fifteen!",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Stop. No way. Count that again.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Five Ashen Pact— Pyre, Herald, Giant, War, Regent. Six Outer Gods— Host, Compelled, Judge, Pulse, Watcher, Heir. Four Narrative— Aut, Renge, Petr, Insuperlex. Five plus six is eleven, plus four is fifteen!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh my god.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Josh didn't write that math on the page, right? That's just us counting?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just us counting. Don't put words in Josh's mouth, he only said the Menhir gave them The End to free all of Færrin from the divine.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Sure, sure, we're just counting bullets, I'm not saying that's a secret answer— but as a Pathfinder player, when your GM hands you seventeen charges on a god-killing gun, you spend one on the guy who hands it to you, one on a boss, and you have fifteen left? That math is not an accident.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Even if they never shoot all fifteen, knowing they have enough spikes to clear the entire board if they wanted to— that's why the Menhir said it can't control what they do, it can only hope.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And it explains why Benny came back from his pyramid panic attack screaming that the Narrative is talking to them too much. The other four siblings just watched their brother hand a loaded shotgun to four mortals and step off a cliff.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Aut must be losing his mind.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, I've got the Four Ways Home right underneath the Menhir section on this same page, and— oh, Maeve, you're going to scream at route number three.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Tell me.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, remember Insuperlex said there are four, and only four, routes back through Færrin's firmament?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Route one: Petr opens a threshold through the wall. That's Insuperlex's bargain— kill two more Ashen Pact gods and Petr opens the door.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Expected.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Route two: the Godhome already has an open path through.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which connects straight to the bell harmony. If they follow the new tune to the Godhome and survive the hierophant trial, there's already a doorway back into Færrin from there.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Route three: the anchorways of the Pharos reach out to the Astra beyond. And Josh adds one short line in parentheses— the Pharos is the Lighthouse, from Deep Eyes.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "What? Sorry— wait, what? The Pharos is the Lighthouse?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh my god.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold on, pause for me. I know the Pharos is that big concrete tower the dead climb— the one from the Menhir's fourth vision, where all five Narrative siblings were blocking the party's path. What was the Lighthouse in Deep Eyes?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "In Deep Eyes, on Althane, the Lighthouse was the Sundom's giant god-prison. A massive tower built to trap Thessians and hold the world's cycle together.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So the tower of the dead that everybody on Færrin climbs when they die is the same giant Sundom mega-structure from Deep Eyes?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Or the same network— the anchorways of the Pharos reach out to the Astra beyond. That means the Pharos isn't just Færrin's local afterlife, it's plugged into the Sundom's old cosmic highway.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Then what's route four?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Sorry, I asked myself and I'm holding the paper. Route four is someone inside opens a new crack, the exact same way Aurelia the First did for the Outer Gods.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Let's look at those four doors again, because that completely changes the whole endgame for the Strider. They don't actually have to take Insuperlex's deal.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right? Because last week we were worried that if Petr opens door number one, the remaining Ashen Pact gods will sprint right through the doorway behind the Strider.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Look at their options, though. Door one: kill two more gods and trust Insuperlex and Petr. Door two: walk into the Godhome, risk dying to become hierophants, and use the Six's path. Door three: fight their way to the Pharos— which in the Menhir's vision had the Narrative standing right in front of it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And door four: convince someone inside Færrin— maybe the Machine God's old contacts, or Belvedere, or Atum, or whoever's left back in Hallia— to crack the sky open all over again.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Remember back in Season four when they bombed that research facility under Teller's Run? Grayson's money was paying people to crack the firmament from the inside.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Someone inside already knows how to try it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Still, the Pharos being the Lighthouse from Deep Eyes just blew the back of my skull clean off. If the Sixth Empire of the Sundom is flying straight toward Færrin right now, they know what the Pharos is.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Of course they do. Their ancestors built it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Does Josh say whether the Sixth Empire is heading for the Pharos, or just that the Voidsong lured them?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Just that the Voidsong lured them and they're the second thing Benny saw. Don't invent anything, Bram.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I'm not inventing, I'm just panicking responsibly. My brain is connecting wires.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "We have one page left, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah. Mine. And it's just one short section at the very end.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Who's left? We did the siege, we did Færrin and the Narrative, we did the Outer Gods, we did the Ashen Pact, we did Aurelia and Carcosa, we did Benny's vision, we did the Menhir and the four doors... what could possibly be left for the finale?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Uriel.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Uriel? Wait— Uriel from the graveyard headstones?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Who is Uriel? I remember Johnny reading the name Uriel off one of the old headstones behind the chapel— right next to Mephistopheles, Gremory, Astaroth, and Paimon. Did we meet Uriel in an earlier game?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah. Wait— let me read this first before I explain, because my stomach just dropped in a good way.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Tell us, Maeve.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fifteen of the hundred Thessians abdicated. They gave up their divinity willingly.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Fifteen? Out of the hundred?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fifteen. And one of them is Uriel.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No way. The banjo man?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The banjo man on the boat from Risk of Ruin, on Ushas.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Stop, catch me up. Who is the banjo man on the boat?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Nell, you would love him. Way back in Josh's very first campaign, Risk of Ruin, the party ran into this guy playing a banjo on a boat, and he was the players' very first real introduction to what Thessians even were.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And he's also Luce— the guy who brought Henrik back in Deep Eyes.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, right, Luce was Uriel. New name every campaign, same guy, same boat.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Same guy, same boat. And— hang on for it— remember The Midnight Sun one-shot on Færrin?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "With Banyan and Giancarlo and Crindle Vilksnake?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah. They saw him on a boat, on Færrin.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second. Hold everything. Let me check the rules we literally just learned twenty minutes ago.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Uh-huh.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The Narrative built the firmament around Old Thessia— Færrin— specifically to lock all the Thessians out. Nobody can get back inside the wall. The six Outer Gods are stuck outside staring through a crack for centuries. Giant is banging his fists on the glass. The only bits of Pyre inside are pieces.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So how the hell was Uriel just sitting on a boat inside Færrin during The Midnight Sun?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because he gave his divinity up.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He can be on Færrin only because he abdicated.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh my god.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Josh even included a note here— back during Deep Eyes, he told the table he owed them an explanation for how Uriel ended up on Færrin, because it's complex for a bunch of reasons. This is the reason.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And what was that other thing Josh said about Uriel once?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That Uriel was just a guy who likes making maps.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, man.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I actually have tears in my eyes, why do I have tears in my eyes over a banjo guy I never even met?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because think about what that means. Just sit with that for five seconds.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Yeah.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Fifteen of them gave it up. And one of them just went home, got himself a boat, picked up a banjo, and makes maps.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait. Wait a second.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You're thinking what I'm thinking.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The six Outer Gods.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "They're first-generation Thessians. Josh literally just told us they want their home back desperately. And Pyre wants to burn the whole planet down because Pyre thinks they'll never be able to let go and they'll never get back in.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Nobody told them— or maybe they forgot, or maybe they're too scared to try— that you don't have to crack the firmament to go home.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You just have to stop being a god.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let's be clear, Josh didn't say the Six are going to do that, right? That's just us hoping?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Totally just us hoping. Josh didn't say a word about whether the Six would ever abdicate, or even if first-generation Thessians still can— since they're so narrowed down into single concepts like Judgement and Recall.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Still, though. Think about the Menhir's goal. Free Færrin from the divine. Everybody hears \"free Færrin from the divine\" and looks at a revolver with fifteen bullets and assumes you have to shoot all six Outer Gods in the head.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "You don't have to kill them to free Færrin from them. If Argyle can somehow talk the Judge into laying down his scales— or Johnny can talk the Watcher into laying down his eyes—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Think back to the dream village.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Why did the six Outer Gods appear to the party as six ordinary villagers? A shepherd with sheep. A woman at a well. A bell ringer. A gravedigger. A miller. A homeowner.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Because deep down, that's what they miss. They don't miss sitting on cosmic thrones. They miss home.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Man, if this whole campaign ends without Argyle having to shoot the Judge— if the Six actually get to lay it down and walk back into Old Thessia like Uriel did— I am going to cry so hard I ruin my microphone.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You'd still have to figure out what happens to the rest of Færrin's magic and the raiments and the Ashen Pact, and whether a first-gen god can even remember how to be mortal again.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Sure, it's a long shot. Even just the fact that it's possible, though— that fifteen of the hundred already walked away and one of them is just floating down a river on Færrin making maps— that changes the whole temperature of the story.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Especially right after Pyre. You read Pyre's tragedy and you go, oh god, there's no way out of this grief except fire or bullets. And then Josh turns the last page and goes, actually, Uriel figured it out a long time ago.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Put down the godhood, pick up a banjo, go home.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Also, just as a player appreciating Josh's craft— hiding that answer for years across three campaigns and a one-shot, telling the table back in Deep Eyes \"I owe you an explanation for how Uriel got on Færrin,\" and it turns out to be the emotional key to the entire setting? That is absurd.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ten out of ten. I'm mad at how good it is. I'm not even mad I didn't sleep anymore.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Before we settle our nine predictions from last week, let's do a quick check of the things Josh explicitly did not answer, just so we don't accidentally pretend we know them.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, there's a little list at the bottom of the last page. Let's run through it so nobody yells at us.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "First big one: Galzu. Still no word on whether she's a true believer or brainwashed, or what's going to walk out of that Lifeline vat in three weeks.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which also leaves my Machine God question wide open. Josh didn't tell us whether the Machine God turns on Iconoclasm when the Accord shows up.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And none of my three predictions got answered. Look at that list— what became of Argyle's devil half? Unanswered. What became of Raelion? Unanswered. What the twelve shadows in the Menhir's third vision mean? Unanswered.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Bram, did you really go three-for-three on asking questions Josh refused to answer?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I have a gift for swinging at things so far off the map that even the GM says nope, wait and see.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Let's see what else stays in the dark. What the inverted pyramid actually is— we guessed Regent's house or an egg, Josh isn't confirming or denying.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Who came out of that second empty vat in Lifeline's hospital— still unknown.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the goblin and the fish from the village. Graxix and Halixbenthys. Still a total mystery.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You remembered both their names right on the first try.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I practiced them at three in the morning while staring at my fan, thank you very much.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And which two Ashen Pact gods actually die next— obviously Josh can't answer that because the players haven't picked who to shoot yet.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. That's up to the table.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, scoreboard time. Let's settle the nine locked-in predictions from last episode, quick and honest, no whining. Nell, you went first last time, let's score yours.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Alright, my prediction one was that the six Outer Gods are rogue Thessians from Old Thessia, and ringing the bell lit them up on the Ashen Pact's radar.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Dead right on them being Thessians from Old Thessia. The radar part isn't confirmed— the bell harmony points to the Godhome for hierophants— so I'd call that a solid right on the core call.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, you nailed it. Plus you get massive unofficial bragging rights for literally saying \"what if Færrin and Old Thessia aren't two separate places\" in the middle of the show.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I'm counting that in my heart even if it wasn't locked in. My prediction two was Galzu being a true believer who refuses to be saved— still open.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Still open.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And my prediction three was that the next two kills are Regent and War avenging his best friend— still open on who dies next, though I feel very vindicated on War and Regent being ride-or-die lovers.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Totally vindicated. So Nell is one right, zero wrong, two still open.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "My turn. Prediction one: Machine God stays loyal to the Accord over Iconoclasm. Still open.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Prediction two: Silven Grayson running the siege is a copy or mind-edited puppet, and killing him won't stop Benjamin's plan.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I'm calling that close. There is a fake Silven wearing his face, real Silven knows nothing, and killing real Silven wouldn't stop Benjamin— I just totally missed Manus Sudrenus running the whole thing.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah, \"very close\" is totally fair. You had the shape of the trap dead on, just missed the name of the guy holding the strings.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And prediction three: the second thing Benny saw coming is Harrow. Flat wrong. It's the Sixth Great and Prosperous Empire of the Sundom.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Though Harrow is lured by the song, so you weren't hallucinating Harrow's presence out there. Still, gotta mark it wrong.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oh, it's definitely wrong. Zero excuses. Just like I was wrong about the Narrative building the firmament.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I wasn't going to bring that up again, Maeve, I'm a gracious man—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "You were totally going to bring it up again.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I mean, maybe once more before we stop recording. So Maeve is one close, one wrong, one still open.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Bram?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Prediction one: Argyle's devil half waiting at the source of the Voidsong. Still open. Prediction two: Raelion got sucked through a Locus into the inner sphere. Still open. Prediction three: the twelve shadows are all three campaigns teaming up. Still open.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Zero right, zero wrong, three open.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Undefeated, baby! Nobody can prove me wrong.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That does not make you the winner, Bram.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No, Nell definitely takes the crown. One clean hit, zero misses, plus calling Færrin is Old Thessia on pure instinct without even having played Risk of Ruin or Deep Eyes.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, being the new kid helped. I didn't have two campaigns of red herrings cluttering up my head, I just heard \"both near the core of the Astra\" and went, wait, is it the same rock?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Rookie's intuition beats six years of overthinking. You earned the belt, Nell.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hold on, before we wrap up— now that we know all of this, just for five seconds, what are you most excited to watch the party run face-first into next?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Giannos Hasikos. Hands down. They think they're going to go lean on some guy from the Ministry of Cultural Progress, and he's the top Herald cultist on the Strider.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mine is the moment they walk past that wave of bodies into Still Unlife and realize Manus built a fake Hallia out of corpses. That's going to break the whole table.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Mine's way further down the road. I just want to see the look on Johnny's face— and Argyle's face— if they ever run into a guy playing a banjo on a boat and finally put together what it took for him to get home.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, stop, you're going to make me tear up again.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Also, let's be real, half the table is still going to forget they have fifteen bullets and try to solve the siege by blowing up a kitchen or bribing somebody with a novelty mug.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, the novelty mug strat got them through Season one. Don't knock what works.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Can we also talk for like two seconds about how crazy it is that we now know more than the players do, and we have to sit through the siege next week pretending we don't know about Still Unlife or Manus?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "We don't sit at the table, we just recap it. We definitely have to keep our mouths shut if we run into any of the players, though.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god, I am terrible at keeping secrets. If I see one of them at a coffee shop I'm just going to sprint across the street so I don't accidentally blurt out \"Carcosa.\"",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Please don't ruin it for them. Watching them figure out Færrin is Old Thessia at the table is going to be the best episode of the whole show.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Agreed. Wait, Bram, are you actually going to go take a nap now? You look like a Victorian ghost.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, I think the adrenaline just ran out all at once. Also my coffee is stone cold.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Go sleep, Bram. I'm going to go re-listen to the bell episode now that I know who every single person in that graveyard was.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Bring tissues for the Paimon and Astaroth part.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Bring tissues for Pyre, too. Man. What a campaign.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Seriously. Thank you, Josh, for wrecking our whole week.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. See you back on the roof of the Strider next time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "If I wake up by then. Goodnight, everybody.",
+          "startMs": null
+        }
+      ]
     }
   ]
 }
