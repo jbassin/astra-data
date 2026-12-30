@@ -72498,6 +72498,2180 @@
           "startMs": 3171806
         }
       ]
+    },
+    {
+      "id": "000.through-a-song-darkly.2026-12-30",
+      "kind": "session",
+      "arcNo": 0,
+      "arcSlug": "through-a-song-darkly",
+      "arcTitle": "Through a Song, Darkly",
+      "episodeNo": 32,
+      "isMain": true,
+      "date": "2026-12-30",
+      "dateSortKey": 20261230,
+      "title": "Older Models",
+      "episodeTitle": "Older Models",
+      "hosts": {
+        "A": {
+          "name": "Bram",
+          "persona": "warm, boisterous, fluent but imprecise; the storyteller who relives the best moments with relish and happily embellishes. Talks in loose, rolling sentences that pile clause on clause, makes big sweeping claims he then has to walk back, and reliably gets a name, number, or detail wrong and gets corrected (usually by Maeve). Leads with how a scene felt and drives the story forward, sometimes overshooting or losing his thread mid-sentence"
+        },
+        "B": {
+          "name": "Maeve",
+          "persona": "warm and dry, precise but easygoing; the long-time regular whose knowledge of the setting is lived rather than studied. The crispest talker of the three — speaks in short, plain sentences and fragments, hands over the exact word, name, or date Bram fumbles for in passing, and gets right back into the story with him. Not a fact-checker or lecturer; the friend who remembers. Just as invested in the characters as he is: wonders aloud why someone did what they did, floats her own theory about what a faction is up to, and builds on Bram's read as often as she tweaks it. Her wit is dry and fond, aimed at the world and the party's heroics, never at him. Grounds events in how the world works, and isn't infallible — she can misread a motive or get a detail wrong on occasion"
+        },
+        "C": {
+          "name": "Nell",
+          "persona": "bright, eager, quick on the uptake; the new friend who has played a lot of Pathfinder but is hearing this campaign for the first time. Reads every scene as a game before she reads it as a story — how close the fight was, what it cost, what the party gave up by picking that door — and is confidently, cheerfully right about that. Knows nothing of the world yet and doesn't pretend to: when a faction, place, or name comes up cold she asks plainly without guessing, and checks her grasp of an answer by testing its consequence or implication rather than reciting it back. Never misremembers and never bluffs; her texture is eagerness — wants every side-thread pulled at once, delights in details the regulars take for granted, and now and then has to be told they'll get there. Talks fast and leans forward with questions, sometimes stacking two or swapping a half-asked one for a better one mid-sentence; by the end of the night she's more invested than either of them"
+        }
+      },
+      "synopsis": "Iconoclasm comes home to a Strider transformed: Grayson's undead tide has swallowed the entire northern half of the great walker, sealed behind a towering wave of corpses. The party scouts the nightmare from the sky and from the Undercroft below, brokers a tense bargain with a church that no longer trusts them, and commits to a two-pronged gambit — one team breaking the bone wall while the other rises straight up through the floor of enemy territory. What waits above is a city lifted from memory, its streets crowded with the posed dead... and one face among them proves impossible to walk past.",
+      "durationMs": 0,
+      "audioBytes": 0,
+      "hasAudio": false,
+      "hasTranscript": false,
+      "audioVersion": "",
+      "chapters": [],
+      "wikiLinks": [
+        {
+          "name": "Amber Call",
+          "page": "Org/Amber Call/index",
+          "note": "A medical rescue and insurance company; its CEO Grayson represents it on the Calarian council. Aboard the Providence it claims Garrick Textiles' former territory and has been courting factions against the Iridescent Church. After the Party traded it a shipment of fake phlogiston, it ended its truce and grew the wave of frozen figures now over the northern districts."
+        },
+        {
+          "name": "Benjamin (Silven) Grayson",
+          "page": "Org/Amber Call/People/Benjamin Grayson",
+          "note": "Grayson is Amber Call's CEO, a follower of the Pulse and secretly a powerful necromancer with a lichdom ritual in Nos Mortem. A recent augury showed Grayson 'doubled,' with one figure standing in for another, suggesting the Grayson walking around is a copy. Silven Grayson, his relative, boarded the Providence for the pilgrimage and once bent a Ki-Rin to his will to pull his people to safety."
+        },
+        {
+          "name": "Pale Lantern Society",
+          "page": "Org/Pale Lantern Society/index",
+          "note": "Perhaps the oldest active organization on Færrin, predating the gods and the Iridescent Church; in the Dark Ages they were necromancer-aristocrats who dabbled in memetics. The Pulse endorsed them as her presence in the world, and they now run hospitals, research centers, graveyards, and Columbariums where patrons' corpses are preserved and arranged into works of art."
+        },
+        {
+          "name": "Iridescent Church",
+          "page": "Org/Iridescent Church/index",
+          "note": "Founded by the first Hierophant as Aurelia I's supporters, it grew into the most powerful organization on Færrin. Led by Pontifex Aurelia (the current is Aurelia VII, said to be reincarnated), it is integral to Calaria's government and worships the Host as the official state religion."
+        },
+        {
+          "name": "Walter Stoke",
+          "page": "Org/Iridescent Church/People/Walter Stoke",
+          "note": "An elderly, blind human priest of the Iridescent Church who wears heavy vestments of translucent prismatic glass fibers. Friendly and politically seasoned, he leads the Church's contingent of clergy aboard the Providence; at the parley at Giacomo's he stressed he wanted no conflict and asked only to return under the Godhome's light once the strider moves again."
+        },
+        {
+          "name": "Machine God",
+          "page": "Org/The Harlequins/Providence/Machine God",
+          "note": "An ancient Heart housed deep in the lower hull of the Providence, built before the weaker Hearts modern Orgs produce, its body the broken upper half of a mechanical man with a glowing orb in its chest. It tracks everything inside the Undercroft, though the surface and the interior of the central gyroscope tower are blind spots, and it knows no route through the firmament."
+        },
+        {
+          "name": "The Scale",
+          "page": "Org/The Scale/index",
+          "note": "The Judge's hand, enforcing order and balance across Færrin from the citadel Stronghold in the Opaline Mountains. Its branches include Pactbrokers, Arbiters, Overseers, and Timekeepers; the Party's Argyle is a custode on loan from the Scale."
+        },
+        {
+          "name": "The Providence",
+          "page": "Org/The Harlequins/Providence/index",
+          "note": "A massive walking strider built at Ragged Roost by the Harlequins to carry the pilgrimage to the Void Side Wall — three-quarters of a mile wide on sixteen legs, drawing a midnight tithe from every Heart aboard. Beneath its modern build sits an older hull, an ancient Accord war machine that vanished along the Horizon near the end of the Eddic Crusade."
+        },
+        {
+          "name": "Hallia",
+          "page": "Geography/Færrin/Calaria/Hallia/index",
+          "note": "The capital of Calaria, where the Host's magic enforces boundaries between districts so residents must travel by the Prime Meridian tram system. Prime (Zero) is its central hub; the starward and voidward ends hold its aging tenements and factories."
+        },
+        {
+          "name": "Hearts",
+          "page": "Phenomena/Hearts",
+          "note": "A Heart is a divine spark stuffed into an idea, given a fixed body it cannot change; it lives in a fane it controls and cannot leave without exploding. Fanes can merge into larger ones, and a Heart's size grows with the magic fed to it."
+        },
+        {
+          "name": "Voidsong",
+          "page": "Phenomena/Harmony/Voidsong",
+          "note": "A song heard in dreams of a riverbank and an unplaceable city, its singer's features impossible to recall; it marks those who hear it with an urge for answers. Witnesses divide over whether it is revelation or a trap."
+        },
+        {
+          "name": "First Bastion",
+          "page": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+          "note": "The walled refuge of the Accord in the gray wastes of the Far Realms, ruled by the Sever. Its ancestors were driven out of Færrin after the Eddic Crusade and crossed the firmament under a no-return deal; its walls and cloth canopies shelter the Accord's warriors."
+        }
+      ],
+      "transcript": [
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Fifty minutes ago they were in a quiet dream village ringing bells for sleeping gods, and now there is just a Giant wall of frozen people blocking off half the ship.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I know, right, the— the tonal whiplash on this one gave me a headache in the best way. Because they roll back onto the Providence thinking, hey, we've got our shiny new divine harmony, let's do a little sneaky recon for our bomb, and then boom, whole northern half of the strider is gone.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not just gone. Walled off.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Walled off behind a forty-foot tidal wave of posed corpses.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Hundred.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hundred-foot wave, sorry—yeah, a hundred feet of dead bodies frozen mid-crest like somebody paused a tsunami.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And they're living on this thing? Why is everybody still camped out on a Giant walking strider in the first place, didn't this start as a pilgrimage?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It did. The Harlequins built the Providence at Ragged Roost to carry all these factions across the wastes to the Void Side Wall.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Big three-quarters-of-a-mile monster on sixteen legs, whole mini-city strapped to its back, except underneath all the shiny modern stuff it's sitting on an ancient Accord War machine from the Eddic Crusade.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right, so they didn't get stranded by accident, they all bought tickets to ride a War relic out into nowhere.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Pretty much. And then the pilgrimage went sideways, the strider stopped moving, and now two dozen rival organizations are stuck sharing a deck with a necromancer.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, and— wait, before we even get to the necromancer, Argyle opened the session recapping the Six and the Ashen Pact. Who are they, and do they have anything to do with what's happening on the ship?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Six are the old gods—or the sleeping ones they met in that dream town last week. The party rang the bells and put six new names on the graves, the Ashen Pact, to get them harmonizing again.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which was supposed to be their big win, you know, ditching the Voidsong for some of them, lining up the Accord army two days out—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Two days of strider travel out. That's the catch.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah, because mechanically, if your reinforcements are forty-eight hours away and your enemy just ate half the map in one afternoon, you don't have a siege, you have a countdown timer.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Exactly. And the table walks into this session half-panicked already—Jorge's doing the recap going, oh yeah, we definitely know the Iridescent Church and MoCuP are working with Grayson because they let his goons walk right through—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which Josh had to immediately walk back.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Thank god he did, because they were about two minutes from kicking down the Church's door over a misunderstanding.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No, the Scale just worried Grayson's people might push through MoCuP's territory. And the Scale moved over to Iconoclasm's turf because the party barely had any real fighters left at home.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Just the twins and Egan, right?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Cassian, Marcellus, Egan, and a bit of Radiant Arms. Solari Sub-surface and Alkahest Freight are basically logistics crews hiding behind the sofa.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Bless Alkahest Freight, man, you sign up to haul cargo and suddenly you're sharing a foxhole with a polar bear and a necromancer from the Far Realms.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Though I did love Marcellus immediately going into triage mode. Tanner's voice was shot so he wasn't doing the accent, which somehow made Marcellus sound even more clinical, just asking Egan, alright, what flavors of undead are we actually shooting at here?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Smart play, honestly. Before you spend a single spell slot or commit to a front, you make the recall knowledge rolls.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Egan's been perched on the northern wall taking potshots the whole time they were gone, so he actually has field notes.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Two main buckets, right—you've got your sentient undead, the ones who kept their brains and their egos and cost a fortune to raise, and then the mindless stuff being herded around by them.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Drones and draugrs.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "The drones are the nightmare fuel—skeletons with muscles stitched back onto them, half of them don't even have heads, so Egan's sitting up there with a Giant rifle going, cool, where do I aim.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And draugrs are just fresh corpses woken up cheap. Which, from a Pathfinder angle, is huge to know ahead of time.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "How come?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Because mindless undead with void healing means vitality hurts them, bleed is completely useless, poison and acid are mostly dead weight, and the big casters are probably carrying a holy weakness. That's why Argyle checking his battle prayer right there mattered so much—if your champion can trigger a holy weakness for one action at range, that melts bosses.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, yeah, Jorge was already salivating over Divine Wrath. He's sitting there going, should we just walk up and poke the bear, blast a hole in the wall right now?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which is very Argyle.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "It's peak Argyle! First he wants to poke the corpse wall, then he checks in with Machine God—",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hang on, what is the Machine God? I caught bits of it in the last couple sessions, like it runs the basement, right, but why does it control the whole Undercroft?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's an ancient Heart sitting deep in the Providence's lower hull. Older than the modern ones the organizations use. Its body is the broken upper half of a mechanical man with a glowing orb in its chest.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And it's basically the ship's nervous system down below. Sees every hallway, every hatch, moves the floors around—when MoCuP and the Iridescent Church tried to sneak down there while the party was gone, Machine God literally just put them on a—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "A treadmill.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, kept shuffling the corridors so they walked in circles and never even bumped into each other.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So it's a home-field advantage nobody else knows they have. Can it see upstairs at all?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Blind on the surface, blind inside the central gyroscope tower. Everywhere in the Undercroft, total vision.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which means it couldn't tell them what was on the other side of the corpse wave, only that Grayson hadn't pushed his will down through the floorboards yet. Oh, and those refugees down there turned out to be six folks from Hildebrandt—porters and airplane engineers who fled into their garage when the attack hit.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No Paavo, though.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "No Paavo. Just the mechanics trying not to get eaten. And then—oh god, I almost forgot Argyle's big science pitch.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Deosil moment.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He grabs Anouk and all the science nerds on deck and goes, hey, we've got these phlogiston barrels, can we pump phlogiston straight into our Heart so we can buy turrets and Fane upgrades?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Does that— can you do that?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not even slightly. Phlogiston fuels the strider's engine directly. Pumping it into a Heart is like pouring Deosil into a car that doesn't take Deosil.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Argyle doesn't even give up on the first no! He pivots straight to, okay, what if we make Machine God a sub-heart and launder the phlogiston through Machine God to juice our Heart?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh just flat-out told him none of that is how any of this works.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I respect the hustle, though. They're staring at a hundred-foot wall of corpses and looking at their base-building budget going, can we buy one more turret before we die.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, and nobody even knows what's behind the wall yet! Until Benny drops the world's driest hint—if only we had a bird.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Poor Anzu.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anzu burns a scroll of invisibility, Argyle hands over his Great Suppressant—and makes sure to say, this is on loan, I want it back, in case there are drug clouds up there—and up goes the tengu.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, I loved how tense that stealth and perception moment got. He missed the perception threshold by almost nothing, didn't he?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "By a hair. Josh even teased him about being completely blind for half a second before going, no, you have working eyeballs, you're just... distracted by what you're looking at.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And then the whole table went quiet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Man, when Josh called it \"interior decorating\" and then started describing skyscrapers... chills. Actual chills.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It wasn't a siege camp. It was Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hallia is the capital, right? Where they started?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Capital of Calaria. Packed skyscrapers, strict district borders enforced by the Host's magic so you have to ride the Prime Meridian trams between them. And what Anzu saw over that corpse wall was downtown Hallia rebuilt right on the deck of the strider.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not even the slums, either—the rich part! Right next to where the Iridescent Church's Aurideon sits, the council seat, the expensive trade blocks, just dropped into the middle of this expanded Fane.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Except with massive spines of bone—hundreds of feet long, like dead leviathans—punching straight up through the skyscrapers and curving over the streets in arches.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That is deeply creepy. Why Hallia? Like, why rebuild a capital city in the middle of a War zone?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Well, think about last week.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh—the dream village!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. That town with the Gravedigger and the six residents was pulled straight out of memory and rebuilt down to the porches. Now Grayson's Fane—and the Pale Lantern Society's, because they're folded in there together—has eaten half the strider and used all that stolen power to build a city out of memory.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, the Pale Lantern Society are the necromancer-aristocrats?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Oldest active organization on Faerrin, older than the Church, older than the gods. The Pulse backed them, and these days they run hospitals and Columbariums where rich people pay to have their corpses preserved and posed like museum art.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So they're not just conquering territory, they're turning the strider into a Giant Columbarium.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's my read. Either they're homesick, like Anzu joked, or there's something ritual about recreating the seat of Calarian power out here in the wastes.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And it's not even the worst detail Anzu spotted. Because he looks over toward where the Harlequin town used to be—where all those terrifying fear holes in the ground were—and the whole town is swallowed up into faux-Hallia, except there's a big purple spotlight shining straight up into the sky from behind the buildings.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Like a casino opening. Calling things in.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Argyle loses his mind when Anzu reports back, because remember last time they were at those holes, Grayson tried to resurrect one of the creatures crawling out of them and Argyle shoved it back down.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "If Grayson figured out how to farm the fear holes—kill whatever climbs out and immediately raise it—he doesn't run out of bodies.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "An infinite minion spawner on top of a fortified city. And what happened to Ternion Heavy? They asked about them earlier.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Gone. Landing strip, hangars, all of it wiped out, just open plains of bone arches where their turf used to be.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, I have to ask properly now—who actually is Grayson, and why is every single faction on this strider acting like his name is a death sentence?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Benjamin Grayson. CEO of Amber Call, sits on the Calarian council. On paper, Amber Call is a medical rescue and insurance company.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, the kind of insurance company that sends an ambulance and also happens to run a secret lichdom ritual in Nos Mortem.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He's a follower of the Pulse and a very serious necromancer. And—this is the part that's still bugging me—a couple sessions back they ran an augury on him and saw Grayson doubled. One figure standing in for another.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Like a body double? Or a magical copy?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nobody knows yet. Just that the Grayson walking around out there might not even be the real one. And his family's been trouble since day one of this trip—back at the pilgrimage gala, his relative Silven Grayson bent a Ki-Rin to his will and turned it loose on the guests.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, I forgot about the Ki-Rin! That gala was a disaster. So yeah, when Grayson drops the polite corporate mask and swallows half the ship in six hours, people don't wait around to see if he's bluffing.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Six hours. That's the number that keeps ringing in my head.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Even Bishop looked at Anzu's report and basically went, hey, just throwing this out there, maybe we cut our losses and abandon the strider.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which—fair play to Bishop for being the adult in the room, except Benny and Johnny shot that down fast.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "They had to. Look at the board state—if you leave the strider, you strand yourself in the wastes with no army, and you hand a mobile Accord War machine to a necromancer who just built himself a capital city on its back.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. You can't give him the keys to the Providence.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So they lock into the core math of the whole episode: if they wake the strider up, it takes two days to walk to the Accord's First Bastion and link up with the Crusaders. The question is, do you start walking now and turtle up for forty-eight hours, or do you punch him in the nose first?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And before they can even agree on that, Argyle wants to call the Iridescent Church on the skein.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, god, that was hilarious. Jorge was so sure they were on the skein with the Church! He goes, remember, we scared them with what we knew and then we fist-bumped the old man!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Thinking a fist bump adds someone to your friends list.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Josh had to tell him, no, this isn't Dungeon Crawler Carl, you don't have a sadistic system AI giving you a contacts menu—to connect on the skein you have to physically touch each other's Heart.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which requires letting a rival faction walk right into your inner sanctum and put a hand on your most vulnerable organ.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Neither side is doing that. Not with the history they have.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So instead they ping Prime Meridian on the skein—just Johnny, apparently typing in an italics transatlantic accent, going, prepare yourselves, the strider will start moving, T-minus thirteen.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And sending gifs of himself.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "While poor Tas on the other end is having a full-blown meltdown! Because from Tas's perspective, Grayson just conquered half the strider in six hours with hundreds of undead, and Iconoclasm texts him out of nowhere going, hey buddy, moving the ship in thirteen minutes, hang tight for two days!",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Tas basically said, I'm getting in my car and leaving.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, smart NPC. At least he gave them a full neighborhood status report before packing his bags.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, let's see—Sable and Suns aren't answering the phone, which is never a good sign. Ætherion Limited planted mines over every square inch of their yard and decided to turtle through the apocalypse.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "MoCuP tried to negotiate with Grayson and got nowhere. Which tells you Grayson isn't looking for a deal anymore.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the Iridescent Church is having some kind of internal civil War behind their walls, half of them wanting to fight and half wanting to lock the doors, while they cast some big ritual nobody can read from outside.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That was enough to push Johnny over the edge, right? He laid out his whole three-step plan right there—go talk to the Church, start the strider moving, then hit the wall and the Heart at the same time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yep. Pile the main squad into the Alkahest Textiles van—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Garrick Textiles. Alkahest is the freight company.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Garrick Textiles, right, the fabric mobile—which they already emptied out except Johnny kept the good denim.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Prioritizing the important things during an undead uprising.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hey, high-quality denim is hard to find in the Far Realms. So they cruise right through the neutral center—Giacomo's is still standing, somehow—and pull up to the Church's Fane.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which has changed too. Did you catch that?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The paved roads and street lamps?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mowed grass, sidewalks, a much bigger church building, and a Giant circular driveway out front even though there are only twenty cars on the entire strider.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, why is the Church's Fane growing if they're just sitting there? Is that just passive magic from the strider?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Fanes grow as their Hearts feed and exert themselves. Every org's territory has been slowly turning into a little slice of what their Heart represents—so the Church is turning into a pristine Calarian cathedral district while Grayson's half turns into bone-spined Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And right in the middle of that silly circular driveway, two priests in rainbow-tinted robes are pouring silver powder into a massive ritual circle.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Ward Domain. That is not a small spell.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No, they started casting it five days ago when they first got shunted back here. Locks all the doors, stops teleporting, stops summoning, stops scrying.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which also tells you everything about where the Church's head is at. You don't spend five days casting Ward Domain if you're planning a counterattack. You cast that when you're sealing yourself in a bunker and praying the monster eats your neighbors first.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And they are twitchy as hell, too. The van rolls up with tinted windows and both priests go straight for their wands until Johnny sticks his arms out the sunroof just to prove they aren't skeletons.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Poor Clergyman Haas.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, man, Clergyman Hans—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Haas.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Haas, yeah—Johnny walks up all breezy, claps him on the shoulder, thanks chief, and the guy physically flinches expecting his arm to rot off on the spot.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And then he looks at Johnny and realizes Iconoclasm is camped right up against the corpse wall, and he just pulls an anointed waterskin out of his pocket and pushes it into Johnny's hands.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That line got me, man—if it's time for me to use this, it's already too late.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's a great item, too. Refills itself, casts fourth-rank Holy Cascade or pumps out ten vials of holy water against an undead army? That priest just handed them a legitimate tactical upgrade because he's terrified.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He's not a soldier. He straight-up told them he only knows how to hold a dagger so he wouldn't get mugged walking home in Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Meanwhile inside, they've been running nonstop mass all day with ten-minute breaks between sermons, just keeping the whole congregation huddled in the pews. And that's where Walter Stoke comes strolling down the aisle.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, fill me in on Walter Stoke. I got that he's blind and wearing crazy glass robes, and clearly he hates their guts, but what's the bad blood?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Reverend Walter Stoke runs the Iridescent Church's contingent on the strider. Elderly, blind, wears heavy vestments woven out of translucent prismatic glass fibers. Very sharp politically—back at the parley at Giacomo's he was calm, reasonable, just wanted no bloodshed and a ride back under the Godhome's light.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And he does not hate them by accident. He hates them because a few episodes ago, the party pulled a Giant con with phlogiston barrels.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The fake barrels he brought up in the side room! What was actually in them?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Blue liquid from Lifeline's hospital—God's Blood—dressed up to look like phlogiston. They traded fake barrels to Grayson and lied straight to Stoke's face about it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not even just once, Josh literally reminded the table, you have lied to this man on multiple occasions, he just only knows about the barrels for sure.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Two days ago, in game time. Benny tried to wave it off like it was ancient history and Josh went, that was Tuesday.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh no. So they walked into the one faction on the ship with an army of holy casters, after burning their trust forty-eight hours earlier, and asked them to charge a hundred-foot wall of undead.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Watching Johnny try to dance out of that hole was painful in the best way. Because Stoke sits down in that side room and just quietly lays it out: I'm not defending Grayson, I'm not defending you either, you accelerated this.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And notice Stoke wasn't even yelling. Just tired, disappointed, completely done with their charm.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny tries to hit him with the classic bard routine—hey, we've got a crazy plan, trust us, we just want to get to the Voidsong, give us two days—and Stoke cuts him dead. You don't have two days.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Six hours to take half the strider. The only reason Grayson paused, according to Stoke, is to finish raising everybody he killed in the first wave.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Which—if Stoke is right about that, sitting on defense for two days isn't even an option. The moment Grayson finishes raising the northern half, the second wave hits the south.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, Johnny hears that and immediately pivots to, okay fine, we'll do it tonight! And still tries to squeeze troops out of him, except Josh slaps a nasty penalty on the second roll because Stoke genuinely does not trust a word out of his mouth.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Johnny had to burn his bard reroll feat just to scrape out a pass, didn't he?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Barely scraped it. Stoke basically says, I won't order my people to die for you, I'll ask for volunteers, you're not going to get many. And then he opens this ornate little metal-and-glass reliquary on the desk and pulls out two red feathers.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Feathers of the Belize.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Thank you—I was about to say Belvedere. Two weapon talismans that deal bonus damage to unholy creatures or anyone who's harmed an ally or an innocent. And Stoke slides them across and goes, that's all you're getting, clean up your mess.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And refuses to answer a single follow-up question. Just sits there waiting for them to get out.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Coldest dismissal of the whole season.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, from a game perspective, walking out of a burned faction with an Anointed Waterskin and two anti-unholy weapon talismans is a massive haul. Even if nobody marched out the door with them.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Sure, mechanically they won the scene. Politically, they're out of credit with the Church. If this goes sideways tonight, Stoke is locking that Ward Domain and leaving them on the porch.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Mm. Yeah, he's not opening that door twice. So they drive the fabric mobile back home, sit down over the old map of the strider, and finally have to answer the real question: if they're going in tonight, what are they actually hitting?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, this is the part where I need the lore refresher. They kept talking about conquering Hearts, and Josh stepped in to say Hearts can't move. What even is a Heart, and why can't Grayson just pick his up and hide it in a bunker?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "A Heart is a divine spark stuffed into an idea, locked inside a fixed physical body it can't change. It lives inside its Fane—the territory it shapes and controls—and if you try to move it out of that Fane, it explodes.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Or nearly destroys itself. The one time somebody actually forced a Heart to move—Tywelwyn's—it irreparably crippled it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And since faux-Hallia is huge and glowing with power right now, that means Amber Call's Heart and Pale Lantern Society's Heart haven't been moved an inch.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Wherever their old headquarters sat on the map before the corpse wave rolled in, the Hearts are still sitting in those exact coordinates.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that changes everything! They don't have to search a whole city blind—they have a blueprint of the basement underneath the exact spots the Hearts are anchored to.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which brings us right to the big argument around the map, because suddenly they've got three completely different targets on the table.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Johnny wants to go straight for the head—hit Amber Call's Heart while a B-team makes noise at the wall.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anzu tries to split the difference and says, hey, what if we pop up under the Pale Lantern Society's Heart instead? Pushes the border way back without walking straight into Grayson's main bunker.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Benny pushes right back on both of them. He says Pale Lantern Society has way too many people, their Heart is going to be locked down tight, and even if you steal it, you have to hold it with like six guys.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Benny's pitch is, go grab Hildebrandt's fallen Heart right over the edge of the wall—smaller bite, way easier to actually take and defend.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Honestly, I'm kind of with Benny on this one.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Really? Even after Stoke just told them they don't have two days?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Taking Amber Call's Heart is great if you survive the room. They haven't even seen what's guarding the streets of faux-Hallia yet, let alone Grayson's front door. Grabbing Hildebrandt's Heart gives them a foothold and buys space.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "I don't know, Maeve, grabbing a foothold feels like playing not to lose against a guy who just swallowed half the ship in six hours. If you poke Hildebrandt's corner, all you do is tip your hand that you can pop up through Machine God's floor, and then Grayson seals the basements everywhere else.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, that's the real trade-off, isn't it? You only get to use the Undercroft surprise card once.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's fair. Once they see a trapdoor open under their feet, every necromancer on the north side starts watching the floorboards.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Plus, look at their spell slots and their party size. Four people popping up in enemy territory without a long rest—if you spend your big nova turn taking a side-objective, you might not have the juice left for the real boss.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Exactly, you either go big with the one ambush you've got, or—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Or you find a way to blow the building up before you even step inside.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god, Benny's \"call to bombs\" is coming up next, isn't it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, they're going to try to crowdsource a bomb?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Not for the first time. And not even for the second time.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Third time's the charm, right? Benny gets on the idea that if they can just ring up everybody on the skein and yell, hey, who's got a big bomb, maybe even ask those six Hildebrandt engineers hiding in the Undercroft if they left anything explosive in the garage—",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And then Benny just sprints in through a floor hatch, drops a nuke, and leaves?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "That's the dream. And Josh doesn't even let them roll for it, he just gently reminds the table that the only reason \"ask somebody for a building-leveling bomb\" worked twice before was because they happened to be next door to a terrorist cell and a heavily armed police force.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Neither of which packed their bags for the pilgrimage.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Nobody brought a building-leveler on the road trip. Benny takes it on the chin, too, just goes, fine, that's a mistake we are making once.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, fair. Every Pathfinder party has one session where they realize they forgot to buy demolition charges in town. So without a bomb, how do they settle the three-way tie on the map?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They start burning divination magic. First they spend ten minutes on a ritual that pulls a skeleton straight out of the floor, standing at attention, just to bark a single word—yes—and collapse back into a pile of bones.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Which, okay, creepy enough on its own, especially with the whole doubled-Grayson thing hanging over their heads from a couple weeks ago. Then Johnny goes for the big one and casts Augury.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, hold on—they cast Augury on the whole assault? What did they even ask?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Well, first Johnny tries to ask if storming Amber Call's base ends the whole siege, and Josh is like, man, that's way too broad, the spell can't read an entire War. So Benny just chimes in and says, maybe ask if we're going to die.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, no. Why are they spending a prediction spell on whether they survive instead of asking where the Heart is, or what's guarding the lobby, or if Grayson is even home?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Because nobody at that table thinks they're walking out of Amber Call's front door.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Sure, I get the panic, it's just—Augury gives you good, bad, or mixed. If you ask \"do we survive attacking the final boss's headquarters,\" what could the universe possibly say besides mixed?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And sure enough, Johnny phrases it all awkward, like, what are our odds of making it out of attacking Amber Call's base without dying, and Josh pauses and gives them... mixed.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Right. Which tells them nothing they didn't already know, except now they're down a spell slot.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Worse than that. Josh doesn't even move on—he just quietly mentions he's marking down that this is the third prediction spell they've cast in—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Wait, wasn't it the second?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Second, yeah, sorry. Second prediction spell in two days.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, I caught you on a number, mark the calendar.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Don't let it go to your head. The point is Josh wouldn't bother tracking the prediction trait on a calendar if nothing in this world cared about people peeking ahead.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Something listens when you look into the future? Like, is that a Scale thing? Aren't there Timekeepers?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The Scale has Timekeepers, yeah. Or it could be the Horizon itself pushing back, or whoever's pulling the strings behind the Voidsong. Either way, when a GM writes a tally mark out loud, you stop poking the timeline.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, that gave me chills. Still, \"mixed\" is good enough for Johnny, Anzu backs him up, Benny shrugs and says he's outvoted, and just like that they lock in the two-pronged gambit.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "So four people fit in the Undercroft stealth team—Argyle, Benny, Johnny, Anzu—and the B-team hits the wall upstairs?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, Egan, Cassian, and Marcellus line up in front of that hundred-foot wave of frozen bodies to make as much noise as humanly possible, while Machine God lines the main squad up right underneath Amber Call's old coordinates.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "I love that Josh just lets the B-team auto-crit the wall. Because mechanically, hitting a static wall of corpses that counts as both an object and creatures means Egan's stab-blasting and Marcellus's area Harm spells just melt right through it.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, it's glorious. Cassian briefly fumbles his shield—somebody jokes about his T-Rex arms—and then between the three of them they blow a hole fifteen feet wide and ten feet tall straight through the bone wave.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And then they look through the gap.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What's on the other side? Just the plains of bone Anzu saw from the air?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "First thing they notice is the wall isn't staying open. Corpses are already crawling up from somewhere behind it, slotting themselves into the ragged edges like a scab closing over a cut.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Ugh, I hated that visual. Josh gives them maybe half an hour before the whole thing seals right back up.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And right past the breach, standing out in those plains of Giant engraved ribs, there are three things staring straight at them. Two rotting winged lizards, and a caster in the middle holding a staff with a skull melting right into the wood.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh god. So the B-team didn't just poke the bear, they opened a door right into an ambush.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And right at that exact second, down in the basement, the main squad tells Machine God to hit the gas.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The whole Strider wakes up.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "You hear these massive pneumatic pistons firing deep in the hull, stuff that hasn't turned over in who knows how long, and all sixteen legs start grinding south toward the Accord's First Bastion.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, without phlogiston fuel? I thought they couldn't move it without the barrels.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They can't cross into another stretch of the Infinite Horizon without fuel. Walking across the wastes they're already in, Machine God can still do on its own.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, so they're physically marching the whole city toward the Accord army while they're still inside enemy territory.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Subtlety is completely dead. Josh says everybody on the surface feels the deck lurch under their boots, the undead out by the wall go haywire, and there is zero chance Grayson doesn't know somebody just stole the steering wheel.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which turns the whole thing from a heist into a brawl on a moving train. And then Machine God opens the ceiling right beside Amber Call's old building, folds a little metal staircase up out of the floor, and the four of them walk straight out onto the streets of Not-Hallia.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Okay, tell me what it looks like down at street level, because from the sky it sounded wild enough.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's the part that really got under my skin. They step out of the floor and Johnny recognizes the exact block. He'd walked down that street back in Hallia shopping for sunglasses.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Same storefronts, same street lamps, same pavement. Even people out on the sidewalk.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Except nobody's moving.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Statues?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Bodies. Dressed up in street clothes and propped mid-stride. There's a corpse leaning out of a shopfront waving people inside, corpses browsing the windows, a guy suspended up on a window-washing lift halfway up a building with a squeegee in his hand.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Josh says if you snapped a photograph of that block, you couldn't tell it apart from downtown Hallia on a Tuesday afternoon.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That is so much worse than a pile of skeletons. Why would Grayson bother staging a whole street scene like a movie set?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's not just Grayson. That's the Pale Lantern Society's fingerprint all over it.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "The necromancer-aristocrats? You mentioned them earlier, didn't you?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right, oldest organization on Færrin, older than the Church. Back home they run Columbariums—places where wealthy patrons pay to have their bodies preserved after death and arranged into permanent works of art.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, so they didn't just conquer the north half of the Strider, they're turning the people they killed into a Giant city-sized Columbarium.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And they aren't finished yet. Right down the street, there's an undead Grave Tender—peeling skin, lantern hanging at her side—fussing with a brand-new body, tucking it into an alleyway so it looks like some guy casually loitering between two buildings.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Just doing touch-ups on the diorama. And right next to the entrance of the building where the Heart's supposed to be, there's one of those winged skull-staff things—what's the name, the, uh, Putrifier?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Putrefier.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Putrefier, yeah. Plus a pile of skulls in the corner and a bunch of stinking Draugrs shuffling around. Nobody's even noticed the four of them climbing out of the street yet, so Argyle takes a good hard look at the body the Grave Tender is posing in the alley.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the whole table goes dead quiet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Josh describes this guy—tall, lanky, blonde hair, green eyes, wearing regular clothes instead of armor—and says it looks like somebody grabbed Benny and stretched him out ten or fifteen years into the future.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hold everything. Benny is a nine-year-old android. How is there an adult corpse that looks like an aged-up version of him?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Nobody knows. That's the gut punch.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Mike—Benny—just sits there for a beat and deadpans, no way, it's a normal brother of mine.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "He says what?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "\"It's a normal brother of mine.\" And then doubles down with, I have a lot of siblings, he doesn't look alive so at worst he's neutral, just please don't blast my brother.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "It's half joke, half genuine discomfort, because you can tell nobody knows if Benny is hiding a huge chunk of backstory or just trying to laugh off seeing his own grown-up face propped up in a dead man's alley.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And then somebody clocks the token name on the board—Simon—and before they can even think about sneaking past, Argyle basically kicks the door off the hinges with Divine Wrath.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, he opens combat with an area nuke right next to Benny's dead twin?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Carefully excluding Simon from the \"enemies\" list! Josh even teases him about it, like, hey, if you're not sure whether somebody's your enemy and you fire a holy laser at them to check, that might settle the question for you.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Classic Pathfinder targeting rules. Did Divine Wrath land well?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, huge opener. Sickens almost half the field, slows one of the Draugrs, softens up the whole cluster. And then this pile of skulls in the corner—the Clacking Skull Swarm—rolls up and lets out this horrifying shriek at Argyle and Johnny.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Let me guess, Will save against fear or sonic?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yep, and both of them critically succeed. Johnny's Performer's Heart bumps him right past it, Argyle's Irrepressible does the same, and Johnny just blinks at this screaming heap of skulls like, huh, what?",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "That's brutal for the GM. Two wasted actions right out of the gate. And then Anzu gets to go?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Nell, you should have seen this turn. Anzu looks straight down the street at that Putrefier standing guard by the doorway, pops Sure Strike, unleashes his psyche, and fires an amped Telekinetic Projectile.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "On a sickened target?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because Argyle sickened it, that roll crosses the line into a critical hit.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, no. An amped psychic Telekinetic Projectile crit with Unleashed Psyche at level eleven is basically a freight train.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "It does something like—well, Josh stares at the sheet in total disbelief because the Putrefier is somehow clinging to life on literally two hit points.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Until Anzu reminds him the spell pushes the target back ten feet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right into the brick wall of the building! Josh just gives up and says, fine, he slams into the facade and splats, there isn't even a body left to reanimate.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Deleting an enemy caster on round one before it ever gets a turn is how you win tough encounters in this system. That swings the entire action economy straight into the party's lap.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Especially since the Draugrs aren't built to replace a caster. One of them sprints right up into Johnny's face, and its whole gimmick is just smelling so bad you have to save against getting sickened.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny immediately tries to claim it's in his backstory that he doesn't have a real nose, just a prosthetic one.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh shuts that down in one word.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "\"Incorrect.\" Benny fails the stench save, gets sickened, and then the Draugr swings a claw at Johnny and misses completely. Which starts the running gag of the night—Johnny the frontline tank.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "A bard standing in melee soaking swing while the actual fighter is sickened? That tracks. What does the Grave Tender do, though? She's the main caster left.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Josh literally flips a coin—odd for Argyle, even for Anzu—comes up odd, so she fires a Spirit Blast right at Argyle's face.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And Argyle rolls a natural twenty on the Fortitude save.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Zero damage on a basic save! Josh cannot buy a break in this fight.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not a single one. Benny steps up, double-slices the stinky Draugr even while sickened, lands both hits on awful dice because their armor class isn't great, and then it's Johnny's turn.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Now we get the moment everybody's going to remember from this fight.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Johnny asks Josh if undead are automatically immune to fear. Josh says, hey, didn't come up on your knowledge checks, guess we're finding out. So Johnny just opens his mouth and starts belting Master of Puppets.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Like, the whole song?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "He tells Josh he's singing the entire five-minute guitar intro in six seconds, just shredding it at triple speed with his voice, and rolls an absurd critical success.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the Draugr is genuinely terrified.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Rattled to its rotting core! Then Johnny pops Sure Strike, flings his coat open, and casts Murder of Crows—a whole flock of tiny Othellos bursts out of his jacket and shreds the guy.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Josh stops just to ask why Johnny has multiple bird-themed spells on his sheet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Because birds are a great allegory in every situation, Maeve, obviously.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, so now the Draugrs are frightened, sickened, and half-dead, and the party hasn't even taken a real scratch yet. Does the Skull Swarm get a bite in on round two?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "It tries! It rolls right onto Benny and Argyle to gnaw on them—and Benny triggers a reactive strike, crits it, and just turns his falcata sideways like a baseball bat and shatters the whole swarm in midair.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Which turns out to be a mild mistake.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, death burst?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Thirty-foot bone shard explosion. Everybody has to make a Reflex save—Argyle, Benny, Anzu, Johnny—",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the Draugrs! Josh admits the zombies don't have bone immunity, so Benny's home run ends up shrapneling half the enemy line too.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Honestly, worth it to clear a swarm off the board before it eats actions. Though I bet the Grave Tender is furious by now.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, she's had enough. Anzu hits her with another amped projectile—regular hit this time, still hurts—and on her turn she tries to drop an occult curse straight onto Anzu.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Critical success again. Anzu just goes, my mind is unbreakable.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "So she drops Phantasmal Calamity on the entire party instead. Thirty-foot burst, hits everybody, Johnny burns a mythic reroll, Argyle rerolls, everybody scrapes through—except Othello.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Anzu's bird?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The poor familiar fails the save. And Johnny burns his own reaction—the only one he's got left before his turn—just to give the bird a reroll and a little bonus so Othello doesn't fry.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Hero of the night, right there. And then the Grave Tender turns on Benny and hits him with—uh, what was it, Heretic's Cloak?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Apostate's Shroud.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right, Apostate's Shroud—she accuses Benny of being an apostate, and Benny just shrugs and goes, you got me, takes the mental damage, and then she tries to Spirit Blast him point-blank.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Point-blank against a fighter? That's a manipulate spell, Benny gets a free swing!",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not just a free swing—Benny spends a mythic point to bump it into a critical hit, knocks her off-guard, nearly drops her on the spot, and then critically saves against the Spirit Blast anyway.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, both Spirit Blasts in this entire fight did zero damage?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Zero. Josh sounded like he was questioning every life choice that led him to run a level eleven game.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Even better, remember those twenty temporary hit points they got from the feast at the end of last session? Almost nobody has even chewed through their temp hit points yet. Johnny bangs his Drum of War for a Noise Blast, pops one of the Draugrs—",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Leaving Josh genuinely baffled about how sonic damage hurts a skeleton with no ears.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "\"Bone hurt,\" apparently. And Argyle breaks out his new feat, Battle Prayer, which Benny immediately compares to that viral video of the guy in his car begging for help, just yelling, please the Judge, if you can hear us, strike this man down.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "One-action ranged holy damage to trigger undead weaknesses? That's slick. And then did Argyle drop an area-of-effect Heal too?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, three-action Heal—washes vitality damage over every undead on the block, puts the Grave Tender right on the edge of dust. Which sets up the single funniest sequence of the whole fight on Anzu's turn.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Anzu misses his ranged shot and decides to sprint past a Draugr to get in range for a Psi Burst.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Provoking a reactive strike on a squishy psychic? Bold.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh, Josh rolls a natural twenty. Somebody makes him reroll—he rolls a second natural twenty right in a row.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "No way. Back-to-back nat twenties? Did Anzu drop?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Not a single scratch. Anzu pops Wooden Double.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh, Wooden Double! That spell is so good! You leave a wooden decoy behind to eat the crit and step away.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And the math on the decoy's hardness and hit points works out so that the block of wood survives the entire double-crit with one hit point left before crumbling to sawdust. Anzu doesn't take a single point of damage.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Poor Josh. He rolls two twenties in a row and gets defeated by a piece of lumber.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Anzu drops the Psi Burst, Grave Tender barely clings to unlife, tries one last desperate Telekinetic Projectile right at Anzu—which provokes Benny's reactive strike, and Benny finally finishes her off before the spell leaves her hands.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "She explodes into dust, and the second she's gone, the last two Draugrs just drop where they stand. Like somebody cut the strings.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Hang on, let's look at the board at the end of that fight. They walked straight up out of the floor into occupied enemy territory, deleted a Putrefier, a Skull Swarm, three Draugrs, and a Grave Tender, barely touched their real hit points, and Johnny specifically saved his big spell slots for whatever's inside Amber Call's building.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Cleanest street sweep they've pulled off all season. And the table's laughing, joking about Othello, feeling invincible—and then Benny doesn't even stop to loot.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "He sprints straight into the alley to Simon's body.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Holds out that glowing green nanite hand of his, touches the corpse of the guy who looks like him ten years older, and activates Repair Module.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait a second. Repair Module only works on constructs or androids, doesn't it? If he tries that on a regular human corpse, nothing happens.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Parts of Simon's body start glowing green right back.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Oh. Oh, he's an android too.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "A pale blue light washes over Simon's body, the room goes quiet again, and after a beat... his eyes open.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And Josh cuts the session right there. \"We'll pick up tomorrow with him no longer dead.\"",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "What a cliffhanger! Wait, so Simon isn't just some random guy who happens to share Benny's face—he's built out of the same stuff. Does Benny know who he is?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "That's the million-dollar question. Benny's the son of Atum, a high-ranking Heart back in Belvedere. If Atum made Benny, could Atum have made older models? Or siblings?",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And even crazier, right after the curtain drops, the table starts poking around and it turns out Simon's a thaumaturge with a whole matching gear set—what were the items called?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Goober's eyeballs and Goober's gloves.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Goober's eyeballs and Goober's gloves! And some kind of Regalia aura. Look, I know Mike probably built him as a backup or a B-team character—Josh even joked about thinking Mike sent him a second Benny sheet at first—but in-world, I love that Benny didn't hesitate for half a second. You see your own older face posed like a storefront mannequin in a necromancer's diorama, you bring him back.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "I don't know, Bram. I think it was wildly reckless.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Come on, he's family—or at least built from the same blueprint! You're really going to leave him propped up against a brick wall?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "They are standing twenty feet from Amber Call's front door. The Strider just started stomping south, alarms are going off across the entire northern half of the ship, and Benny just switched on an unknown android they found in a Grave Tender's arms.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Yeah, I kind of see Maeve's point here. Even if Simon is totally on the level, he just woke up injured in the middle of a warzone. Either they burn healing spells on a total stranger right before a boss fight, or—didn't Benny say they could just drop him down the floor hatch to Machine God?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Right. Handing a guy you met ten seconds ago direct access to your secret Undercroft escape hatch and the only Heart keeping the Strider moving.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Okay, okay, when you put it like that, maybe dropping him down the chute to Machine God without a background check is a little loose. Still, you can't tell me a Grave Tender was just randomly posing a guy who looks exactly like Benny right outside Amber Call's door by coincidence.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "No, I agree with you there. That's what worries me.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Because if Grayson knows Benny is on the Strider—wait, would Grayson recognize a second android from Atum's workshop, or did Pale Lantern Society pull Simon from somewhere else on the ship?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Could have been aboard the Providence since the pilgrimage started, tucked into one of the northern factions that got swallowed in those six hours. Ternion Heavy, or Hildebrandt, or one of the smaller crews.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Or—hear me out—what if the whole faux-Hallia diorama isn't just random people they grabbed off the deck? Remember the dream-village ritual last week, the Gravedigger and the six residents rebuilt out of memory?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Mm. That's been rattling around in the back of my head all morning. A Grave Tender rebuilding Hallia from memory, right after a Gravedigger did the same thing to a dream town.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Wait, you think the Fane is pulling pieces of people's memories to build the city, not just dressing up bodies?",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "The bodies are real—Simon's clearly real, he woke up—so they didn't conjure him from thin air. But why this specific block of Hallia, why the exact street Johnny walked down? Maybe the city's shaped by whoever's feeding the Heart.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "And meanwhile, we still don't even know if the Grayson sitting inside that building—assuming he's in there at all—is the real Grayson or the copy from the augury.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Plus, pause and think about the B-team for a second. We cut away from Egan, Cassian, and Marcellus right as they blew a hole in a self-healing corpse wall and locked eyes with two winged zombie lizards and another Putrefier.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Oh god, they are having a much worse afternoon than the main squad right now.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "And the wall's closing behind them while the whole Strider starts shaking under their feet.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "And Josh has a little tally mark sitting next to \"two prediction spells in two days\" that nobody's had time to ask about yet.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Yeah, next week is going to start loud.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Probably the second Simon opens his mouth.",
+          "startMs": null
+        },
+        {
+          "speaker": "C",
+          "name": "Nell",
+          "text": "Assuming he even knows who Benny is.",
+          "startMs": null
+        },
+        {
+          "speaker": "A",
+          "name": "Bram",
+          "text": "Right. Imagine waking up on a fake street corner in downtown Hallia with a nine-year-old version of yourself holding a glowing green hand in your face.",
+          "startMs": null
+        },
+        {
+          "speaker": "B",
+          "name": "Maeve",
+          "text": "Honestly, after the week this party's had, that might be the most normal conversation they're going to get.",
+          "startMs": null
+        }
+      ]
     }
   ]
 }
