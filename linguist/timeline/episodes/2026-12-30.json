@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-30",
+  "show": "through-a-song-darkly",
+  "summary": {
+    "title": "The City of the Dead",
+    "synopsis": "Returning to the Strider, the party of Iconoclasm finds the northern half overrun by Grayson's undead horde. After scouting the enemy Fane from above and learning it contains a recreated city of Hallia built from bone and corpses, the party strikes a deal with the Iridescent Church for reluctant support, then launches a two-pronged assault: a distraction team blasts a hole in the wall of corpses while the main team tunnels underground via Machine God and emerges inside faux-Hallia near Amber Call's former base. In combat with a Putrefier, a Grave Tender, Draugrs, and a Clacking Skull Swarm, the party discovers Benny's dead brother Simon posed among the corpses — and Benny revives him with a Repair Module as the session closes.",
+    "key_beats": [
+      "Marcellus questions allies about undead types; Egan's Nature check (33) and Marcellus's Undead Lore check (28) reveal the enemy fields mindless drones (sewn-muscle skeletons), draugrs (reanimated corpses), and rare sentient undead directed by controllers. Holy damage, vitality, force, and mental damage are effective; bleed, poison, and acid are not.",
+      "Anzu uses a scroll of invisibility and flies above the wall of corpses to scout the enemy Fane. He sees a full recreation of Hallia built on the Strider, with giant bone spines growing through skyscrapers, plains of bones on the outskirts, and a purplish spotlight beam rising from where the Harlequin area's fear-holes once were.",
+      "The party contacts Prime Meridian via skein. Tas reports that Sable & Sons isn't answering, Ætherion Limited is turtling behind minefields, and MoCuP is internally split — some trying to negotiate with Grayson. Tas is seriously considering evacuation, noting the undead took half the Strider in six hours.",
+      "Johnny and the party drive to the Iridescent Church's territory, now fully urbanized with paved roads and street lamps. Clergyman Hass, mid-ritual casting Ward Domain, gives Johnny an Anointed Water Skin. Inside, Reverend Stoke — still furious about the fake phlogiston barrels — begrudgingly provides two Feathers of the Beliez but refuses to commit his congregation to fight.",
+      "The party casts a prediction spell asking about odds of surviving an assault on Amber Call's base. The answer comes back 'mixed.' Josh notes this is the second prediction spell cast in two days.",
+      "The final plan is set: the B-team (Egan, Cassian, Marcellus) blasts a hole in the corpse-wall as a distraction while Machine God begins moving the Strider south toward the Accord base, and the main team (Argyle, Johnny, Anzu, Benny) tunnels through the Undercroft to emerge near Amber Call's former heart.",
+      "The B-team blasts a 15×10 foot hole in the wall of corpses (76 + 54 + 34 damage). They see the wall slowly self-repairs over ~30 minutes. Through the breach they spot zombified winged lizards and a skull-staff-wielding undead creature. The Strider's movement riles up all enemy forces.",
+      "The main team emerges from Machine God's hole onto the streets of recreated Hallia, finding corpses posed as mannequins — shoppers, window washers, loiterers — in a frozen diorama of city life. An undead Putrefier is arranging a corpse that Argyle recognizes with deja vu: a taller, lankier, older-looking version of Benny.",
+      "Combat erupts: Argyle opens with Divine Wrath; Anzu crits the Putrefier with an amped telekinetic projectile, slamming it into a wall where it splats and dies. The Clacking Skull Swarm's shriek is shrugged off by Argyle (Irrepressible) and Johnny (Performer's Heart). Johnny casts Murder of Crows and Needle Darts; Benny double-slices draugrs.",
+      "After a prolonged fight, the Grave Tender is finally killed by Anzu's follow-up attacks, causing the remaining Draugrs to collapse with no animating force. Benny rushes to his dead brother Simon's body and activates Repair Module — green nanite light flows from Benny into Simon, and Simon's eyes open as the session ends."
+    ],
+    "characters_present": [
+      "Argyle",
+      "Johnny Skyfall",
+      "Anzu",
+      "Benny",
+      "Cassian",
+      "Egan",
+      "Marcellus",
+      "Machine God",
+      "Reverend Stoke",
+      "Clergyman Hass",
+      "Tas",
+      "Simon"
+    ],
+    "locations": [
+      "Iconoclasm's Fane",
+      "The Undercroft",
+      "The wall of corpses (northern border)",
+      "Recreated Hallia (faux-Hallia on the enemy Fane)",
+      "Iridescent Church territory",
+      "Amber Call's former base area",
+      "Prime Meridian territory (via skein)"
+    ],
+    "factions": [
+      "Iconoclasm",
+      "Iridescent Church",
+      "Prime Meridian",
+      "MoCuP",
+      "Ætherion Limited",
+      "Sable & Sons",
+      "RunGunners",
+      "Amber Call",
+      "Pale Lantern Society",
+      "Necrolog",
+      "The Scale",
+      "The Protectorate",
+      "The Accord",
+      "Hildebrandt",
+      "Ternion Heavy",
+      "Grayson's undead forces"
+    ],
+    "items": [
+      "Anointed Water Skin",
+      "Feathers of the Beliez (x2)",
+      "Scroll of Invisibility",
+      "Great Suppressant (level 10, loaned)",
+      "Drum of War",
+      "Repair Module",
+      "Thaumaturge Regalia (Simon's)",
+      "Goober's Eyeballs (Simon's)",
+      "Goober's Gloves (Simon's)"
+    ],
+    "cliffhanger": "Benny revives his dead brother Simon with the Repair Module. Simon's eyes open — but the party is still deep inside enemy territory in the recreated Hallia, the Strider is moving and has alerted all hostile forces, and Grayson himself remains unaccounted for."
+  }
+}
