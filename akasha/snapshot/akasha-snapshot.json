@@ -883,25 +883,25 @@
       "target": "Org/Iridescent Church/Convox/Magical Crimes/People/Detective Ellis Brooks"
     },
     {
+      "alias": "Providence",
+      "heading": null,
+      "resolved": "Org/The Harlequins/Providence/index",
+      "source": "Bestiary/Undead",
+      "target": "Org/The Harlequins/Providence"
+    },
+    {
+      "alias": "Hallia",
+      "heading": null,
+      "resolved": "Geography/Færrin/Calaria/Hallia/index",
+      "source": "Bestiary/Undead",
+      "target": "Geography/Færrin/Calaria/Hallia/index"
+    },
+    {
       "alias": "Anzu",
       "heading": null,
       "resolved": "People/Anzu",
       "source": "Bestiary/Undead",
       "target": "People/Anzu"
-    },
-    {
-      "alias": "Pale Lantern Society",
-      "heading": null,
-      "resolved": "Org/Pale Lantern Society/index",
-      "source": "Bestiary/Undead",
-      "target": "Org/Pale Lantern Society/index"
-    },
-    {
-      "alias": "Othello",
-      "heading": null,
-      "resolved": "People/Othello",
-      "source": "Bestiary/Undead",
-      "target": "People/Othello"
     },
     {
       "alias": "Hesperid 3",
@@ -916,6 +916,20 @@
       "resolved": "People/Ulrich Benda",
       "source": "Bestiary/Undead",
       "target": "People/Ulrich Benda"
+    },
+    {
+      "alias": "Pale Lantern Society",
+      "heading": null,
+      "resolved": "Org/Pale Lantern Society/index",
+      "source": "Bestiary/Undead",
+      "target": "Org/Pale Lantern Society/index"
+    },
+    {
+      "alias": "Othello",
+      "heading": null,
+      "resolved": "People/Othello",
+      "source": "Bestiary/Undead",
+      "target": "People/Othello"
     },
     {
       "alias": null,
@@ -9094,20 +9108,6 @@
       "target": "People/Argyle"
     },
     {
-      "alias": "Silven Grayson",
-      "heading": null,
-      "resolved": "Org/Amber Call/People/Silven Grayson",
-      "source": "Org/Alliance",
-      "target": "Org/Amber Call/People/Silven Grayson"
-    },
-    {
-      "alias": "Amber Call",
-      "heading": null,
-      "resolved": "Org/Amber Call/index",
-      "source": "Org/Alliance",
-      "target": "Org/Amber Call/index"
-    },
-    {
       "alias": "Walter Stoke",
       "heading": null,
       "resolved": "Org/Iridescent Church/People/Walter Stoke",
@@ -9127,6 +9127,20 @@
       "resolved": "Org/The Harlequins/Providence/Giacomo's",
       "source": "Org/Alliance",
       "target": "Org/The Harlequins/Providence/Giacomo's"
+    },
+    {
+      "alias": "Silven Grayson",
+      "heading": null,
+      "resolved": "Org/Amber Call/People/Silven Grayson",
+      "source": "Org/Alliance",
+      "target": "Org/Amber Call/People/Silven Grayson"
+    },
+    {
+      "alias": "Amber Call",
+      "heading": null,
+      "resolved": "Org/Amber Call/index",
+      "source": "Org/Alliance",
+      "target": "Org/Amber Call/index"
     },
     {
       "alias": "Athrea",
@@ -12244,6 +12258,13 @@
       "target": "Org/The Harlequins/Providence/Giacomo's"
     },
     {
+      "alias": "Grayson",
+      "heading": null,
+      "resolved": "Org/Amber Call/People/Benjamin Grayson",
+      "source": "Org/Iridescent Church/People/Walter Stoke",
+      "target": "Org/Amber Call/People/Benjamin Grayson"
+    },
+    {
       "alias": null,
       "heading": null,
       "resolved": "Divinity/Hierophant",
@@ -14715,7 +14736,7 @@
       "target": "Phenomena/Hearts"
     },
     {
-      "alias": "the Accord",
+      "alias": "Accord",
       "heading": null,
       "resolved": "Org/The Accord",
       "source": "Org/The Harlequins/Providence/index",
@@ -14862,6 +14883,13 @@
       "target": "Geography/Færrin/Infinite Horizon/Far Realms/Hesperid 3"
     },
     {
+      "alias": "First Bastion",
+      "heading": null,
+      "resolved": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+    },
+    {
       "alias": "Sedecium",
       "heading": null,
       "resolved": "Org/Sedecium",
@@ -14897,18 +14925,32 @@
       "target": "Org/Pale Lantern Society/index"
     },
     {
-      "alias": "Amber Call",
+      "alias": "Hallia",
       "heading": null,
-      "resolved": "Org/Amber Call/index",
+      "resolved": "Geography/Færrin/Calaria/Hallia/index",
       "source": "Org/The Harlequins/Providence/index",
-      "target": "Org/Amber Call/index"
+      "target": "Geography/Færrin/Calaria/Hallia/index"
+    },
+    {
+      "alias": "Aurideon",
+      "heading": null,
+      "resolved": "Geography/Færrin/Calaria/Hallia/Aurideon/index",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Geography/Færrin/Calaria/Hallia/Aurideon/index"
+    },
+    {
+      "alias": "Harlequin Town",
+      "heading": null,
+      "resolved": "Org/The Harlequins/Harlequin Town",
+      "source": "Org/The Harlequins/Providence/index",
+      "target": "Org/The Harlequins/Harlequin Town"
     },
     {
       "alias": "Grayson",
       "heading": null,
-      "resolved": "Org/Amber Call/People/Silven Grayson",
+      "resolved": "Org/Amber Call/People/Benjamin Grayson",
       "source": "Org/The Harlequins/Providence/index",
-      "target": "Org/Amber Call/People/Silven Grayson"
+      "target": "Org/Amber Call/People/Benjamin Grayson"
     },
     {
       "alias": "Providence",
@@ -25205,19 +25247,19 @@
           "target": "Org/Iridescent Church/Convox/Magical Crimes/People/Detective Ellis Brooks"
         },
         {
+          "alias": "Providence",
+          "heading": null,
+          "target": "Org/The Harlequins/Providence"
+        },
+        {
+          "alias": "Hallia",
+          "heading": null,
+          "target": "Geography/Færrin/Calaria/Hallia/index"
+        },
+        {
           "alias": "Anzu",
           "heading": null,
           "target": "People/Anzu"
-        },
-        {
-          "alias": "Pale Lantern Society",
-          "heading": null,
-          "target": "Org/Pale Lantern Society/index"
-        },
-        {
-          "alias": "Othello",
-          "heading": null,
-          "target": "People/Othello"
         },
         {
           "alias": "Hesperid 3",
@@ -25228,9 +25270,19 @@
           "alias": "Ulrich Benda",
           "heading": null,
           "target": "People/Ulrich Benda"
+        },
+        {
+          "alias": "Pale Lantern Society",
+          "heading": null,
+          "target": "Org/Pale Lantern Society/index"
+        },
+        {
+          "alias": "Othello",
+          "heading": null,
+          "target": "People/Othello"
         }
       ],
-      "date": "2026-10-12T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [
           "Cairn White",
@@ -25243,7 +25295,7 @@
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-10-12T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -35506,16 +35558,6 @@
           "target": "People/Argyle"
         },
         {
-          "alias": "Silven Grayson",
-          "heading": null,
-          "target": "Org/Amber Call/People/Silven Grayson"
-        },
-        {
-          "alias": "Amber Call",
-          "heading": null,
-          "target": "Org/Amber Call/index"
-        },
-        {
           "alias": "Walter Stoke",
           "heading": null,
           "target": "Org/Iridescent Church/People/Walter Stoke"
@@ -35529,16 +35571,26 @@
           "alias": "Giacomo's",
           "heading": null,
           "target": "Org/The Harlequins/Providence/Giacomo's"
+        },
+        {
+          "alias": "Silven Grayson",
+          "heading": null,
+          "target": "Org/Amber Call/People/Silven Grayson"
+        },
+        {
+          "alias": "Amber Call",
+          "heading": null,
+          "target": "Org/Amber Call/index"
         }
       ],
-      "date": "2026-08-24T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-08-24T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -39739,9 +39791,14 @@
           "alias": "Giacomo's",
           "heading": null,
           "target": "Org/The Harlequins/Providence/Giacomo's"
+        },
+        {
+          "alias": "Grayson",
+          "heading": null,
+          "target": "Org/Amber Call/People/Benjamin Grayson"
         }
       ],
-      "date": "2026-11-24T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [
           "Walter"
@@ -39750,7 +39807,7 @@
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-11-24T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -42453,14 +42510,14 @@
           "target": "Org/Amber Call/People/Silven Grayson"
         }
       ],
-      "date": "2026-08-24T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-08-24T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -42496,14 +42553,14 @@
           "target": "Bestiary/Fiends"
         }
       ],
-      "date": "2026-09-17T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-09-17T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -42644,14 +42701,14 @@
           "target": "People/Cassian"
         }
       ],
-      "date": "2026-12-22T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-22T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [
@@ -42792,7 +42849,7 @@
           "target": "Phenomena/Hearts"
         },
         {
-          "alias": "the Accord",
+          "alias": "Accord",
           "heading": null,
           "target": "Org/The Accord"
         },
@@ -42897,6 +42954,11 @@
           "target": "Geography/Færrin/Infinite Horizon/Far Realms/Hesperid 3"
         },
         {
+          "alias": "First Bastion",
+          "heading": null,
+          "target": "Geography/Færrin/Infinite Horizon/Far Realms/First Bastion"
+        },
+        {
           "alias": "Sedecium",
           "heading": null,
           "target": "Org/Sedecium"
@@ -42922,24 +42984,34 @@
           "target": "Org/Pale Lantern Society/index"
         },
         {
-          "alias": "Amber Call",
+          "alias": "Hallia",
           "heading": null,
-          "target": "Org/Amber Call/index"
+          "target": "Geography/Færrin/Calaria/Hallia/index"
+        },
+        {
+          "alias": "Aurideon",
+          "heading": null,
+          "target": "Geography/Færrin/Calaria/Hallia/Aurideon/index"
+        },
+        {
+          "alias": "Harlequin Town",
+          "heading": null,
+          "target": "Org/The Harlequins/Harlequin Town"
         },
         {
           "alias": "Grayson",
           "heading": null,
-          "target": "Org/Amber Call/People/Silven Grayson"
+          "target": "Org/Amber Call/People/Benjamin Grayson"
         }
       ],
-      "date": "2026-12-22T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-12-22T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
@@ -48352,14 +48424,14 @@
           "target": "Phenomena/Harmony/Voidsong"
         }
       ],
-      "date": "2026-09-07T00:00:00-04:00",
+      "date": "2026-12-30T00:00:00-04:00",
       "frontmatter": {
         "aliases": [],
         "campaigns": [
           "through-a-song-darkly"
         ],
         "extra": {
-          "date": "2026-09-07T00:00:00-04:00"
+          "date": "2026-12-30T00:00:00-04:00"
         },
         "img": null,
         "tags": [],
